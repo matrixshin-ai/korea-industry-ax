@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-12T11:23:40.601802+00:00",
+  "started_at": "2026-12-16T09:38:42.504958+00:00",
   "collection_hours": 24,
   "rss": {
     "feed_count": 26,
-    "candidates": 1149,
+    "candidates": 1703,
     "feeds": [
       {
         "source": "한국경제",
@@ -31,21 +31,21 @@
         "url": "https://www.khan.co.kr/rss/rssdata/economy_news.xml",
         "status": "ok",
         "entries": 50,
-        "within_window": 19
+        "within_window": 50
       },
       {
         "source": "국민일보",
         "url": "https://www.kmib.co.kr/rss/data/kmibEcoRss.xml",
         "status": "ok",
         "entries": 100,
-        "within_window": 37
+        "within_window": 87
       },
       {
         "source": "MBN",
         "url": "https://www.mbn.co.kr/rss/economy/",
         "status": "ok",
         "entries": 30,
-        "within_window": 15
+        "within_window": 17
       },
       {
         "source": "연합뉴스",
@@ -59,14 +59,14 @@
         "url": "https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml",
         "status": "ok",
         "entries": 100,
-        "within_window": 100
+        "within_window": 99
       },
       {
         "source": "서울신문",
         "url": "https://www.seoul.co.kr/xml/rss/google_economy.xml",
         "status": "ok",
-        "entries": 39,
-        "within_window": 39
+        "entries": 38,
+        "within_window": 38
       },
       {
         "source": "세계일보",
@@ -80,28 +80,28 @@
         "url": "https://www.iusm.co.kr/rss/allArticle.xml",
         "status": "ok",
         "entries": 50,
-        "within_window": 1
+        "within_window": 49
       },
       {
         "source": "울산신문",
         "url": "https://www.ulsanpress.net/rss/allArticle.xml",
         "status": "ok",
         "entries": 50,
-        "within_window": 1
+        "within_window": 50
       },
       {
         "source": "경상일보",
         "url": "https://www.ksilbo.co.kr/rss/allArticle.xml",
         "status": "ok",
         "entries": 200,
-        "within_window": 104
+        "within_window": 197
       },
       {
         "source": "울산제일일보",
         "url": "http://www.ujeil.com/rss/allArticle.xml",
         "status": "ok",
         "entries": 100,
-        "within_window": 62
+        "within_window": 77
       },
       {
         "source": "뉴시스",
@@ -114,43 +114,43 @@
         "source": "뉴시스",
         "url": "https://www.newsis.com/RSS/health.xml",
         "status": "ok",
-        "entries": 73,
-        "within_window": 64
+        "entries": 150,
+        "within_window": 139
       },
       {
         "source": "서울경제",
         "url": "https://www.sedaily.com/rss/economy",
         "status": "ok",
         "entries": 50,
-        "within_window": 26
+        "within_window": 50
       },
       {
         "source": "이데일리",
         "url": "http://rss.edaily.co.kr/edaily_news.xml",
         "status": "ok",
         "entries": 50,
-        "within_window": 50
+        "within_window": 48
       },
       {
         "source": "헤럴드경제",
         "url": "https://biz.heraldcorp.com/rss/google/economy",
         "status": "ok",
-        "entries": 42,
-        "within_window": 36
+        "entries": 113,
+        "within_window": 111
       },
       {
         "source": "파이낸셜뉴스",
         "url": "https://www.fnnews.com/rss/r20/fn_realnews_economy.xml",
         "status": "ok",
-        "entries": 3,
-        "within_window": 3
+        "entries": 32,
+        "within_window": 32
       },
       {
         "source": "전자신문",
         "url": "http://rss.etnews.com/Section901.xml",
         "status": "ok",
-        "entries": 14,
-        "within_window": 14
+        "entries": 30,
+        "within_window": 30
       },
       {
         "source": "AI타임스",
@@ -164,21 +164,21 @@
         "url": "https://www.irobotnews.com/rss/allArticle.xml",
         "status": "ok",
         "entries": 50,
-        "within_window": 11
+        "within_window": 36
       },
       {
         "source": "헬로티",
         "url": "https://www.hellot.net/data/rss/news.xml",
         "status": "ok",
         "entries": 50,
-        "within_window": 18
+        "within_window": 43
       },
       {
         "source": "산업일보",
         "url": "https://kidd.co.kr/xml/news_rss.php",
         "status": "ok",
         "entries": 10,
-        "within_window": 9
+        "within_window": 10
       },
       {
         "source": "인더스트리뉴스",
@@ -192,97 +192,100 @@
   "naver": {
     "attempted": true,
     "query_count": 56,
-    "candidates": 4791,
-    "total_calls": 198,
+    "candidates": 7991,
+    "total_calls": 237,
     "saturated_queries": [
+      "\"AI 전환\"",
+      "AX 전략",
       "산업 AI",
       "AI 공장",
-      "산업 데이터",
-      "AI 데이터센터"
+      "피지컬 AI",
+      "AI 데이터센터",
+      "AI 실증"
     ],
     "queries": [
       {
         "query": "\"AI 전환\"",
-        "calls": 7,
-        "results_in_window": 569,
-        "saturated": false
+        "calls": 10,
+        "results_in_window": 994,
+        "saturated": true
       },
       {
         "query": "\"산업 AX\"",
         "calls": 2,
-        "results_in_window": 8,
+        "results_in_window": 24,
         "saturated": false
       },
       {
         "query": "\"제조 AX\"",
         "calls": 2,
-        "results_in_window": 24,
+        "results_in_window": 54,
         "saturated": false
       },
       {
         "query": "AX 전략",
-        "calls": 6,
-        "results_in_window": 239,
-        "saturated": false
+        "calls": 10,
+        "results_in_window": 523,
+        "saturated": true
       },
       {
         "query": "\"AI 드라이브\"",
-        "calls": 2,
-        "results_in_window": 1,
+        "calls": 1,
+        "results_in_window": 0,
         "saturated": false
       },
       {
         "query": "\"제조 AI\"",
-        "calls": 2,
-        "results_in_window": 24,
+        "calls": 3,
+        "results_in_window": 55,
         "saturated": false
       },
       {
         "query": "산업 AI",
         "calls": 10,
-        "results_in_window": 900,
+        "results_in_window": 859,
         "saturated": true
       },
       {
         "query": "AI 공장",
         "calls": 10,
-        "results_in_window": 615,
+        "results_in_window": 826,
         "saturated": true
       },
       {
         "query": "AI 팩토리",
-        "calls": 3,
-        "results_in_window": 72,
+        "calls": 6,
+        "results_in_window": 235,
         "saturated": false
       },
       {
         "query": "생성형 AI 제조",
-        "calls": 3,
-        "results_in_window": 70,
+        "calls": 4,
+        "results_in_window": 141,
         "saturated": false
       },
       {
         "query": "자율제조",
-        "calls": 4,
-        "results_in_window": 89,
+        "calls": 7,
+        "results_in_window": 295,
         "saturated": false
       },
       {
         "query": "자율공장",
-        "calls": 3,
-        "results_in_window": 18,
+        "calls": 5,
+        "results_in_window": 62,
         "saturated": false
       },
       {
         "query": "자율생산",
-        "calls": 5,
-        "results_in_window": 114,
+        "calls": 8,
+        "results_in_window": 243,
         "saturated": false
       },
       {
         "query": "다크팩토리",
         "calls": 2,
-        "results_in_window": 1,
+        "results_in_window": 0,
         "saturated": false
       },
       {
@@ -293,14 +296,14 @@
       },
       {
         "query": "스마트팩토리",
-        "calls": 3,
-        "results_in_window": 13,
+        "calls": 4,
+        "results_in_window": 45,
         "saturated": false
       },
       {
         "query": "스마트공장",
-        "calls": 6,
-        "results_in_window": 159,
+        "calls": 5,
+        "results_in_window": 151,
         "saturated": false
       },
       {
@@ -311,44 +314,44 @@
       },
       {
         "query": "\"디지털 트윈\"",
-        "calls": 3,
-        "results_in_window": 100,
+        "calls": 4,
+        "results_in_window": 130,
         "saturated": false
       },
       {
         "query": "예지보전",
         "calls": 2,
-        "results_in_window": 11,
+        "results_in_window": 9,
         "saturated": false
       },
       {
         "query": "무인화 공장",
         "calls": 2,
-        "results_in_window": 13,
+        "results_in_window": 2,
         "saturated": false
       },
       {
         "query": "피지컬 AI",
-        "calls": 8,
-        "results_in_window": 213,
-        "saturated": false
+        "calls": 10,
+        "results_in_window": 541,
+        "saturated": true
       },
       {
         "query": "휴머노이드",
-        "calls": 5,
-        "results_in_window": 94,
+        "calls": 7,
+        "results_in_window": 255,
         "saturated": false
       },
       {
         "query": "지능형 로봇",
         "calls": 2,
-        "results_in_window": 4,
+        "results_in_window": 21,
         "saturated": false
       },
       {
         "query": "산업용 로봇 AI",
-        "calls": 2,
-        "results_in_window": 4,
+        "calls": 4,
+        "results_in_window": 27,
         "saturated": false
       },
       {
@@ -360,43 +363,43 @@
       {
         "query": "제조 파운데이션 모델",
         "calls": 2,
-        "results_in_window": 3,
+        "results_in_window": 8,
         "saturated": false
       },
       {
         "query": "산업 데이터",
-        "calls": 10,
-        "results_in_window": 307,
-        "saturated": true
+        "calls": 1,
+        "results_in_window": 22,
+        "saturated": false
       },
       {
         "query": "AI 데이터센터",
         "calls": 10,
-        "results_in_window": 382,
+        "results_in_window": 500,
         "saturated": true
       },
       {
         "query": "AIDC",
-        "calls": 2,
-        "results_in_window": 9,
+        "calls": 3,
+        "results_in_window": 44,
         "saturated": false
       },
       {
         "query": "온디바이스 AI 제조",
         "calls": 2,
-        "results_in_window": 18,
+        "results_in_window": 34,
         "saturated": false
       },
       {
         "query": "엣지 AI 제조",
         "calls": 2,
-        "results_in_window": 10,
+        "results_in_window": 11,
         "saturated": false
       },
       {
         "query": "AI 비전 검사",
         "calls": 2,
-        "results_in_window": 4,
+        "results_in_window": 21,
         "saturated": false
       },
       {
@@ -407,27 +410,27 @@
       },
       {
         "query": "제조 AI 지원사업",
-        "calls": 4,
-        "results_in_window": 30,
+        "calls": 5,
+        "results_in_window": 114,
         "saturated": false
       },
       {
         "query": "AI 바우처",
-        "calls": 2,
-        "results_in_window": 24,
+        "calls": 3,
+        "results_in_window": 99,
         "saturated": false
       },
       {
         "query": "산업 AI 예산",
-        "calls": 5,
-        "results_in_window": 129,
+        "calls": 9,
+        "results_in_window": 369,
         "saturated": false
       },
       {
         "query": "AI 실증",
-        "calls": 7,
-        "results_in_window": 158,
-        "saturated": false
+        "calls": 10,
+        "results_in_window": 315,
+        "saturated": true
       },
       {
         "query": "스마트공장 보급사업",
@@ -437,107 +440,107 @@
       },
       {
         "query": "FDE",
-        "calls": 2,
-        "results_in_window": 1,
+        "calls": 3,
+        "results_in_window": 34,
         "saturated": false
       },
       {
         "query": "AI 해커톤",
         "calls": 2,
-        "results_in_window": 10,
+        "results_in_window": 32,
         "saturated": false
       },
       {
         "query": "AI 부트캠프",
         "calls": 2,
-        "results_in_window": 5,
+        "results_in_window": 21,
         "saturated": false
       },
       {
         "query": "AX 인재",
-        "calls": 4,
-        "results_in_window": 15,
+        "calls": 5,
+        "results_in_window": 81,
         "saturated": false
       },
       {
         "query": "제조 AI 교육",
-        "calls": 4,
-        "results_in_window": 20,
+        "calls": 7,
+        "results_in_window": 108,
         "saturated": false
       },
       {
         "query": "AI 재교육",
         "calls": 2,
-        "results_in_window": 7,
+        "results_in_window": 35,
         "saturated": false
       },
       {
         "query": "울산 AI",
-        "calls": 5,
-        "results_in_window": 98,
+        "calls": 7,
+        "results_in_window": 172,
         "saturated": false
       },
       {
         "query": "울산 AX",
         "calls": 2,
-        "results_in_window": 1,
+        "results_in_window": 4,
         "saturated": false
       },
       {
         "query": "울산 스마트공장",
-        "calls": 3,
+        "calls": 2,
         "results_in_window": 0,
         "saturated": false
       },
       {
         "query": "울산 로봇",
         "calls": 2,
-        "results_in_window": 7,
+        "results_in_window": 16,
         "saturated": false
       },
       {
         "query": "UNIST AI",
         "calls": 2,
-        "results_in_window": 1,
+        "results_in_window": 6,
         "saturated": false
       },
       {
         "query": "울산 데이터센터",
-        "calls": 2,
-        "results_in_window": 1,
+        "calls": 3,
+        "results_in_window": 20,
         "saturated": false
       },
       {
         "query": "조선 AI",
-        "calls": 5,
-        "results_in_window": 158,
+        "calls": 8,
+        "results_in_window": 308,
         "saturated": false
       },
       {
         "query": "자동차 AI 공장",
         "calls": 4,
-        "results_in_window": 0,
+        "results_in_window": 12,
         "saturated": false
       },
       {
         "query": "석유화학 AI",
-        "calls": 2,
-        "results_in_window": 6,
+        "calls": 3,
+        "results_in_window": 35,
         "saturated": false
       },
       {
         "query": "배터리 AI 공정",
-        "calls": 2,
-        "results_in_window": 24,
+        "calls": 3,
+        "results_in_window": 21,
         "saturated": false
       },
       {
         "query": "정유 AI",
         "calls": 2,
-        "results_in_window": 5,
+        "results_in_window": 54,
         "saturated": false
       }
     ]
   },
-  "combined_candidates": 5833
+  "combined_candidates": 9520
 }
