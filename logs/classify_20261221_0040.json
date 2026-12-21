@@ -1,0 +1,22 @@
+{
+  "started_at": "2026-12-21T00:38:55.245781+00:00",
+  "total_candidates": 4364,
+  "cache_hits": 6,
+  "to_classify": 4113,
+  "failed_batches": [],
+  "finance_title_filtered_out": 245,
+  "keyword_prefilter_pass": 2938,
+  "keyword_prefilter_filtered_out": 1175,
+  "batches_api_id": "msgbatch_01PyQQdc8ycvzMEwnVJVCnqz",
+  "batches_api_group_count": 37,
+  "batches_api_timed_out": false,
+  "batches_api_input_tokens": 732774,
+  "batches_api_output_tokens": 145990,
+  "batches_api_fallback_group_count": 0,
+  "batches_api_fallback_item_count": 0,
+  "rule_capped": 1,
+  "input_tokens": 732774,
+  "output_tokens": 145990,
+  "estimated_cost_usd": 0.7314,
+  "finished_at": "2026-12-21T00:40:58.966211+00:00"
+}
