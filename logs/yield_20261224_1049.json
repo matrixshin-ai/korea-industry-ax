@@ -1,76 +1,58 @@
 {
   "rss": {
+    "https://www.asiae.co.kr/rss/industry-IT.htm": {
+      "source": "아시아경제",
+      "candidates": 100,
+      "s": 0,
+      "a": 3
+    },
     "https://www.kmib.co.kr/rss/data/kmibEcoRss.xml": {
       "source": "국민일보",
-      "candidates": 80,
+      "candidates": 77,
       "s": 0,
       "a": 0
     },
     "https://www.mbn.co.kr/rss/economy/": {
       "source": "MBN",
-      "candidates": 19,
+      "candidates": 14,
       "s": 0,
       "a": 0
     },
     "https://www.ksilbo.co.kr/rss/allArticle.xml": {
       "source": "경상일보",
-      "candidates": 194,
-      "s": 1,
-      "a": 2
+      "candidates": 199,
+      "s": 0,
+      "a": 3
     },
     "https://www.newsis.com/RSS/health.xml": {
       "source": "뉴시스",
-      "candidates": 116,
-      "s": 1,
-      "a": 4
+      "candidates": 118,
+      "s": 0,
+      "a": 3
     },
     "https://www.sedaily.com/rss/economy": {
       "source": "서울경제",
-      "candidates": 32,
+      "candidates": 36,
       "s": 0,
-      "a": 0
-    },
-    "https://biz.heraldcorp.com/rss/google/economy": {
-      "source": "헤럴드경제",
-      "candidates": 57,
-      "s": 1,
       "a": 1
-    },
-    "https://www.fnnews.com/rss/r20/fn_realnews_economy.xml": {
-      "source": "파이낸셜뉴스",
-      "candidates": 67,
-      "s": 0,
-      "a": 0
     },
     "https://www.aitimes.com/rss/allArticle.xml": {
       "source": "AI타임스",
-      "candidates": 46,
+      "candidates": 39,
       "s": 0,
-      "a": 1
-    },
-    "https://www.irobotnews.com/rss/allArticle.xml": {
-      "source": "로봇신문",
-      "candidates": 19,
-      "s": 0,
-      "a": 2
+      "a": 4
     },
     "https://www.hellot.net/data/rss/news.xml": {
       "source": "헬로티",
-      "candidates": 28,
-      "s": 4,
-      "a": 0
+      "candidates": 26,
+      "s": 0,
+      "a": 2
     },
-    "https://www.hankyung.com/feed/economy": {
-      "source": "한국경제",
-      "candidates": 50,
+    "https://kidd.co.kr/xml/news_rss.php": {
+      "source": "산업일보",
+      "candidates": 9,
       "s": 0,
       "a": 0
-    },
-    "https://www.asiae.co.kr/rss/industry-IT.htm": {
-      "source": "아시아경제",
-      "candidates": 100,
-      "s": 0,
-      "a": 8
     },
     "https://rss.donga.com/economy.xml": {
       "source": "동아일보",
@@ -82,7 +64,7 @@
       "source": "경향신문",
       "candidates": 50,
       "s": 0,
-      "a": 0
+      "a": 1
     },
     "https://www.yna.co.kr/rss/economy.xml": {
       "source": "연합뉴스",
@@ -94,29 +76,23 @@
       "source": "조선일보",
       "candidates": 97,
       "s": 0,
-      "a": 1
+      "a": 0
     },
     "https://www.seoul.co.kr/xml/rss/google_economy.xml": {
       "source": "서울신문",
-      "candidates": 38,
+      "candidates": 40,
       "s": 0,
-      "a": 1
+      "a": 2
     },
-    "https://www.segye.com/Articles/RSSList/segye_economy.xml": {
-      "source": "세계일보",
-      "candidates": 20,
+    "https://www.newsis.com/RSS/industry.xml": {
+      "source": "뉴시스",
+      "candidates": 100,
       "s": 0,
-      "a": 0
+      "a": 2
     },
-    "http://rss.edaily.co.kr/edaily_news.xml": {
-      "source": "이데일리",
-      "candidates": 41,
-      "s": 0,
-      "a": 0
-    },
-    "http://rss.etnews.com/Section901.xml": {
-      "source": "전자신문",
-      "candidates": 30,
+    "https://www.fnnews.com/rss/r20/fn_realnews_economy.xml": {
+      "source": "파이낸셜뉴스",
+      "candidates": 27,
       "s": 0,
       "a": 1
     },
@@ -124,11 +100,17 @@
       "source": "인더스트리뉴스",
       "candidates": 50,
       "s": 0,
-      "a": 0
+      "a": 1
+    },
+    "https://www.segye.com/Articles/RSSList/segye_economy.xml": {
+      "source": "세계일보",
+      "candidates": 20,
+      "s": 0,
+      "a": 1
     },
     "https://www.iusm.co.kr/rss/allArticle.xml": {
       "source": "울산매일",
-      "candidates": 46,
+      "candidates": 44,
       "s": 0,
       "a": 0
     },
@@ -136,107 +118,103 @@
       "source": "울산신문",
       "candidates": 50,
       "s": 0,
-      "a": 1
+      "a": 0
     },
     "http://www.ujeil.com/rss/allArticle.xml": {
       "source": "울산제일일보",
-      "candidates": 79,
+      "candidates": 77,
+      "s": 0,
+      "a": 3
+    },
+    "http://rss.edaily.co.kr/edaily_news.xml": {
+      "source": "이데일리",
+      "candidates": 49,
       "s": 0,
       "a": 1
     },
-    "https://www.newsis.com/RSS/industry.xml": {
-      "source": "뉴시스",
-      "candidates": 100,
+    "https://biz.heraldcorp.com/rss/google/economy": {
+      "source": "헤럴드경제",
+      "candidates": 53,
       "s": 0,
-      "a": 0
+      "a": 3
     },
-    "https://kidd.co.kr/xml/news_rss.php": {
-      "source": "산업일보",
-      "candidates": 10,
+    "https://www.irobotnews.com/rss/allArticle.xml": {
+      "source": "로봇신문",
+      "candidates": 15,
       "s": 0,
-      "a": 0
+      "a": 1
     }
   },
   "naver": {
     "\"AI 전환\"": {
-      "candidates": 948,
-      "s": 42,
-      "a": 110
+      "candidates": 770,
+      "s": 18,
+      "a": 57
     },
     "\"산업 AX\"": {
-      "candidates": 7,
-      "s": 0,
-      "a": 3
-    },
-    "\"제조 AX\"": {
-      "candidates": 31,
-      "s": 3,
-      "a": 22
-    },
-    "AX 전략": {
-      "candidates": 275,
-      "s": 0,
-      "a": 58
-    },
-    "\"제조 AI\"": {
-      "candidates": 34,
-      "s": 1,
-      "a": 11
-    },
-    "AI 공장": {
-      "candidates": 819,
-      "s": 12,
-      "a": 64
-    },
-    "AI 팩토리": {
-      "candidates": 170,
-      "s": 1,
-      "a": 9
-    },
-    "생성형 AI 제조": {
-      "candidates": 92,
-      "s": 0,
-      "a": 14
-    },
-    "자율제조": {
-      "candidates": 211,
-      "s": 0,
-      "a": 27
-    },
-    "자율공장": {
-      "candidates": 26,
-      "s": 0,
-      "a": 0
-    },
-    "자율생산": {
-      "candidates": 191,
-      "s": 0,
-      "a": 30
-    },
-    "스마트공장": {
-      "candidates": 79,
-      "s": 0,
-      "a": 0
-    },
-    "\"디지털 트윈\"": {
-      "candidates": 150,
-      "s": 0,
-      "a": 30
-    },
-    "예지보전": {
       "candidates": 9,
       "s": 0,
       "a": 0
     },
-    "피지컬 AI": {
-      "candidates": 530,
-      "s": 15,
-      "a": 64
+    "\"제조 AX\"": {
+      "candidates": 42,
+      "s": 1,
+      "a": 9
+    },
+    "AX 전략": {
+      "candidates": 454,
+      "s": 0,
+      "a": 47
+    },
+    "\"제조 AI\"": {
+      "candidates": 24,
+      "s": 0,
+      "a": 3
+    },
+    "AI 공장": {
+      "candidates": 683,
+      "s": 9,
+      "a": 69
+    },
+    "AI 팩토리": {
+      "candidates": 139,
+      "s": 0,
+      "a": 24
+    },
+    "생성형 AI 제조": {
+      "candidates": 61,
+      "s": 0,
+      "a": 9
+    },
+    "자율제조": {
+      "candidates": 253,
+      "s": 0,
+      "a": 44
+    },
+    "자율공장": {
+      "candidates": 39,
+      "s": 0,
+      "a": 2
+    },
+    "자율생산": {
+      "candidates": 312,
+      "s": 0,
+      "a": 59
+    },
+    "스마트공장": {
+      "candidates": 93,
+      "s": 0,
+      "a": 0
+    },
+    "\"디지털 트윈\"": {
+      "candidates": 226,
+      "s": 0,
+      "a": 95
     },
     "휴머노이드": {
-      "candidates": 148,
+      "candidates": 202,
       "s": 0,
-      "a": 15
+      "a": 13
     },
     "지능형 로봇": {
       "candidates": 3,
@@ -246,140 +224,155 @@
     "산업용 로봇 AI": {
       "candidates": 13,
       "s": 0,
-      "a": 1
+      "a": 0
     },
     "AIDC": {
-      "candidates": 55,
-      "s": 1,
-      "a": 11
-    },
-    "온디바이스 AI 제조": {
-      "candidates": 23,
+      "candidates": 48,
       "s": 0,
       "a": 1
     },
-    "AI 비전 검사": {
-      "candidates": 26,
+    "엣지 AI 제조": {
+      "candidates": 3,
       "s": 0,
       "a": 0
     },
-    "M.AX": {
-      "candidates": 1,
+    "AI 비전 검사": {
+      "candidates": 15,
       "s": 0,
       "a": 0
     },
     "제조 AI 지원사업": {
-      "candidates": 59,
+      "candidates": 65,
       "s": 0,
-      "a": 3
+      "a": 1
     },
     "AI 바우처": {
-      "candidates": 39,
+      "candidates": 29,
       "s": 0,
       "a": 0
     },
     "산업 AI 예산": {
-      "candidates": 224,
-      "s": 1,
-      "a": 10
-    },
-    "AI 실증": {
-      "candidates": 315,
-      "s": 0,
-      "a": 18
-    },
-    "AI 해커톤": {
-      "candidates": 41,
-      "s": 0,
-      "a": 0
-    },
-    "AI 부트캠프": {
-      "candidates": 17,
+      "candidates": 209,
       "s": 0,
       "a": 1
     },
-    "AX 인재": {
-      "candidates": 46,
-      "s": 0,
-      "a": 0
+    "AI 실증": {
+      "candidates": 278,
+      "s": 1,
+      "a": 32
     },
-    "제조 AI 교육": {
-      "candidates": 41,
-      "s": 0,
-      "a": 0
-    },
-    "AI 재교육": {
-      "candidates": 10,
-      "s": 0,
-      "a": 0
-    },
-    "울산 AI": {
-      "candidates": 166,
-      "s": 0,
-      "a": 9
-    },
-    "울산 AX": {
-      "candidates": 4,
-      "s": 0,
-      "a": 2
-    },
-    "울산 로봇": {
-      "candidates": 5,
-      "s": 0,
-      "a": 0
-    },
-    "UNIST AI": {
-      "candidates": 7,
-      "s": 0,
-      "a": 2
-    },
-    "조선 AI": {
-      "candidates": 152,
-      "s": 0,
-      "a": 4
-    },
-    "자동차 AI 공장": {
+    "FDE": {
       "candidates": 6,
       "s": 0,
       "a": 0
     },
+    "AI 해커톤": {
+      "candidates": 33,
+      "s": 0,
+      "a": 0
+    },
+    "AI 부트캠프": {
+      "candidates": 16,
+      "s": 0,
+      "a": 0
+    },
+    "AX 인재": {
+      "candidates": 34,
+      "s": 0,
+      "a": 0
+    },
+    "제조 AI 교육": {
+      "candidates": 43,
+      "s": 0,
+      "a": 0
+    },
+    "AI 재교육": {
+      "candidates": 18,
+      "s": 0,
+      "a": 0
+    },
+    "울산 AI": {
+      "candidates": 138,
+      "s": 0,
+      "a": 6
+    },
+    "울산 데이터센터": {
+      "candidates": 6,
+      "s": 0,
+      "a": 0
+    },
+    "조선 AI": {
+      "candidates": 130,
+      "s": 0,
+      "a": 2
+    },
     "석유화학 AI": {
-      "candidates": 20,
+      "candidates": 17,
       "s": 0,
       "a": 0
     },
     "배터리 AI 공정": {
-      "candidates": 9,
+      "candidates": 3,
       "s": 0,
       "a": 0
     },
     "정유 AI": {
-      "candidates": 9,
-      "s": 1,
+      "candidates": 7,
+      "s": 0,
       "a": 0
     },
     "산업 AI": {
-      "candidates": 92,
-      "s": 3,
-      "a": 11
-    },
-    "산업 데이터": {
-      "candidates": 593,
-      "s": 0,
-      "a": 27
-    },
-    "AI 데이터센터": {
-      "candidates": 343,
-      "s": 0,
+      "candidates": 878,
+      "s": 2,
       "a": 37
     },
-    "엣지 AI 제조": {
+    "피지컬 AI": {
+      "candidates": 502,
+      "s": 0,
+      "a": 59
+    },
+    "산업 데이터": {
+      "candidates": 400,
+      "s": 1,
+      "a": 16
+    },
+    "AI 데이터센터": {
+      "candidates": 401,
+      "s": 0,
+      "a": 11
+    },
+    "울산 로봇": {
+      "candidates": 4,
+      "s": 0,
+      "a": 0
+    },
+    "다크팩토리": {
+      "candidates": 1,
+      "s": 0,
+      "a": 0
+    },
+    "스마트팩토리": {
+      "candidates": 126,
+      "s": 0,
+      "a": 0
+    },
+    "소프트웨어 정의 공장": {
       "candidates": 2,
       "s": 0,
       "a": 0
     },
-    "FDE": {
-      "candidates": 4,
+    "예지보전": {
+      "candidates": 7,
+      "s": 0,
+      "a": 0
+    },
+    "제조 파운데이션 모델": {
+      "candidates": 7,
+      "s": 0,
+      "a": 0
+    },
+    "\"AI 드라이브\"": {
+      "candidates": 1,
       "s": 0,
       "a": 0
     },
@@ -388,18 +381,28 @@
       "s": 0,
       "a": 0
     },
-    "제조 파운데이션 모델": {
+    "온디바이스 AI 제조": {
+      "candidates": 1,
+      "s": 0,
+      "a": 0
+    },
+    "M.AX": {
+      "candidates": 20,
+      "s": 0,
+      "a": 1
+    },
+    "울산 AX": {
+      "candidates": 8,
+      "s": 0,
+      "a": 8
+    },
+    "UNIST AI": {
       "candidates": 3,
       "s": 0,
       "a": 0
     },
-    "스마트팩토리": {
-      "candidates": 4,
-      "s": 0,
-      "a": 0
-    },
-    "울산 데이터센터": {
-      "candidates": 6,
+    "자동차 AI 공장": {
+      "candidates": 1,
       "s": 0,
       "a": 0
     }
