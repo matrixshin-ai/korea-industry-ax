@@ -1,626 +1,159 @@
 {
-  "generated_at": "2026-12-25T10:39:56.135527+09:00",
+  "generated_at": "2026-12-26T10:33:15.061049+09:00",
   "collection_hours": 24,
-  "article_count": 168,
+  "article_count": 45,
   "stats": {
-    "classified_total": 5639,
+    "classified_total": 1849,
     "dropped_unclassified": 0,
-    "dropped_exact_duplicate": 11,
+    "dropped_exact_duplicate": 13,
     "dropped_out_of_window": 0,
-    "before_algo_dedup": 5628,
-    "after_algo_dedup": 5005,
-    "after_llm_dedup": 4891,
-    "dropped_not_published_after_regrade": 4723,
+    "before_algo_dedup": 1836,
+    "after_algo_dedup": 1706,
+    "after_llm_dedup": 1701,
+    "dropped_not_published_after_regrade": 1656,
     "dropped_invalid_section": 0,
-    "publishable_before_cap": 168,
+    "publishable_before_cap": 45,
     "publishable_before_cap_by_section": {
-      "1": 67,
-      "2": 44,
-      "3": 57
+      "1": 9,
+      "2": 18,
+      "3": 18
     },
     "daily_cap": 200,
     "dropped_over_cap": 0,
-    "finance_title_filtered": 401,
-    "rule_capped": 1,
+    "finance_title_filtered": 112,
+    "rule_capped": 0,
     "llm_dedup": {
       "ran": true,
-      "chunk_count": 3,
-      "llm_dedup_input_tokens": 15668,
-      "llm_dedup_output_tokens": 756,
-      "estimated_cost_usd": 0.0194,
-      "candidate_groups": 282,
-      "candidate_groups_skipped_no_publishable_grade": 4723,
+      "chunk_count": 1,
+      "llm_dedup_input_tokens": 3011,
+      "llm_dedup_output_tokens": 153,
+      "estimated_cost_usd": 0.0038,
+      "candidate_groups": 50,
+      "candidate_groups_skipped_no_publishable_grade": 1656,
       "chunks": [
         {
           "ids": [
-            "becec99f",
-            "da387d4f",
-            "94d50af6",
-            "461fab9c",
-            "8dedb5e4",
-            "2ce0e703",
-            "f4e522e8",
-            "2f170288",
-            "7050a2a9",
-            "3a19b19c",
-            "25e10c54",
-            "fe40da39",
-            "4b629722",
-            "475348ab",
-            "c3400701",
+            "05f51838",
+            "71230cc9",
+            "14218579",
+            "8031528b",
+            "81eca8db",
+            "09b24ce7",
+            "dec396de",
+            "773ec2a9",
+            "36814f53",
+            "f62aed7c",
+            "b6a8dbde",
+            "8b1fbc9a",
+            "1764dc18",
+            "2b399987",
             "3c73446a",
-            "d36c553a",
-            "a5442a36",
-            "a754bead",
-            "f6e829e6",
-            "11019201",
-            "10b7ca99",
-            "543b1757",
-            "b493ec74",
-            "1ad5199a",
-            "f0915a20",
-            "c2f7868e",
-            "1907bab8",
-            "eb79a05d",
-            "934865c8",
-            "094f0ec3",
-            "bd20bd67",
-            "472f35d7",
-            "56e02e8b",
-            "f72c919f",
-            "2802b335",
-            "f70006e1",
-            "b1466025",
-            "4f7a089f",
-            "dba8750d",
-            "38cc4bdb",
-            "e6efab74",
-            "7848a6c4",
-            "2f904978",
-            "6af6a5c9",
-            "a8c100b2",
-            "f442cfad",
-            "a5ee4983",
-            "1d52d258",
-            "2a872ab6",
-            "4b73d0b0",
-            "d40eee59",
-            "db0d0665",
-            "baed566f",
-            "79f5db93",
-            "58f9bd3f",
-            "fdc1191c",
-            "845d4a29",
-            "c4ed1e4a",
-            "cd0d9a93",
-            "89c14952",
-            "219bf685",
-            "a9dab778",
-            "76a0708e",
-            "e215e65d",
-            "0f22d9cd",
-            "baf5fe1c",
-            "a560e210",
-            "74f58918",
-            "0d67c246",
-            "cef453ab",
+            "92d16a7b",
+            "eb404840",
+            "471cab97",
+            "7404a3cf",
+            "e0a13a65",
+            "603a84e2",
+            "64250362",
+            "9dbdec46",
+            "60f05925",
+            "9d32ec77",
             "1c33425f",
-            "1dfc98f3",
-            "0f5e8f94",
-            "f4433dfa",
-            "b21a2101",
-            "2bf8cb89",
-            "efdfe247",
-            "dec96651",
-            "82c8838e",
-            "cc6ec21a",
-            "aca92f05",
-            "bb985ae8",
-            "8d4b7b1c",
+            "d375c4ae",
+            "0f22d9cd",
+            "79ccc083",
+            "8cd61e92",
+            "b4368508",
+            "93497d70",
+            "1dfa09d4",
+            "710d800f",
+            "81df9991",
+            "5a9e2757",
+            "6b09f99b",
+            "38d2077d",
+            "4b629722",
+            "744f35eb",
+            "4f2a57bc",
             "7bbdc96b",
             "52243bcf",
-            "d618b63d",
-            "9be0106b",
-            "ceb639cc",
-            "ee94d13f",
-            "47a13276",
-            "20c99ab6",
-            "e2944f94",
-            "0a998b02",
-            "e0a13a65",
-            "60eb14b9",
-            "0584ad20",
-            "20cae5c1",
-            "103d73e7",
-            "188af45e"
-          ],
-          "groups": [
-            [
-              "8dedb5e4",
-              "da387d4f",
-              "94d50af6",
-              "461fab9c",
-              "2ce0e703",
-              "f4e522e8",
-              "3a19b19c"
-            ],
-            [
-              "4f7a089f",
-              "b1466025",
-              "dba8750d"
-            ],
-            [
-              "7848a6c4",
-              "e6efab74",
-              "2f904978",
-              "6af6a5c9",
-              "a8c100b2"
-            ],
-            [
-              "1d52d258",
-              "a5ee4983",
-              "2a872ab6",
-              "4b73d0b0",
-              "d40eee59",
-              "db0d0665"
-            ],
-            [
-              "845d4a29",
-              "baed566f",
-              "79f5db93",
-              "58f9bd3f",
-              "fdc1191c",
-              "c4ed1e4a",
-              "cd0d9a93",
-              "89c14952",
-              "219bf685",
-              "a9dab778",
-              "76a0708e",
-              "e215e65d",
-              "0f22d9cd",
-              "baf5fe1c",
-              "a560e210",
-              "74f58918",
-              "0d67c246",
-              "cef453ab",
-              "1c33425f",
-              "1dfc98f3",
-              "0f5e8f94"
-            ],
-            [
-              "2bf8cb89",
-              "b21a2101"
-            ],
-            [
-              "9be0106b",
-              "ceb639cc"
-            ],
-            [
-              "20c99ab6",
-              "47a13276"
-            ],
-            [
-              "60eb14b9",
-              "0584ad20",
-              "20cae5c1",
-              "103d73e7"
-            ]
-          ]
-        },
-        {
-          "ids": [
-            "97444d00",
-            "0295ee35",
-            "8f5d7a9a",
-            "6ce1b536",
-            "ab9f9718",
-            "7387b477",
-            "0ab03ea2",
-            "7404a3cf",
-            "f5880dfe",
-            "efe34c82",
-            "9dbdec46",
-            "c782a87d",
-            "0cae249c",
-            "80f8e5bc",
-            "f3169c1a",
-            "fb6a65eb",
-            "cc3e29da",
-            "29a7d24e",
-            "9eeb34f4",
-            "7edd0ee4",
-            "f9920dca",
-            "125d68c8",
-            "642d1a28",
-            "536165a5",
-            "96e071a0",
-            "895e1dfa",
-            "6fb8dec7",
-            "0e02e1ab",
-            "a83034fd",
-            "614768c8",
-            "202547d2",
-            "a2448fe2",
-            "e8685250",
-            "6a4c0311",
-            "7b50373b",
-            "056ba30e",
-            "5d0d215f",
-            "c671c7c3",
-            "c24fc8f7",
-            "e6c8e0a5",
-            "24757475",
-            "71230cc9",
-            "9d665c26",
-            "ee2fd6d0",
+            "02a88ef5",
             "34cc9374",
-            "c999508f",
-            "4cb86717",
-            "f6480584",
-            "8b04a7c6",
-            "505110c9",
-            "1663cbad",
-            "6d90e8b9",
-            "ec2adfd8",
-            "765d89a6",
-            "d2fa31f3",
-            "2aa88680",
-            "b7fbd43e",
-            "9e29f2cd",
-            "93f1630f",
-            "0e8e6a48",
-            "a853ba50",
-            "773d295a",
-            "578ef61c",
-            "a2495856",
-            "ef5ffdf6",
-            "4deb9624",
-            "67922da2",
-            "a16044b8",
-            "29cb245e",
-            "57f1c1ce",
-            "4b5bf635",
-            "f4cd5d07",
-            "0145a433",
-            "1186d603",
-            "a8ea4d6f",
-            "cd407ddf",
-            "e4470500",
-            "09514553",
-            "b5f69492",
-            "684ef698",
-            "c1eb2fa1",
-            "18741b80",
-            "3a8339c0",
-            "df92756e",
-            "309f2a91",
-            "f93f0818",
-            "ff82329e",
-            "2d4e24c6",
-            "08fc583c",
-            "c3091d79",
-            "107cf98c",
-            "088c78e3",
-            "0b8aa78f",
-            "d770b7fd",
-            "a6ade0c1",
-            "c7e41fdf",
-            "8338153d",
-            "c725357d",
-            "54fd889f",
-            "10a37474"
+            "0396381d",
+            "000bdc28",
+            "e46213c7",
+            "647b07cf",
+            "1efdc066"
           ],
           "groups": [
             [
-              "97444d00",
-              "0295ee35",
-              "8f5d7a9a"
-            ],
-            [
-              "6ce1b536",
-              "ab9f9718",
-              "7387b477"
-            ],
-            [
-              "0cae249c",
-              "c782a87d"
-            ],
-            [
-              "f3169c1a",
-              "80f8e5bc"
-            ],
-            [
-              "9eeb34f4",
-              "fb6a65eb",
-              "cc3e29da",
-              "29a7d24e",
-              "7edd0ee4",
-              "f9920dca",
-              "125d68c8",
-              "642d1a28"
-            ],
-            [
-              "96e071a0",
-              "895e1dfa"
-            ],
-            [
-              "0e02e1ab",
-              "a83034fd"
-            ],
-            [
-              "a2448fe2",
-              "202547d2",
-              "e8685250",
-              "6a4c0311",
-              "7b50373b",
-              "056ba30e",
-              "5d0d215f",
-              "c671c7c3"
-            ],
-            [
-              "ee2fd6d0",
-              "9d665c26"
-            ],
-            [
-              "505110c9",
-              "f6480584",
-              "8b04a7c6"
-            ],
-            [
-              "6d90e8b9",
-              "ec2adfd8"
-            ],
-            [
-              "9e29f2cd",
-              "93f1630f",
-              "0e8e6a48"
-            ],
-            [
-              "a2495856",
-              "a853ba50",
-              "578ef61c"
-            ],
-            [
-              "e4470500",
-              "4b5bf635",
-              "f4cd5d07",
-              "0145a433",
-              "1186d603",
-              "a8ea4d6f",
-              "cd407ddf"
-            ],
-            [
-              "c1eb2fa1",
-              "684ef698",
-              "18741b80",
-              "3a8339c0"
-            ],
-            [
-              "309f2a91",
-              "f93f0818"
-            ],
-            [
-              "08fc583c",
-              "2d4e24c6",
-              "c3091d79",
-              "107cf98c",
-              "088c78e3",
-              "0b8aa78f",
-              "d770b7fd"
-            ],
-            [
-              "c725357d",
-              "54fd889f"
-            ]
-          ]
-        },
-        {
-          "ids": [
-            "cd4f04da",
-            "483548bf",
-            "1de9dc0c",
-            "246ff868",
-            "e7aa6cd5",
-            "79760a05",
-            "2092b7d9",
-            "09b24ce7",
-            "1af6c293",
-            "eec23cbe",
-            "5882d720",
-            "db2d8720",
-            "1d0ae47f",
-            "7ed92da8",
-            "dedeaedb",
-            "40eab173",
-            "313677b7",
-            "3b26142d",
-            "ab41b303",
-            "e63e0750",
-            "cadfaf0f",
-            "491bf05d",
-            "385bcc56",
-            "03c7b7e2",
-            "fde43f8f",
-            "ac0f602f",
-            "9791276e",
-            "4d8beee3",
-            "175acd9c",
-            "81df9991",
-            "ee8ed955",
-            "64250362",
-            "7a1db4b0",
-            "05f51838",
-            "2f83041b",
-            "8154ed0f",
-            "93b98def",
-            "93497d70",
-            "3c7b9a94",
-            "5d26c242",
-            "e0ee2cb5",
-            "50b6164a",
-            "fcc885e9",
-            "eb21ba4f",
-            "8b1d436a",
-            "b18ca0f5",
-            "d889f17d",
-            "fa75a303",
-            "48f8a216",
-            "11ea9eab",
-            "3ef9f42a",
-            "e861916c",
-            "03093407",
-            "1346632d",
-            "7e7e2f69",
-            "531ceb65",
-            "9d868957",
-            "09245c3e",
-            "467909fb",
-            "24a54201",
-            "c9544705",
-            "9554c60b",
-            "b9ee8561",
-            "f6aae404",
-            "77a04bb6",
-            "4707fb71",
-            "f516022e",
-            "ca5af066",
-            "5a9e2757",
-            "c46d50db",
-            "b6a8dbde",
-            "8f338018",
-            "38d2077d",
-            "744f35eb",
-            "f7741968",
-            "72cb4211",
-            "cbb7e2f6",
-            "6b1b153d",
-            "ef35b20d",
-            "76e18a76",
-            "af269518",
-            "5d32fea8"
-          ],
-          "groups": [
-            [
-              "79760a05",
-              "cd4f04da",
-              "483548bf",
-              "1de9dc0c",
-              "246ff868",
-              "e7aa6cd5"
-            ],
-            [
-              "1d0ae47f",
-              "db2d8720",
-              "7ed92da8",
-              "dedeaedb",
-              "40eab173",
-              "313677b7"
-            ],
-            [
-              "3b26142d",
-              "ab41b303"
-            ],
-            [
-              "491bf05d",
-              "cadfaf0f",
-              "385bcc56",
-              "03c7b7e2",
-              "fde43f8f",
-              "ac0f602f"
-            ],
-            [
-              "4d8beee3",
-              "175acd9c"
-            ],
-            [
-              "50b6164a",
-              "fcc885e9"
-            ],
-            [
-              "eb21ba4f",
-              "8b1d436a"
-            ],
-            [
-              "1346632d",
-              "03093407"
-            ],
-            [
-              "9d868957",
-              "09245c3e"
-            ],
-            [
-              "f6aae404",
-              "b9ee8561"
-            ],
-            [
-              "f516022e",
-              "4707fb71"
-            ],
-            [
-              "f7741968",
-              "72cb4211"
+              "36814f53",
+              "dec396de",
+              "773ec2a9",
+              "f62aed7c",
+              "b6a8dbde",
+              "8b1fbc9a"
             ]
           ]
         }
       ]
     },
     "published_grade_counts": {
-      "S": 7,
-      "A": 161
+      "S": 1,
+      "A": 44
     },
     "candidates_by_channel": {
-      "rss": 1078,
-      "naver": 4561,
+      "rss": 526,
+      "naver": 1323,
       "unknown": 0
     },
     "published_by_channel": {
-      "rss": 7,
-      "naver": 161,
+      "rss": 5,
+      "naver": 40,
       "unknown": 0
     },
-    "published_merged_group_count": 43,
-    "published_related_item_count": 182,
-    "classify_cost_usd": 0.7276,
-    "llm_dedup_cost_usd": 0.0194,
-    "total_estimated_cost_usd": 0.747,
+    "published_merged_group_count": 2,
+    "published_related_item_count": 6,
+    "classify_cost_usd": 0.2038,
+    "llm_dedup_cost_usd": 0.0038,
+    "total_estimated_cost_usd": 0.2076,
     "rss": {
       "feed_count": 26,
-      "candidates": 1078,
+      "candidates": 526,
       "feeds": [
         {
           "source": "한국경제",
           "url": "https://www.hankyung.com/feed/economy",
           "status": "ok",
           "entries": 50,
-          "within_window": 50
+          "within_window": 46
         },
         {
           "source": "아시아경제",
           "url": "https://www.asiae.co.kr/rss/industry-IT.htm",
           "status": "ok",
           "entries": 100,
-          "within_window": 87
+          "within_window": 20
         },
         {
           "source": "동아일보",
           "url": "https://rss.donga.com/economy.xml",
           "status": "ok",
           "entries": 50,
-          "within_window": 50
+          "within_window": 32
         },
         {
           "source": "경향신문",
           "url": "https://www.khan.co.kr/rss/rssdata/economy_news.xml",
           "status": "ok",
           "entries": 50,
-          "within_window": 48
+          "within_window": 15
         },
         {
           "source": "국민일보",
           "url": "https://www.kmib.co.kr/rss/data/kmibEcoRss.xml",
           "status": "ok",
           "entries": 100,
-          "within_window": 51
+          "within_window": 26
         },
         {
           "source": "MBN",
@@ -634,21 +167,21 @@
           "url": "https://www.yna.co.kr/rss/economy.xml",
           "status": "ok",
           "entries": 120,
-          "within_window": 120
+          "within_window": 29
         },
         {
           "source": "조선일보",
           "url": "https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml",
           "status": "ok",
           "entries": 100,
-          "within_window": 95
+          "within_window": 64
         },
         {
           "source": "서울신문",
           "url": "https://www.seoul.co.kr/xml/rss/google_economy.xml",
           "status": "ok",
           "entries": 38,
-          "within_window": 38
+          "within_window": 14
         },
         {
           "source": "세계일보",
@@ -669,14 +202,14 @@
           "url": "https://www.ulsanpress.net/rss/allArticle.xml",
           "status": "ok",
           "entries": 50,
-          "within_window": 2
+          "within_window": 0
         },
         {
           "source": "경상일보",
           "url": "https://www.ksilbo.co.kr/rss/allArticle.xml",
           "status": "ok",
           "entries": 200,
-          "within_window": 118
+          "within_window": 13
         },
         {
           "source": "울산제일일보",
@@ -689,21 +222,22 @@
           "source": "뉴시스",
           "url": "https://www.newsis.com/RSS/industry.xml",
           "status": "ok",
-          "entries": 100,
-          "within_window": 100
+          "entries": 55,
+          "within_window": 47
         },
         {
           "source": "뉴시스",
           "url": "https://www.newsis.com/RSS/health.xml",
           "status": "ok",
-          "entries": 72,
-          "within_window": 61
+          "entries": 33,
+          "within_window": 28
         },
         {
           "source": "서울경제",
           "url": "https://www.sedaily.com/rss/economy",
-          "status": "fail",
-          "error": "parse failed: <unknown>:54:2: mismatched tag"
+          "status": "ok",
+          "entries": 50,
+          "within_window": 17
         },
         {
           "source": "이데일리",
@@ -716,152 +250,149 @@
           "source": "헤럴드경제",
           "url": "https://biz.heraldcorp.com/rss/google/economy",
           "status": "ok",
-          "entries": 66,
-          "within_window": 28
+          "entries": 33,
+          "within_window": 17
         },
         {
           "source": "파이낸셜뉴스",
           "url": "https://www.fnnews.com/rss/r20/fn_realnews_economy.xml",
           "status": "ok",
-          "entries": 13,
-          "within_window": 13
+          "entries": 2,
+          "within_window": 2
         },
         {
           "source": "전자신문",
           "url": "http://rss.etnews.com/Section901.xml",
           "status": "ok",
-          "entries": 30,
-          "within_window": 30
+          "entries": 28,
+          "within_window": 28
         },
         {
           "source": "AI타임스",
           "url": "https://www.aitimes.com/rss/allArticle.xml",
           "status": "ok",
           "entries": 50,
-          "within_window": 34
+          "within_window": 23
         },
         {
           "source": "로봇신문",
           "url": "https://www.irobotnews.com/rss/allArticle.xml",
           "status": "ok",
           "entries": 50,
-          "within_window": 23
+          "within_window": 6
         },
         {
           "source": "헬로티",
           "url": "https://www.hellot.net/data/rss/news.xml",
-          "status": "fail",
-          "error": "parse failed: <urlopen error [Errno 110] Connection timed out>"
+          "status": "ok",
+          "entries": 50,
+          "within_window": 2
         },
         {
           "source": "산업일보",
           "url": "https://kidd.co.kr/xml/news_rss.php",
           "status": "ok",
           "entries": 10,
-          "within_window": 6
+          "within_window": 4
         },
         {
           "source": "인더스트리뉴스",
           "url": "https://www.industrynews.co.kr/rss/allArticle.xml",
           "status": "ok",
           "entries": 50,
-          "within_window": 50
+          "within_window": 19
         }
       ]
     },
     "naver": {
       "attempted": true,
       "query_count": 56,
-      "candidates": 4650,
-      "total_calls": 182,
-      "saturated_queries": [
-        "산업 AI",
-        "산업 데이터",
-        "AI 데이터센터"
-      ],
+      "candidates": 1361,
+      "total_calls": 128,
+      "saturated_queries": [],
       "queries": [
         {
           "query": "\"AI 전환\"",
-          "calls": 8,
-          "results_in_window": 651,
+          "calls": 2,
+          "results_in_window": 72,
           "saturated": false
         },
         {
           "query": "\"산업 AX\"",
           "calls": 2,
-          "results_in_window": 5,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "\"제조 AX\"",
           "calls": 2,
-          "results_in_window": 6,
+          "results_in_window": 4,
           "saturated": false
         },
         {
           "query": "AX 전략",
-          "calls": 8,
-          "results_in_window": 379,
+          "calls": 2,
+          "results_in_window": 64,
           "saturated": false
         },
         {
           "query": "\"AI 드라이브\"",
-          "calls": 1,
+          "calls": 2,
           "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "\"제조 AI\"",
           "calls": 2,
-          "results_in_window": 7,
+          "results_in_window": 3,
           "saturated": false
         },
         {
           "query": "산업 AI",
-          "calls": 10,
-          "results_in_window": 927,
-          "saturated": true
+          "calls": 9,
+          "results_in_window": 734,
+          "saturated": false
         },
         {
           "query": "AI 공장",
-          "calls": 6,
-          "results_in_window": 326,
+          "calls": 3,
+          "results_in_window": 44,
           "saturated": false
         },
         {
           "query": "AI 팩토리",
-          "calls": 3,
-          "results_in_window": 53,
+          "calls": 2,
+          "results_in_window": 4,
           "saturated": false
         },
         {
           "query": "생성형 AI 제조",
-          "calls": 3,
-          "results_in_window": 43,
+          "calls": 2,
+          "results_in_window": 8,
           "saturated": false
         },
         {
           "query": "자율제조",
-          "calls": 4,
-          "results_in_window": 138,
+          "calls": 2,
+          "results_in_window": 28,
           "saturated": false
         },
         {
           "query": "자율공장",
-          "calls": 3,
-          "results_in_window": 34,
+          "calls": 2,
+          "results_in_window": 6,
           "saturated": false
         },
         {
           "query": "자율생산",
-          "calls": 5,
-          "results_in_window": 150,
+          "calls": 3,
+          "results_in_window": 41,
           "saturated": false
         },
         {
           "query": "다크팩토리",
-          "calls": 2,
-          "results_in_window": 1,
+          "calls": 1,
+          "results_in_window": 0,
           "saturated": false
         },
         {
@@ -873,31 +404,31 @@
         {
           "query": "스마트팩토리",
           "calls": 2,
-          "results_in_window": 17,
+          "results_in_window": 4,
           "saturated": false
         },
         {
           "query": "스마트공장",
-          "calls": 4,
-          "results_in_window": 62,
+          "calls": 2,
+          "results_in_window": 11,
           "saturated": false
         },
         {
           "query": "소프트웨어 정의 공장",
           "calls": 2,
-          "results_in_window": 2,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "\"디지털 트윈\"",
           "calls": 2,
-          "results_in_window": 45,
+          "results_in_window": 3,
           "saturated": false
         },
         {
           "query": "예지보전",
           "calls": 2,
-          "results_in_window": 5,
+          "results_in_window": 1,
           "saturated": false
         },
         {
@@ -908,26 +439,26 @@
         },
         {
           "query": "피지컬 AI",
-          "calls": 7,
-          "results_in_window": 255,
+          "calls": 3,
+          "results_in_window": 28,
           "saturated": false
         },
         {
           "query": "휴머노이드",
-          "calls": 4,
-          "results_in_window": 99,
+          "calls": 2,
+          "results_in_window": 20,
           "saturated": false
         },
         {
           "query": "지능형 로봇",
           "calls": 2,
-          "results_in_window": 9,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "산업용 로봇 AI",
           "calls": 2,
-          "results_in_window": 8,
+          "results_in_window": 0,
           "saturated": false
         },
         {
@@ -944,68 +475,68 @@
         },
         {
           "query": "산업 데이터",
-          "calls": 10,
-          "results_in_window": 450,
-          "saturated": true
+          "calls": 6,
+          "results_in_window": 93,
+          "saturated": false
         },
         {
           "query": "AI 데이터센터",
-          "calls": 10,
-          "results_in_window": 379,
-          "saturated": true
+          "calls": 5,
+          "results_in_window": 97,
+          "saturated": false
         },
         {
           "query": "AIDC",
           "calls": 2,
-          "results_in_window": 2,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "온디바이스 AI 제조",
           "calls": 2,
-          "results_in_window": 9,
+          "results_in_window": 3,
           "saturated": false
         },
         {
           "query": "엣지 AI 제조",
           "calls": 2,
-          "results_in_window": 6,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "AI 비전 검사",
           "calls": 2,
-          "results_in_window": 5,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "M.AX",
           "calls": 2,
-          "results_in_window": 4,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "제조 AI 지원사업",
-          "calls": 3,
-          "results_in_window": 16,
+          "calls": 2,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "AI 바우처",
           "calls": 2,
-          "results_in_window": 25,
+          "results_in_window": 3,
           "saturated": false
         },
         {
           "query": "산업 AI 예산",
-          "calls": 5,
-          "results_in_window": 80,
+          "calls": 2,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "AI 실증",
-          "calls": 6,
-          "results_in_window": 121,
+          "calls": 2,
+          "results_in_window": 8,
           "saturated": false
         },
         {
@@ -1023,43 +554,43 @@
         {
           "query": "AI 해커톤",
           "calls": 2,
-          "results_in_window": 16,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "AI 부트캠프",
           "calls": 2,
-          "results_in_window": 10,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "AX 인재",
-          "calls": 4,
-          "results_in_window": 31,
+          "calls": 2,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "제조 AI 교육",
-          "calls": 3,
-          "results_in_window": 20,
+          "calls": 2,
+          "results_in_window": 3,
           "saturated": false
         },
         {
           "query": "AI 재교육",
           "calls": 2,
-          "results_in_window": 18,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "울산 AI",
-          "calls": 4,
-          "results_in_window": 112,
+          "calls": 2,
+          "results_in_window": 21,
           "saturated": false
         },
         {
           "query": "울산 AX",
           "calls": 2,
-          "results_in_window": 2,
+          "results_in_window": 0,
           "saturated": false
         },
         {
@@ -1071,25 +602,25 @@
         {
           "query": "울산 로봇",
           "calls": 2,
-          "results_in_window": 1,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "UNIST AI",
           "calls": 2,
-          "results_in_window": 4,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "울산 데이터센터",
           "calls": 2,
-          "results_in_window": 1,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "조선 AI",
-          "calls": 4,
-          "results_in_window": 100,
+          "calls": 3,
+          "results_in_window": 44,
           "saturated": false
         },
         {
@@ -1101,19 +632,19 @@
         {
           "query": "석유화학 AI",
           "calls": 2,
-          "results_in_window": 5,
+          "results_in_window": 1,
           "saturated": false
         },
         {
           "query": "배터리 AI 공정",
           "calls": 2,
-          "results_in_window": 3,
+          "results_in_window": 0,
           "saturated": false
         },
         {
           "query": "정유 AI",
           "calls": 2,
-          "results_in_window": 6,
+          "results_in_window": 4,
           "saturated": false
         }
       ]
@@ -1123,153 +654,6 @@
     "1": {
       "label": "기업·현장",
       "items": [
-        {
-          "title": "[단독]LS일렉트릭, 청주공장 내년 다크팩토리 전환 추진…휴머노이드 투입한다",
-          "summary": "LS일렉트릭이 내년부터 청주사업장을 중심으로 인공지능(AI)과 로봇이 스스로 판단하고 작업하는 '다크팩토리' 전환에 착수한다. 사람이 상주하지 않아 '불 꺼진 공장'으로 불리는 무인 자율공장을 구현하기 위해 공장 데이터를 통합하고 AI 운영 시스템과 휴머노이드 로봇을 도입한다. 24일 업계에 따르면 LS일렉트릭은 내년 청주사업장에 다크팩토리 구현에 필요한 데이터 관리 체계와 AI 운영 시스템을 구축할 예정이다. 휴머노이드 로봇의 연구개발(R&amp;D)을 위한 학습 환경과 시범 생산라인도 마련한다. 공장 데이터 통합·'디지털 브레인",
-          "link": "https://view.asiae.co.kr/article/2026122318204873987",
-          "source": "아시아경제",
-          "published": "2026-12-24T10:48:22+09:00",
-          "grade": "S",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "충북",
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [
-            "자율제조",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "LS일렉트릭-청주공장 다크팩토리 전환-휴머노이드",
-          "related": [
-            {
-              "source": "서울경제",
-              "link": "https://www.sedaily.com/article/20130794?ref=naver"
-            }
-          ],
-          "score": 100
-        },
-        {
-          "title": "9년 소송 마침표 찍은 날, 최태원은 AI에 '100억달러'를 쐈다",
-          "summary": "SK이노베이션 울산컴플렉스(울산CLX) FCC공장 전경. 사진=SK이노베이션 ◇반도체에서 전력까지···내년 울산서 가동하는 최태원의 AI 구상 최 회장이 그리는 큰 그림은 지난달 열린 최고경영자(CEO) 세미나에서 윤곽이...",
-          "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331323",
-          "source": "pointdaily.co.kr",
-          "published": "2026-12-24T15:46:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 10,
-          "industry": "석유화학",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 1,
-          "evidence": "SK이노베이션-AI 100억달러투자-울산CLX",
-          "related": [
-            {
-              "source": "kdpress.co.kr",
-              "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210514"
-            },
-            {
-              "source": "bloter.net",
-              "link": "https://www.bloter.net/news/articleView.html?idxno=682358"
-            },
-            {
-              "source": "newscape.co.kr",
-              "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126771"
-            },
-            {
-              "source": "mydaily.co.kr",
-              "link": "https://www.mydaily.co.kr/page/view/2026122414572500681"
-            },
-            {
-              "source": "헤럴드경제",
-              "link": "https://biz.heraldcorp.com/article/10979585?ref=naver"
-            }
-          ],
-          "score": 90
-        },
-        {
-          "title": "[단독] 현대차·기아, '이포레스트센터' 간판 바꾼다…로봇·에너지 기술...",
-          "summary": "개별 생산설비 자동화뿐 아니라 생산·물류·품질관리 등 제조공정 전반을 SW와 데이터로 연결하고 AI를 활용해 공장 운영을 최적화하는 것이 핵심이다. 한편 현대차그룹은 지난 17일 2026년 정기 임원인사를 단행했다....",
-          "link": "https://www.ddaily.co.kr/page/view/2026122410530517791",
-          "source": "ddaily.co.kr",
-          "published": "2026-12-24T11:22:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 10,
-          "industry": "자동차",
-          "tech": [
-            "자율제조"
-          ],
-          "core": 1,
-          "evidence": "현대차-AI 공장최적화-울산생산현장",
-          "related": [],
-          "score": 90
-        },
-        {
-          "title": "동남권 성장엔진 사업화 151억 원 투입…지역주력산업 중소기업 컨소 2...",
-          "summary": "동남권 성장엔진은 첨단 조선·해운으로, 부산의 극한용 선박부품·지능형 물류로봇, 울산의 친환경 스마트선박 기자재, 경남의 지능형 자율제조 분야를 연계해 조선사 현장 실증과 공급망 진입을 지원합니다. 참여를...",
-          "link": "http://news.lghellovision.net/news/articleView.html?idxno=567329",
-          "source": "news.lghellovision.net",
-          "published": "2026-12-24T10:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "조선",
-          "tech": [
-            "로봇",
-            "자율제조"
-          ],
-          "core": 1,
-          "evidence": "울산-친환경스마트선박기자재·지능형자율제조-동남권 중소기업",
-          "related": [
-            {
-              "source": "seoulfn.com",
-              "link": "https://www.seoulfn.com/news/articleView.html?idxno=646761"
-            }
-          ],
-          "score": 88
-        },
-        {
-          "title": "[세 번째 엔진, 정의선] \"놀라움에서 신뢰로\", 아틀라스의 진화",
-          "summary": "2022년 8월 현대차그룹은 미국 매사추세츠(Massachusetts)주 케임브리지(Cambridge)에 보스턴다이내믹스 AI연구소를... 실험실의 성공을 공장과 물류창고로 가져가려면 더 많은 검증이 필요했다. 물건의 모양과 무게가 달라지고...",
-          "link": "https://www.globale.co.kr/news/articleView.html?idxno=40945",
-          "source": "globale.co.kr",
-          "published": "2026-12-24T09:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "자동차",
-          "tech": [
-            "로봇"
-          ],
-          "core": 1,
-          "evidence": "현대차-휴머노이드아틀라스공장학습-울산공장",
-          "related": [
-            {
-              "source": "매일경제",
-              "link": "https://www.mk.co.kr/article/12241856"
-            },
-            {
-              "source": "todayeconomic.com",
-              "link": "https://www.todayeconomic.com/news/article.html?no=33435"
-            }
-          ],
-          "score": 88
-        },
         {
           "title": "[CES 2027] 현대차그룹 '아틀라스' 어디까지 왔나…양산 채비에 부품 사...",
           "summary": "현대자동차그룹이 휴머노이드 양산 계획을 공개한 이후 로봇의 현장 적용과 핵심부품 공급을 구체화하고... 25일 관련 업계에 따르면 현대차그룹은 올해 휴머노이드의 양산 기반을 다져온 데 이어 내년에는...",
@@ -1292,330 +676,94 @@
           "score": 80
         },
         {
-          "title": "삼성 휴머노이드, 美 안보규제 뚫었다",
-          "summary": "국내 휴머노이드의 미국 수출길을 뚫었다. 삼성전자가 내년 1월 라스베이거스에서 열리는 CES 2027에서 자체 개발 휴머노이드를 처음 공개할 예정인데 자회사가 먼저 규제 문턱을 넘어 삼성의 미 시장 진출뿐 아니라...",
-          "link": "https://www.sedaily.com/article/20130872?ref=naver",
-          "source": "서울경제",
-          "published": "2026-12-24T17:02:00+09:00",
+          "title": "'일하는 AI' 뜬다…CES에 주목하는 증권가",
+          "summary": "이번 전시회에선 피지컬 인공지능(AI)이 화두로 떠오르면서 로봇, 자율주행 등과 관련한 기술이 주목 받을... 미국 테네시주 세탁기 공장에선 클로이드의 기술검증(PoC)을 진행하며 산업 현장으로의 확대 방안을...",
+          "link": "https://www.edaily.co.kr/News/Read?newsId=01230006645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "source": "이데일리",
+          "published": "2026-12-26T10:02:00+09:00",
           "grade": "A",
           "m": "주제",
           "section": 1,
           "region": "전국",
           "loc": null,
           "ulsan_score": 0,
-          "industry": "자동차",
+          "industry": "기타",
           "tech": [
-            "로봇"
+            "피지컬AI"
           ],
-          "core": 1,
-          "evidence": "삼성-휴머노이드 미수출-규제통과",
+          "core": 0,
+          "evidence": "클로이드-피지컬AI 세탁기공장-PoC",
           "related": [],
-          "score": 80
+          "score": 70
         },
         {
-          "title": "현대모비스, 미래차 투자 결실 맺는다…전동화·전장 수익성 본격 개선",
-          "summary": "현대모비스는 보스턴다이나믹스의 휴머노이드 로봇 아틀라스에 들어가는 액추에이터 공급을 추진하고 있다. 액추에이터는 전기적 신호를 실제 움직임으로 전환하는 구동장치로 로봇의 동작과 정밀도를 결정하는 핵심...",
-          "link": "https://www.press9.kr/news/articleView.html?idxno=90954",
-          "source": "press9.kr",
-          "published": "2026-12-24T15:00:00+09:00",
+          "title": "삼성·LG·SK·HD현대 뭉친 'K-휴머노이드 연합'…미·중 피지컬 AI 공세...",
+          "summary": "올해 6월 반도체, AI 데이터센터와 함께 피지컬 AI를 3대 메가프로젝트로 선정하고 업종별 AI 로봇 보급(M.AX), 데이터 팩토리·취약 부품 개발(Master), 생산 클러스터·공공 선도구매(Mass Production)로 구성된 '3M 전략'을...",
+          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308851",
+          "source": "financialpost.co.kr",
+          "published": "2026-12-26T07:00:00+09:00",
           "grade": "A",
           "m": "주제",
           "section": 1,
           "region": "전국",
           "loc": null,
           "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "로봇"
-          ],
-          "core": 1,
-          "evidence": "현대모비스-액추에이터-아틀라스",
-          "related": [],
-          "score": 80
-        },
-        {
-          "title": "‘안전 목적’ AI CCTV 도입, 왜 노사ㆍ원하청 새 불씨됐나",
-          "summary": "서명 직전 멈춘 조선업 노사정 첫 합의 조선업 노사정 협의체는 지난 15일 제2차 운영협의체 회의를 열고 '안전한 조선현장을 위한 노사정 공동선언'과 'AI 기술 활용 조선소 안전관리 시범사업 공통기준'에 서명할...",
-          "link": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=124&in_cate2=0&gopage=1&bi_pidx=39862",
-          "source": "worklaw.co.kr",
-          "published": "2026-12-24T14:58:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "조선",
-          "tech": [
-            "기타"
-          ],
-          "core": 1,
-          "evidence": "조선업계-AI CCTV 안전관리-현장",
-          "related": [],
-          "score": 80
-        },
-        {
-          "title": "한국남동발전, 발전소 AI·로봇 도입 확대… \"현장 혁신 추진\"",
-          "summary": "한국남동발전은 지난 23일 경남 진주 본사에서 이현빈 사장을 비롯한 경영진과 AX전략위원회 위원 등이 참석한 가운데 '2026년 제2차 AX전략위원회'를 열었다고 24일 밝혔다. 이번 위원회는 '가능성을 넘어, AX를 통한...",
-          "link": "https://www.newscj.com/news/articleView.html?idxno=3460317",
-          "source": "newscj.com",
-          "published": "2026-12-24T13:44:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경남",
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "로봇",
-            "디지털트윈"
-          ],
-          "core": 1,
-          "evidence": "한국남동발전-AI·로봇도입-발전소현장",
-          "related": [],
-          "score": 80
-        },
-        {
-          "title": "무보, 두산에너빌리티 가스터빈 공장 AX에 866억원 금융지원",
-          "summary": "무보는 AI 전환(AX)에 나서는 수출기업의 초기 투자 부담을 덜기 위해 정책금융 지원을 확대할 방침이다. 장영진 무보 사장은 “제조업의 AI 전환은 우리 기업의 수출경쟁력을 좌우할 핵심 과제”라며 “이번...",
-          "link": "https://www.etnews.com/20261224000116",
-          "source": "전자신문",
-          "published": "2026-12-24T12:55:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 1,
-          "evidence": "두산에너빌리티-가스터빈공장AX-수출기업",
-          "related": [
-            {
-              "source": "KBS",
-              "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747351&ref=A"
-            }
-          ],
-          "score": 80
-        },
-        {
-          "title": "한국남동발전, AI 에이전트·디지털트윈 성과 점검…내년 과제 논의",
-          "summary": "한국남동발전은 23일 경남 진주 본사에서 이현빈 사장과 경영진, AX전략위원회 위원 등이 참석한 가운데 '2026년 제2차 AX전략위원회'를 열었다. 회의에서는 올해 성과와 2040 중장기 경영전략에 연계한 성과 창출 방안을...",
-          "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=188275",
-          "source": "newsmaker.or.kr",
-          "published": "2026-12-24T11:56:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경남",
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "LLM·에이전트",
-            "디지털트윈"
-          ],
-          "core": 1,
-          "evidence": "한국남동발전-AI에이전트·디지털트윈-발전소",
-          "related": [],
-          "score": 80
-        },
-        {
-          "title": "전력망 확충부터 AI·해외사업까지···한전, 혁신성장 공로 인정",
-          "summary": "전력산업의 AI 전환에도 속도를 내고 있다. 한전은 발전부터 송·변전, 배전, 판매까지 전력공급 전 과정에 AI 기술을 접목했다. 변전설비 예방진단 시스템(SEDA)을 활용해 지난해 설비 결함 17건을 사전에 발견하고...",
-          "link": "https://www.newsway.co.kr/news/view?ud=2026122411371094159",
-          "source": "newsway.co.kr",
-          "published": "2026-12-24T11:38:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 1,
-          "evidence": "한전-전력공급전과정AI-발전·송변배전",
-          "related": [
-            {
-              "source": "newscj.com",
-              "link": "https://www.newscj.com/news/articleView.html?idxno=3460427"
-            },
-            {
-              "source": "news.tvchosun.com",
-              "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490085.html"
-            },
-            {
-              "source": "머니투데이",
-              "link": "https://www.mt.co.kr/policy/2026/12/24/2026122410115564565"
-            },
-            {
-              "source": "newslock.co.kr",
-              "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143376"
-            },
-            {
-              "source": "dailian.co.kr",
-              "link": "https://www.dailian.co.kr/news/view/1731504/?sc=Naver"
-            },
-            {
-              "source": "hansbiz.co.kr",
-              "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897999"
-            },
-            {
-              "source": "e-platform.net",
-              "link": "http://www.e-platform.net/news/articleView.html?idxno=108203"
-            },
-            {
-              "source": "pinpointnews.co.kr",
-              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517519"
-            },
-            {
-              "source": "popcornnews.net",
-              "link": "http://www.popcornnews.net/news/articleView.html?idxno=145403"
-            },
-            {
-              "source": "worktoday.co.kr",
-              "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94376"
-            },
-            {
-              "source": "ezyeconomy.com",
-              "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243229"
-            },
-            {
-              "source": "뉴시스",
-              "link": "https://www.newsis.com/view/NISX20261224_0003922479"
-            },
-            {
-              "source": "energydaily.co.kr",
-              "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206496"
-            },
-            {
-              "source": "헤럴드경제",
-              "link": "https://biz.heraldcorp.com/article/10979261?ref=naver"
-            }
-          ],
-          "score": 80
-        },
-        {
-          "title": "한국남동발전, AI로 미래 경쟁력 높이고 나눔으로 지역상생 실천",
-          "summary": "AI 대전환 가속…현장 중심 성과 창출 한국남동발전은 지난 23일 경남 진주 본사에서 이현빈 사장을 비롯한 경영진과 위원들이 참석한 가운데 '2026년 제2차 AX전략위원회'를 개최했다. 이날 위원회에서는 올해 AI 대전환...",
-          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92193",
-          "source": "인더스트리뉴스",
-          "published": "2026-12-24T11:18:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경남",
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 1,
-          "evidence": "한국남동발전-AI·로봇-발전소현장",
-          "related": [],
-          "score": 80
-        },
-        {
-          "title": "[K-조선 생존 2.0] ③삼성重, 바다 위 신시장 개척..FLNG 넘어 AI 인프라...",
-          "summary": "콘래드 조선소와 LNG 벙커링 선박을 공동 개발하고 사로닉 테크놀로지스와 자율운항 및 AI 디지털 솔루션... 스마트·자동화 조선소 구축을 위한 기술 및 제조 분야 인재도 중용했다. 사업 다각화 과정에서 과거...",
-          "link": "https://kpenews.com/View.aspx?No=4372837",
-          "source": "kpenews.com",
-          "published": "2026-12-24T10:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "서울",
-          "ulsan_score": 0,
-          "industry": "조선",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 1,
-          "evidence": "삼성중공업-해상데이터센터-부유식원전대체",
-          "related": [],
-          "score": 80
-        },
-        {
-          "title": "KR, HD현대중공업·HD한국조선해양 부유식 원자력 설비 AIP 수여",
-          "summary": "이와 함께 조선소에서 건조한 후 필요한 해역으로 이동해 설치할 수 있기 때문에 육상 부지 확보가 어려운 연안·도서 지역과 해양 산업시설은 물론, AI 데이터센터 등 대규모 전력 수요처에 안정적인 무탄소 전력을...",
-          "link": "http://www.knpnews.com/news/articleView.html?idxno=35084",
-          "source": "knpnews.com",
-          "published": "2026-12-24T10:12:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "서울",
-          "ulsan_score": 0,
-          "industry": "조선",
-          "tech": [
-            "기타"
-          ],
-          "core": 1,
-          "evidence": "HD현대중공업-부유식원전-AI데이터센터용전력",
-          "related": [
-            {
-              "source": "klnews.co.kr",
-              "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324270"
-            }
-          ],
-          "score": 80
-        },
-        {
-          "title": "[2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성...",
-          "summary": "현대차그룹이 인공지능(AI)·로보틱스·에너지 솔루션 기업으로의 전환을 본격화하고 있다. 정의선 회장이... 현대자동차가 국내 공장 생산 차질 등으로 3분기 판매량과 매출이 감소한 가운데 기아는 하이브리드와...",
-          "link": "https://www.asiatime.co.kr/article/20261224500379",
-          "source": "asiatime.co.kr",
-          "published": "2026-12-25T02:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "자동차",
+          "industry": "기타",
           "tech": [
             "피지컬AI",
-            "LLM·에이전트"
+            "로봇"
           ],
           "core": 0,
-          "evidence": "현대차-AI·로보틱스 전환-울산공장",
+          "evidence": "K-휴머노이드연합-피지컬AI보급-M.AX전략",
           "related": [],
-          "score": 78
+          "score": 70
         },
         {
-          "title": "동서발전, 울산 옥동변전소 권역서 분산에너지 특화사업 추진",
-          "summary": "자원을 AI와 정보통신기술(ICT)을 활용해 하나의 발전소처럼 통합 관리·운영하는 체계를 갖출 계획이다. 향후 울산시와 협력해 분산특구를 시민 체감형 분산에너지 실증거점으로 육성하고, 산업단지와 공장지붕...",
-          "link": "http://www.e2news.com/news/articleView.html?idxno=337483",
-          "source": "e2news.com",
-          "published": "2026-12-24T14:16:00+09:00",
+          "title": "삼성·LG·현대차, 'AI·로봇'으로 새해 연다!",
+          "summary": "새해에도 산업계 화두는 AI와 휴머노이드가 될 것으로 보입니다. 더 경쟁력 있는 로봇과 실전 투입을 위한 경쟁도 더 치열해질 전망입니다. 김대근 기자가 보도합니다. [기자] 레인보우로보틱스를 인수하며 본격적으로...",
+          "link": "https://www.ytn.co.kr/_ln/0102_202612260551503849",
+          "source": "ytn.co.kr",
+          "published": "2026-12-26T05:51:00+09:00",
           "grade": "A",
           "m": "주제",
           "section": 1,
-          "region": "울산",
+          "region": "전국",
           "loc": null,
-          "ulsan_score": 8,
-          "industry": "에너지",
+          "ulsan_score": 0,
+          "industry": "기타",
           "tech": [
-            "기타"
+            "로봇"
           ],
           "core": 0,
-          "evidence": "동서발전-분산에너지 AI 통합관리-울산옥동",
+          "evidence": "대기업-휴머노이드·로봇-신년 신전 예정",
           "related": [],
-          "score": 78
+          "score": 70
+        },
+        {
+          "title": "대구시, 2조 규모 ‘피지컬 AI 핵심 거점’ 구축 시동",
+          "summary": "지난 9월 대구·경북이 국내 최초 로봇 분야 국가첨단전략산업 특화단지로 지정된 가운데 기존 제조업 기반을... 이날 경북대 총장과 로봇기업, 유관기관 관계자들이 참석한 가운데 대구 제조현장 로봇 대전환 M.AX 공동...",
+          "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/25/2026122550029.html",
+          "source": "tk.newdaily.co.kr",
+          "published": "2026-12-25T13:22:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 1,
+          "region": "타지자체",
+          "loc": "대구",
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [
+            "피지컬AI",
+            "로봇"
+          ],
+          "core": 0,
+          "evidence": "대구-피지컬AI 거점 구축-제조현장",
+          "related": [],
+          "score": 70
         },
         {
           "title": "中 로봇 산업 경쟁력 확대...한국 기업 대응은?",
-          "summary": "중국 로봇업계는 피지컬 AI를 활용한 제조 현장 혁신도 추진하고 있다. 중국 이스트머니증권은 휴머노이드 로봇 전문기업 유니트리(宇树科技)가 최근 G1-D 양팔형 휴머노이드 로봇을 자동차 부품공장에 배치했다고 24일...",
+          "summary": "중국 로봇 산업의 경쟁력이 완제품 제조를 넘어 부품 공급망 구축과 첨단 제조 기술, 피지컬 AI의 산업 현장 적용 등으로 확대되고 있다. 중국 로봇 기업들이 빠른 제품 개발 속도와 가격 경쟁력을 앞세워 글로벌...",
           "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174336",
           "source": "choicenews.co.kr",
           "published": "2026-12-25T08:54:00+09:00",
@@ -1696,1037 +844,6 @@
           "evidence": "휴머노이드 로봇 상용화·산업 현장 투입 개시",
           "related": [],
           "score": 70
-        },
-        {
-          "title": "[2026 배터리 결산]① LG엔솔, EV 캐즘 넘어 ESS 승부수…AI 전력시장 선...",
-          "summary": "전기차 배터리 수요 둔화가 국내 배터리 산업 성장 한계를 의미하지는 않았다. 인공지능(AI) 데이터센터 확산과 전력 수요 급증이 에너지저장장치(ESS)를 새로운 성장축으로 키우면서다. 국내 배터리 3사는 전기차...",
-          "link": "https://www.asiatime.co.kr/article/20261224500269",
-          "source": "asiatime.co.kr",
-          "published": "2026-12-25T06:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "배터리",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "LG엔솔-ESS·데이터센터-전력수요",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "LS일렉트릭, AI 시대 종합 전력기기 업체로 ‘훨훨’",
-          "summary": "국내 3대 전력기기 업체 중 하나이자, 배전기기(송전된 전기를 인근 건물로 나눠주는 기기) 강자인 LS일렉트릭이 인공지능(AI) 시대를 맞아 가파른 상승세를 타고 있다. 회사는 세계적으로 전력기기 수요가 급등하는 흐름에 맞춰 전력기기 생산 역량을 확충해 경쟁력을 끌어올리겠다는 목표를 세웠다.\n \n 24일 전력기기 업계에 따르면 LS일렉트릭의 올해 3분기 연",
-          "link": "https://www.segye.com/newsView/20261224512254",
-          "source": "세계일보",
-          "published": "2026-12-25T06:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "LS일렉트릭-전력기기 AI 전환-산업용",
-          "related": [
-            {
-              "source": "조선일보",
-              "link": "https://biz.chosun.com/industry/company/2026/12/24/FDUTTFQCHVBHJDN7ANNEGEPA44/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "쏘카, 제주도·현대차 등과 손잡고 제주 자율주행 상용화 추진",
-          "summary": "실도로 실증 확대 △지역 맞춤형 미래 모빌리티 서비스 발굴·사업화 △자율주행자동차 시범 운행 지구 확대... 쏘카 차량에서 모은 익명 실주행 데이터를 자율주행 AI 학습용으로 가공하는 파이프라인을 운영 중이며...",
-          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508694",
-          "source": "enewstoday.co.kr",
-          "published": "2026-12-24T22:26:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "제주",
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "로봇",
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "쏘카-자율주행 AI 학습-제주 실도로",
-          "related": [
-            {
-              "source": "livebiz.today",
-              "link": "https://www.livebiz.today/news/articleView.html?idxno=208043"
-            },
-            {
-              "source": "digitaltoday.co.kr",
-              "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725332"
-            },
-            {
-              "source": "businesspost.co.kr",
-              "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455311"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "현대차, 로봇·자율주행 양대축으로 미래 승부수…CES서 사업화 시험대",
-          "summary": "글로벌 자동차산업의 경쟁 무대가 자율주행을 넘어 휴머노이드 로봇과 피지컬 인공지능(AI)으로 확장되고 있다. 현대자동차그룹이 CES 2027을 계기로 로봇과 자율주행을 양대 축으로 미래 모빌리티 시장 선점에 나선다....",
-          "link": "https://www.dongponews.net/news/articleView.html?idxno=62525",
-          "source": "dongponews.net",
-          "published": "2026-12-24T19:44:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "현대차-휴머노이드·자율주행 사업화-CES 2027",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "“자동차·가전부품 부산 ‘다크팩토리’ 구축 도전”",
-          "summary": "부산 사업장을 AI 기반의 고도화된 스마트공장으로 발전시키고 궁극적으로 무인자동화 생산체계인 ‘다크팩토리’를 구축하겠다는 구상이다. 생산 효율과 품질을 동시에 높여 부산 제조업의 새로운 표준을...",
-          "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2100&key=20261225.22017008294",
-          "source": "kookje.co.kr",
-          "published": "2026-12-24T19:35:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "부산",
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "자율제조"
-          ],
-          "core": 0,
-          "evidence": "부산-다크팩토리 무인화-자동차부품",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "\"두 대 중 한 대는 하이브리드\"…토요타, 내년 1000만대 생산 목표",
-          "summary": "토요타는 지난 1959년부터 가동해 온 일본 토요타시 소재 모토마치 공장에 인공지능(AI)과 로봇 기술을 도입하는 대규모 현대화 프로젝트를 진행할 계획이다. 구체적인 투자 규모와 신규 생산라인에 적용될 기술은 아직...",
-          "link": "https://www.gpkorea.com/news/articleView.html?idxno=149961",
-          "source": "gpkorea.com",
-          "published": "2026-12-24T18:36:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "토요타-AI·로봇 현대화-모토마치공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[AI 시대, 부품사의 도약下] '카메라 모듈 1등' LG이노텍, 이번엔 '반도...",
-          "summary": "LG이노텍은 2022년 FC-BGA 사업에 진출한 뒤 경북 구미4공장에 전용 생산시설인 '드림팩토리'를 구축했다. AI와 딥러닝, 로봇, 디지털 트윈 등 첨단 기술을 접목한 스마트팩토리로 제조 공정 전반에 자동화·지능화...",
-          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131977",
-          "source": "ntoday.co.kr",
-          "published": "2026-12-24T18:16:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경북",
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "자율제조"
-          ],
-          "core": 0,
-          "evidence": "LG이노텍-AI 드림팩토리-FC-BGA생산",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "빅테크가 줄 서서 사가는 AI기판…삼성전기·LG이노텍 주목할 이유 [반도...",
-          "summary": "빅테크가 공장 짓는 돈까지 댄다…부품주의 ‘갑을 역전’ 공급 병목이 길어지자 협상력은 기판 업체로 넘어왔습니다. 최고사양 AI 서버 기판을 양산할 곳은 일본 이비덴, 대만 유니마이크론, 삼성전기 등 극소수인...",
-          "link": "https://www.mk.co.kr/article/12242566",
-          "source": "매일경제",
-          "published": "2026-12-24T17:49:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "삼성전기·LG이노텍-AI기판 양산-빅테크 공급",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "SK하이닉스, AI·반도체 기업에 27조 출자…‘제2 키옥시아’ 키운다",
-          "summary": "AI 메모리 호황으로 번 돈을 AI 산업 전반에 재투자해 수익원을 넓히겠다는 전략이다. SK하이닉스는 23일 이사회를 열고 내년 1년간 AI·반도체 펀드에 100억 달러를 현금 출자하기로 했다고 24일 밝혔다. 외부...",
-          "link": "https://www.sedaily.com/article/20130920?ref=naver",
-          "source": "서울경제",
-          "published": "2026-12-24T17:47:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "SK하이닉스-AI 펀드 투자-AI 산업 생태계",
-          "related": [
-            {
-              "source": "businesspost.co.kr",
-              "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455243"
-            },
-            {
-              "source": "worktoday.co.kr",
-              "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94375"
-            },
-            {
-              "source": "newsfc.co.kr",
-              "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83412"
-            },
-            {
-              "source": "babytimes.co.kr",
-              "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=75173"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘반도체 무인팹’ 구축도 날개",
-          "summary": "삼성전자는 자체 개발한 휴머노이드를 출시해 제조 현장에 단계적으로 도입, 2030년까지 국내외 생산 시설을 인공지능(AI) 기술과 로봇을 접목한 ‘AI 자율공장’으로 전환할 계획이다. 삼성전자는 미국 내 제조 인프라에...",
-          "link": "https://www.sedaily.com/article/20130919?ref=naver",
-          "source": "서울경제",
-          "published": "2026-12-24T17:45:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "삼성-휴머노이드 AI자율공장-2030년까지",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "메모리 팔아 번 돈, AI에 다시 건다…AI 칩 제조업체들의 분산투자",
-          "summary": "회사 관계자는 \"AI 산업의 장기 성장에 참여하고 투자 수익을 높이기 위한 것\"이라고 설명했다. 앞서 SK하이닉스는 반도체 외에 AI 인프라로 투자 영역을 넓혀 왔다. 1월 미국 낸드플래시 자회사 솔리다임의 기존...",
-          "link": "https://www.hankookilbo.com/news/article/A2026122313450005124?did=NA",
-          "source": "한국일보",
-          "published": "2026-12-24T17:35:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "반도체업체-AI 산업 투자 분산-포트폴리오 다각화",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "포항 제조업 AI 전환 속도···지역기업 실증 성과 공유",
-          "summary": "정명숙 포항시 디지털융합산업과장은 “철강 등 제조업을 기반으로 성장한 포항에서 AI 전환은 미래 산업 경쟁력 확보를 위한 핵심 과제”라며 “우수한 AI 활용 사례가 지역 산업현장 전반으로 확산할 수 있도록...",
-          "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450275.html",
-          "source": "tk.newdaily.co.kr",
-          "published": "2026-12-24T16:48:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경북",
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [],
-          "core": 0,
-          "evidence": "포항시-제조업 AI전환-철강 현장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "포항시, AI로 제조 현장 혁신 가속… '경북 AX랩' 실증 성과 공유",
-          "summary": "정명숙 포항시 디지털융합산업과장은 \"철강 등 제조업을 기반으로 성장해 온 포항에서 제조현장의 AI 전환은 미래 산업 경쟁력 확보를 위한 중요한 과제\"라며 \"이번 성과공유회가 우수한 AI 활용 사례를 지역 산업현장...",
-          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891937",
-          "source": "getnews.co.kr",
-          "published": "2026-12-24T16:46:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경북",
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [],
-          "core": 0,
-          "evidence": "포항시-제조 현장 AI전환-경북 AX랩",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "쏘카, 제주도와 자율주행 상용화 추진…미래 모빌리티 협력 확대",
-          "summary": "이번 협약에 따라 참여 기관들은 제주 지역에 특화된 자율주행 기술 개발과 실도로 실증 확대, 맞춤형... 에이펙스모빌리티는 쏘카 차량에서 확보한 실주행 데이터를 자율주행 인공지능(AI) 학습에 활용할 수 있도록...",
-          "link": "https://www.sentv.co.kr/article/view/sentv202612240184",
-          "source": "sentv.co.kr",
-          "published": "2026-12-24T16:08:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "제주",
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "로봇",
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "쏘카-자율주행 AI 학습-제주 도로",
-          "related": [
-            {
-              "source": "이데일리",
-              "link": "https://www.edaily.co.kr/News/Read?newsId=04113126645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-            },
-            {
-              "source": "전자신문",
-              "link": "https://www.etnews.com/20261224000179"
-            },
-            {
-              "source": "econovill.com",
-              "link": "https://www.econovill.com/news/articleView.html?idxno=762207"
-            },
-            {
-              "source": "pinpointnews.co.kr",
-              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517782"
-            },
-            {
-              "source": "megaeconomy.co.kr",
-              "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065594090762181"
-            },
-            {
-              "source": "ziksir.com",
-              "link": "https://www.ziksir.com/news/articleView.html?idxno=158433"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "AI 최고책임자 '기관장' 격상 가스안전공사, 가스안전 AI 성과 가시화",
-          "summary": "박경국 한국가스안전공사 사장(맨 오른쪽)이 지난 16일 AX전략과제에서 우수과제로 선정된 '가스아이(가스안전 AI 어드바이저)' 팀 관계자들과 기념촬영을 하고 있다. 가스안전공사는 지난 16일 사장과 외부...",
-          "link": "https://zdnet.co.kr/view/?no=20261224153758",
-          "source": "지디넷코리아",
-          "published": "2026-12-24T15:38:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "가스안전공사-가스안전AI 어드바이저-현장안전",
-          "related": [
-            {
-              "source": "dailian.co.kr",
-              "link": "https://www.dailian.co.kr/news/view/1731828/?sc=Naver"
-            },
-            {
-              "source": "todayenergy.kr",
-              "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307517"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "포스코, 최고급 전기강판 개발…AI·전력 인프라 시장 공략 가속",
-          "summary": "이를 통해 AI 전환(AX) 산업 관련 철강재 판매량을 지난해 38만t에서 2028년 52만t, 2030년 100만t까지 확대할 계획이다. 조직 개편을 통한 시장 선점에도 속도를 내고 있다. 포스코는 지난 7월 미래수요개발실을 신설한 데...",
-          "link": "https://www.mk.co.kr/article/12242254",
-          "source": "매일경제",
-          "published": "2026-12-24T14:51:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [],
-          "core": 0,
-          "evidence": "포스코-AI전환 철강재 판매 확대-자동차·에너지 산업",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "삼성전자 '에이전틱AI'에 초점…LG전자는 '피지컬AI'",
-          "summary": "LG전자는 자체 개발한 휴머노이드 '클로이드'를 미국 생산공장에 투입해 세탁기 상단 패널 운반 등 실제 생산 작업에서 로봇의 수행 능력을 검증하고 있다. 류 사장은 피지컬AI 상용화를 위해 요구되는 과제로 복잡한...",
-          "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438855",
-          "source": "daily.hankooki.com",
-          "published": "2026-12-24T14:34:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "LG전자-휴머노이드 클로이드 생산 투입-미국공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[CES 2027 프리뷰] 막 오른 '로봇손' 대전···삼성·LG·원익, 中과 맞붙...",
-          "summary": "휴머노이드 로봇의 산업 현장 투입을 가로막는 주요 기술적 병목으로 정밀 조작 능력이 지목되는 가운데... 개발한 휴머노이드 로봇의 전구 교체와 손가락 춤 등을 시연할 예정이다. 구체적인 시연 내용은 막바지...",
-          "link": "https://www.greened.kr/news/articleView.html?idxno=358576",
-          "source": "greened.kr",
-          "published": "2026-12-24T14:31:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "CES-휴머노이드 손기능-조작능력",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[중국차 인사이드] 샤오펑 ‘피지컬 AI’ 10년 투자 선언…3분기 적자·...",
-          "summary": "UNYX 08)을 지난 3월 허페이 공장에서 양산했고, 10월에는 차량·칩·VLA(시각-언어-행동) 모델을 개방하는 ‘XPENG AI ENGINEERING’을 출범했다. 다만 3분기 매출총이익률은 18.9%로 전분기 대비 1.8%포인트 떨어졌고...",
-          "link": "https://www.g-enews.com/view.php?ud=2026122412034293602bd56fbc3c_1",
-          "source": "g-enews.com",
-          "published": "2026-12-24T14:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI",
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "샤오펑-피지컬AI 10년 투자-중국허페이공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "대구 달성군에 번진 연말 나눔과 안전의 온기...기업·어린이집·새마을...",
-          "summary": "지난 11월 2일 대구시·달성군과 대구국가산업단지 내 제7공장 신설을 위한 투자협약을 체결했으며, 약 5천억원을 투입해 인공지능(AI) 가속기와 네트워크 장비용 고성능 인쇄회로기판(PCB) 생산시설을 구축할 계획이다....",
-          "link": "https://www.pressian.com/pages/articles/2026122411044237929?utm_source=naver&utm_medium=search",
-          "source": "pressian.com",
-          "published": "2026-12-24T14:26:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "대구",
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "대구국가산단-AI 가속기·PCB 제조시설-대구달성군",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "가스안전공사, 고위험 가스용기 운반 로봇 실증",
-          "summary": "박경국 한국가스안전공사 사장(오른쪽)이 지난 16일 AX전략과제에서 가스아이(가스안전 AI 어드바이저)를 우수과제로 선정, 시상한 뒤 기념촬영하고 있다. 한국가스안전공사. 한국가스안전공사가 고위험 가스용기...",
-          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517699",
-          "source": "pinpointnews.co.kr",
-          "published": "2026-12-24T14:10:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "가스안전공사-가스용기운반로봇-현장실증",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "토요타 모토마치 라인 29년 멈춘다…AI '미래 공장' 개수",
-          "summary": "토요타는 이 공장을 '미래 공장'으로 자리매김하고 AI와 로봇 활용을 추진한다. 새 기술 도입을 통해 사람과 로봇의 협동을 도모한다는 구상이다. 대상 범위는 공장 전체가 아니라 모토마치 양산 라인이다. 정지 시점인...",
-          "link": "https://www.g-enews.com/view.php?ud=202612241359573428e7e8286d56_1",
-          "source": "g-enews.com",
-          "published": "2026-12-24T14:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "토요타-미래공장 AI·로봇 협동-모토마치라인",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "BMW는 사람, 샤오펑은 로봇…독일·중국 자동차 공장 가보니",
-          "summary": "샤오펑과 BMW는 프리미엄 차량 공장에서 서로 다른 생산 방식을 택했다. [사진: 셔터스톡] 중국 전기차(EV)... 인공지능(AI)과 로봇 활용 방식도 달랐다. BMW는 AI와 시뮬레이션을 작업자의 조립 공정 최적화에 활용하는...",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725255",
-          "source": "digitaltoday.co.kr",
-          "published": "2026-12-24T14:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "샤오펑-AI·로봇 고도화-중국공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "인천환경공단, AI로 방류수 수질예측 정확도 94.56% 달성",
-          "summary": "인천환경공단은 23일 공단 본부 대회의실에서 '2026년 인공지능 전환(AX) 추진 성과 및 중기 AX 추진 전략 보고회'를 열었다고 24일 밝혔다. 이날 보고회에는 김성훈 이사장과 AX 추진 실무협의회 위원, 부서별 과제...",
-          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099095",
-          "source": "shinailbo.co.kr",
-          "published": "2026-12-24T13:26:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "인천",
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "인천환경공단-AI수질예측-환경시설",
-          "related": [
-            {
-              "source": "헤럴드경제",
-              "link": "https://biz.heraldcorp.com/article/10979517?ref=naver"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "가스안전公, 고위험 가스안전 현장 피지컬 AI 실증",
-          "summary": "외부 전문가들은 △AI 활용에 따른 보안대책 병행 △유사·중복 과제 통합 및 정비 △학습데이터 표준화 등을 주문했으며, 공사는 이를 반영해 2027년 AX 전략과제를 정비할 방침이다. 지난 17일에는 임직원과 AI가...",
-          "link": "http://amenews.kr/news/view.php?idx=69271",
-          "source": "amenews.kr",
-          "published": "2026-12-24T13:10:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "가스안전공사-피지컬AI-가스안전현장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[종합] 최태원 SK회장, 기나긴 소송전 마무리…AIDC·반도체 투자 '본업...",
-          "summary": "용인 반도체 클러스터 완공 시점을 2045년에서 2033년으로 12년 앞당겼으며, 내년 1분기 첫 번째 공장 클린룸 가동을 앞두고 있다. AI 데이터센터 부문에서느 외부 투자 유치를 포함해 SK텔레콤 중심으로 2035년까지 총 15GW...",
-          "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196891",
-          "source": "wikileaks-kr.org",
-          "published": "2026-12-24T12:10:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경기",
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "SK-AI DC·반도체 클러스터-용인2033년완공",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[데이터솜 기획-Infographics Vol. 875] 제조업, AI 개발ㆍ활용 기업 수 가...",
-          "summary": "국내에서 인공지능(AI)을 개발하거나 활용하는 기업이 1년 새 81.7% 늘어난 가운데, 제조업이 정보통신업을 제치고 가장 많은 AI 기업을 보유한 산업으로 올라섰다. 국가데이터처의 '2025년 기업활동조사 결과...",
-          "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211419",
-          "source": "datasom.co.kr",
-          "published": "2026-12-24T12:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "제조업-AI도입활용기업-전국(81.7%증가)",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "모기 종류 판별에 최대 11일 걸리던 감시망, AI로 실시간 분석 확대",
-          "summary": "질병관리청은 23일 제3차 질병관리 인공지능 전환(AX) 위원회를 열고 2027년부터 2031년까지 5년간 추진할 질병관리 인공지능 전환 중장기 전략을 심의·의결했다. 이번 전략에는 AI 기반 디지털 모기 감시장비(AI-DMS)와...",
-          "link": "https://www.dailyt.co.kr/article/view/dlt202612240003",
-          "source": "dailyt.co.kr",
-          "published": "2026-12-24T11:58:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "질병관리청-AI모기감시장비-질병감시",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[기업 X-Ray] 삼성중공업, '바다 위 AI 데이터센터' 승부수…2028년 영업...",
-          "summary": "◆ 바다 위 AI 데이터센터…새로운 성장동력 확보 삼성중공업이 추진하는 부유식 데이터센터 사업도 주목된다. 유진투자증권에 따르면 FDC 수주 예상 시점은 내년으로 늦춰졌지만 전체 건조 일정은 유지되고 있다....",
-          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065581239130683",
-          "source": "megaeconomy.co.kr",
-          "published": "2026-12-24T11:54:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "조선",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "삼성중공업-부유식 AI 데이터센터-해상",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "“용접 노하우 배운 로봇이 유럽 조선소로”... 알비웨어, 이탈리아 이...",
-          "summary": "올 한해 구글플레이(창구-모바일 앱/게임), 르노(모빌리티/로보틱스), 핀칸티에리(해양조선/스마트 제조)... 학습한 자율 로봇으로 이 문제를 해결한다. 무대는 유럽이다. 이탈리아 핀칸티에리(Fincantieri)에서 자율...",
-          "link": "https://it.donga.com/110232/",
-          "source": "동아일보",
-          "published": "2026-12-24T11:46:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "조선",
-          "tech": [
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "알비웨어-용접로봇 자율학습-유럽조선소",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "로봇 두뇌 키우는 LG전자…데이터팩토리에 1000대 배치",
-          "summary": "송 센터장은 신년사 영상에서 \"로봇 학습에 최적화된 고품질의 데이터를 우리만의 특화 AI 모델과 결합해 세계 최고 수준의 자율형 공장을 만들 것\"이라며 \"우리 일상의 모든 공간을 제로 레이버(Zero-labor) 환경으로...",
-          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004109",
-          "source": "조선일보",
-          "published": "2026-12-24T11:44:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "자율제조"
-          ],
-          "core": 0,
-          "evidence": "LG전자-로봇 자율형공장-데이터팩토리",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "\"제조 현장 '피지컬AI' 필수 조건은 데이터·실증·사람\"",
-          "summary": "이어 \"공장은 한국에서 짓고 그 공장의 지식은 한국의 기술로 지켜야 한다\"며 \"한국 공장에서 검증된 피지컬AI가 세계 제조 현장의 기준이 되도록 하겠다\"고 말했다.",
-          "link": "http://www.newskr.kr/news/articleView.html?idxno=109248",
-          "source": "newskr.kr",
-          "published": "2026-12-24T11:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "제조산업-피지컬AI 검증-한국공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "가스안전공사, 현장중심 AI 활용 확대",
-          "summary": "가스안전공사는 이를 반영해 2027년 AX 전략과제를 정비할 계획이다. 17일에는 임직원과 AI가 함께하는 ‘2026 KGS CAIO AI TALK’를 개최했다. 생성형 AI인 챗GPT와 클로드가 각각 좌장과 패널을 맡아 음성으로 토론했다....",
-          "link": "https://www.naeil.com/news/read/613583?ref=naver",
-          "source": "naeil.com",
-          "published": "2026-12-24T10:58:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "가스안전공사-현장중심AI활용-안전혁신",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "인천환경공단, 2028년까지 AI 기반 스마트 환경시설 구축…20억8000만원 ...",
-          "summary": "인천환경공단은 지난 23일 공단 본부 대회의실에서 김성훈 이사장과 AX(인공지능 전환) 추진 실무협의회 위원, 부서별 과제 담당자 등이 참석한 가운데 '2026년 AX 추진 성과 및 중기 AX 추진 전략 보고회'를 개최했다고...",
-          "link": "https://www.ngonews.kr/news/articleView.html?idxno=247005",
-          "source": "ngonews.kr",
-          "published": "2026-12-24T10:52:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "인천",
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "인천환경공단-AI스마트환경시설-2028년완성",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "전북도, 고부가가치 'K-푸드' 육성…AI 식품제조 혁신 본격화",
-          "summary": "도는 대체식품과 스마트 공유공장, 맞춤형 케어푸드, 피지컬 AI 사업을 유기적으로 연계해 원료 개발부터 제품화와 양산, 고부가가치 시장 창출, AI 제조혁신, 국내외 시장 진출로 이어지는 K-푸드 산업 생태계를...",
-          "link": "https://www.newspim.com/news/view/20261224000386",
-          "source": "newspim.com",
-          "published": "2026-12-24T10:42:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "전북-식품제조 AI 혁신-국가클러스터",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[제조업 AX 전환] 공장서 검증한 AI, 새 수익원으로…제조기술 파는 기업...",
-          "summary": "지난 22일 발표한 '2027년 경제정책방향'에서 정부는 AI 전환 범위를 개별 공정에서 공장 전체와 공급망으로 넓히고, 2030년까지 AI 팩토리 500개를 보급하겠다는 목표를 제시했다. 내년 제조 AI 전환 및 관련 메가프로젝트...",
-          "link": "https://thetracker.co.kr/View.aspx?No=4371972",
-          "source": "thetracker.co.kr",
-          "published": "2026-12-24T10:17:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "정부-AI 팩토리 500개 보급-제조공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "포스코DX, 제철소서 검증한 AI로 조선·비철금속 시장 공략",
-          "summary": "포스코DX는 사장 직속으로 AI 전환을 담당하는 AX사업센터와 산업 현장 AI 적용을 담당하는 피지컬AI사업추진센터를 신설하고, 로봇 기술 개발과 실증을 위한 RX센터를 구축할 계획이라고 23일 밝혔다. 올해 초 AI 중심...",
-          "link": "https://www.seoulfn.com/news/articleView.html?idxno=646749",
-          "source": "seoulfn.com",
-          "published": "2026-12-24T09:22:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "포스코DX-제철소 AI 적용 조선·비철금속 확대-산업현장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "현대차그룹, 아틀라스·로보택시 티저 공개…피지컬 AI 기술력 부각",
-          "summary": "현대차그룹과 공동 개발한 아이오닉5 기반 차량은 미국 연방 자동차 안전 기준(FMVSS)을 충족했으며, 독일 시험·검사·인증기관 TÜV SÜD의 자율주행 안전성 평가도 거쳤다. 생산 과정에서도 품질 경쟁력 확보에...",
-          "link": "https://www.handmk.com/news/articleView.html?idxno=46312",
-          "source": "handmk.com",
-          "published": "2026-12-24T09:20:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "자동차",
-          "tech": [
-            "피지컬AI",
-            "자율제조"
-          ],
-          "core": 0,
-          "evidence": "현대차-아틀라스·로보택시 피지컬AI-라스베이거스",
-          "related": [
-            {
-              "source": "cnbnews.com",
-              "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030214"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "유럽, 공장용 AI 로봇으로 미·중에 승부수",
-          "summary": "영국과 독일의 로봇기업들이 미국과 중국의 막대한 투자에 맞서 실제 제조공장의 작업 경험을 앞세워 산업용 인공지능(AI) 로봇 경쟁에 뛰어들고 있다. 로봇을 연구실에서 개발하는 데 그치지 않고 주로 자동차와 기계...",
-          "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174307",
-          "source": "choicenews.co.kr",
-          "published": "2026-12-24T09:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "유럽로봇기업-산업용AI로봇-제조공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[단독] AI 에이전트, 반도체 불량 원인 찾아낸다…구글·마이크론, 검증...",
-          "summary": "◆반도체 제조 AI, 예측에서 원인 규명과 검증으로 반도체 제조현장에서는 공정 미세화와 장비 복잡성 증가로 인해 불량 원인을 찾는 작업이 갈수록 어려워지고 있다. 특정 센서의 이상이 다른 공정 단계의 수율...",
-          "link": "http://www.bizwnews.com/news/articleView.html?idxno=156385",
-          "source": "bizwnews.com",
-          "published": "2026-12-24T08:24:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "구글·마이크론-AI에이전트 불량원인규명-반도체공정",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[Who Is ?] 윤풍영 SK하이닉스 코퍼레이트 센터 총괄 사장",
-          "summary": "윤풍영은 SK AX 사장, SK수펙스추구협의회 사장으로 일하며 그룹 전체의 AI 전환 작업을 진두지휘해 왔다. 가장 먼저 속도를 낼 것으로 예상되는 사업은 AI 데이터센터 건설이다. 최태원 회장은 2026년 6월 29일 정부의...",
-          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454561",
-          "source": "businesspost.co.kr",
-          "published": "2026-12-24T07:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "SK하이닉스-AI데이터센터 구축-2026년",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[더벨][2027 GS 프리뷰] 허태수의 넥스트 스텝 'AI 인프라' 향해 전력질...",
-          "summary": "허 회장은 \"이제는 우리가 축적해 온 현장 중심의 도메인 지식과 피지컬 AI를 결합할 것\"이라며 \"외부 기술 기업과의 과감한 파트너십을 통해 비즈니스 임팩트를 보여달라\"고 주문했다. 방향성이 정해진 AI 사업...",
-          "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211633385000104848",
-          "source": "thebell.co.kr",
-          "published": "2026-12-24T07:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "강원",
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "GS-AI데이터센터-동해북평산단",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[격변 2026] AI가 제조업 판 흔들고 주력산업 구조조정 본격화…산업 대...",
-          "summary": "올해 산업계의 가장 큰 화두는 단연 제조업의 AI 전환(AX)이었다. 산업통상부는 제조업에 AI를 접목하는 M.AX(제조업 인공지능 전환)를 핵심 산업정책으로 추진했다. 제조공정에 AI를 적용하는 AI 팩토리 확산을 비롯해 AI...",
-          "link": "https://www.dailian.co.kr/news/view/1731082/?sc=Naver",
-          "source": "dailian.co.kr",
-          "published": "2026-12-24T07:01:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "자율제조"
-          ],
-          "core": 0,
-          "evidence": "제조업-M.AX 추진-AI팩토리",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "씨메스로보틱스, 제조·물류 라인 전체 무인화·휴머노이드로 사업 확장...총 300억원 투자 유치",
-          "summary": "피지컬 AI 로보틱스 기업인 씨메스로보틱스(475400)가 제조·물류 공정 라인 전체를 AI 로봇으로 무인화하는 '다크 팩토리(Dark Factory)' 구축 사업을 확대하고, 산업용 휴머노이드의 양산 공정 적용에 속도를 낸다. 이를 위해 23일 이사회에서 100억원 규모의 추가 투자 유치를 결정했다. 지난 1일 한국투자파트너스와 케이투인베스트먼트파트너스에서 유치한 200억원을 더하면 총 조달 규모는 300억원이다.이번 투자에는 에이티넘인베스트먼트가 참여하며, 1차에 이어 국민성장펀드 자금이 함께한다. 1차 투자에 나선 한국투자파트",
-          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50247",
-          "source": "로봇신문",
-          "published": "2026-12-23T21:47:33",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "씨메스로보틱스-다크팩토리·휴머노이드-300억투자",
-          "related": [
-            {
-              "source": "klnews.co.kr",
-              "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324249"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "[경북의 변화와 도전②] AI로 행정 혁신…민생·균형발전으로 여는 2027년",
-          "summary": "구미·포항의 AI 전환(AX) 실증산단에서 축적한 기술은 지역 중소기업으로 확산한다. 북부권 균형발전을 위해 K-과학자마을과 안동 식품 공유공장, 영주 베어링 성능평가센터 등을 조성하고 산불 피해지역은...",
-          "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77913",
-          "source": "newswhoplus.com",
-          "published": "2026-12-24T06:40:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 1,
-          "region": "타지자체",
-          "loc": "경북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [],
-          "core": 0,
-          "evidence": "경북-AX실증산단-구미·포항",
-          "related": [],
-          "score": 70
         }
       ]
     },
@@ -2734,15 +851,202 @@
       "label": "기술·인프라",
       "items": [
         {
-          "title": "CES 2027 내달 6일 개막…60주년 화두는 피지컬 AI·로봇",
-          "summary": "이번 전시의 화두는 인공지능(AI)이 물리적 환경을 인식하고 실제 작업을 수행하는 '피지컬 AI'다. CTA는 AI와 로봇, 디지털 헬스, 모빌리티, 우주를 5대 기술 흐름으로 꼽았다. 특히 로봇의 약진이 두드러진다. CES...",
-          "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148839",
-          "source": "opinionnews.co.kr",
-          "published": "2026-12-24T11:28:00+09:00",
-          "grade": "S",
+          "title": "[미리 보는 CES 2027]②삼성·소니 떠난 센트럴홀, 中 로봇·가전이 채웠다",
+          "summary": "내년 1월 열리는 'CES 2027'의 주 전시장인 라스베이거스 컨벤션센터(LVCC) 부스 배치도를 보면 글로벌 테크 산업의 지형 변화를 엿볼 수 있다. 그동안 한국과 일본의 전통 가전 기업이 대형 전시관을 운영하던 센트럴홀 한복판을 중국 가전·로봇 기업들이 차지했기 때문이다. 특히 직전 'CES 2026'까지 베네시안 엑스포에 머물던 로보락마저 센트럴홀에 합류해 진용을 키우면서, 중국 기업들은 LVCC 3개 홀에 걸쳐 가전, 휴머노이드, 핵심 부품에 이르는 피지컬 AI 공급망을 한층 촘촘히 펼쳐 보이게 됐다.한일 간판 기업 공백",
+          "link": "https://view.asiae.co.kr/article/2026121709241106449",
+          "source": "아시아경제",
+          "published": "2026-12-26T08:00:00+09:00",
+          "grade": "A",
           "m": "주제",
           "section": 2,
           "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [
+            "피지컬AI"
+          ],
+          "core": 0,
+          "evidence": "중국-피지컬AI·로봇 공급망-CES 2027",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "AI 서버 시장 ‘숨 고르기’ 들어가나… 내년 출하량 성장률 20%대 후반으로 하향",
+          "summary": "[인더스트리뉴스 문기수 기자] 글로벌 인공지능(AI) 인프라 투자의 가속 페달이 다소 느슨해질 것이라는 전망이 나왔다. 대만의 시장조사업체 트렌드포스가 내년(2027년) 글로벌 AI 서버 출하량 증가율 전망치를 하향 조정하면서, 그간 거침없이 질주해 온 AI 밸류체인 전반에 경계감이 번지고 있다.25일 업계에 따르면 트렌드포스는 24일 발표한 보고서를 통해 내년 AI 서버 출하량 증가율을 기존 전망(30%)에서 낮춘 28~29% 수준으로 수정 제시했다.2028년에는 성장 폭이 약 8% 수준까지 급격히 둔화할 것으로 내다봤다.시장에서",
+          "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92276",
+          "source": "인더스트리뉴스",
+          "published": "2026-12-25T21:32:07",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "전국",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "IT·통신·데이터센터",
+          "tech": [
+            "데이터센터"
+          ],
+          "core": 0,
+          "evidence": "글로벌-AI서버 성장률 하향-내년 28~29%",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "ETRI, ISO 제조 분야 첫 '피지컬 AI' 기술보고서 개발 주도",
+          "summary": "이번 성과는 과학기술정보통신부와 정보통신산업진흥원(NIPA)이 경남 지역에서 추진하는 '인간-AI 협업형 대형행동모델(LAM) 개발 및 글로벌 실증' 사업의 일환으로 수행 중인 '물리지능행동모델 글로벌 표준화' 과제를...",
+          "link": "https://www.mtnews.net/news/articleView.html?idxno=26937",
+          "source": "mtnews.net",
+          "published": "2026-12-25T15:20:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "타지자체",
+          "loc": "경남",
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [
+            "피지컬AI"
+          ],
+          "core": 0,
+          "evidence": "ETRI-피지컬AI 표준화-ISO제조분야",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "美 뉴욕주, 2027년 말까지 데이터센터 건설 제동… 돈 있어도 ‘민심’ 못 얻으면 짓기 어려워진 DC",
+          "summary": "",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/25/4NFQWQLGSBE3VO2XRRF5MXJHCM/",
+          "source": "조선일보",
+          "published": "2026-12-25T04:59:17+00:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "IT·통신·데이터센터",
+          "tech": [
+            "데이터센터"
+          ],
+          "core": 0,
+          "evidence": "뉴욕주-데이터센터 건설-2027년 말",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "춘천시, 3조9376억 규모 데이터센터 조성 본격화",
+          "summary": "강원 춘천시가 수열에너지 융복합클러스터를 중심으로 대규모 데이터센터 조성과 지역 인공지능(AI) 산업 생태계 구축에 나선다. 시는 지난 23일 데이터센터 용지 입주희망 기업에 대한 사업계획 평가위원회를 개최한...",
+          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099279",
+          "source": "shinailbo.co.kr",
+          "published": "2026-12-25T13:54:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "타지자체",
+          "loc": "강원",
+          "ulsan_score": 0,
+          "industry": "IT·통신·데이터센터",
+          "tech": [
+            "데이터센터"
+          ],
+          "core": 0,
+          "evidence": "춘천시-AI산업 생태계 구축-수열에너지융복합클러스터",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "한국공학대, 제조기업 인공지능 전환 지원 강화",
+          "summary": "핵심 시설인 ‘AX실증 오픈랩’은 산업통상부가 2025년부터 2028년까지 총사업비 280억원을 투입하는 ‘반월시화형 AI제조혁신 실증을 위한 AX 허브 구축사업’의 일환으로 조성됐다. 자체 인공지능 설비나 실증 공간을...",
+          "link": "https://www.naeil.com/news/read/613646?ref=naver",
+          "source": "naeil.com",
+          "published": "2026-12-25T13:10:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "타지자체",
+          "loc": "경기",
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [],
+          "core": 0,
+          "evidence": "한국공학대-AX실증오픈랩-AI제조혁신",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "내년 AI 투자 “꺾인다” vs “늘어난다”…엇갈린 월가 전망에 메모리 업계도 촉각",
+          "summary": "내년 세계 증시의 향방을 좌우할 미국 빅테크의 인공지능(AI) 인프라 투자를 두고 월가의 전망이 크게 엇갈리고 있다. 투자 속도가 급격히 꺾일 것이란 신중론과 시장이 AI 수요를 과소평가하고 있다는 견해가 맞서고 있다. AI용 메모리를 공급하는 삼성전자와 SK하이닉스의 실적 전망에도 핵심 변수가 될 전망이다. 25일 업계에 따르면 투자정보업체 모닝스타는 알",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/25/MZRTIYRYGNSWCMBQMZQTSMZQGU/",
+          "source": "조선일보",
+          "published": "2026-12-25T04:02:06+00:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "전국",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "반도체",
+          "tech": [
+            "기타"
+          ],
+          "core": 0,
+          "evidence": "월가-AI 인프라 투자 전망-빅테크",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "중국, 희토류 이어 휴머노이드 기술 무기화…K-로봇산업 비상",
+          "summary": "/자료=중국 상무부, 이미지=챗지피티 세계 휴머노이드 출하량의 97%를 차지하는 중국이 로봇 핵심 기술에 대한 수출 통제에 나서면서 희토류에 이어 미래 산업의 핵심인 피지컬 인공지능(AI) 분야에서도 공급망 의존도가...",
+          "link": "http://www.4th.kr/news/articleView.html?idxno=2124943",
+          "source": "4th.kr",
+          "published": "2026-12-25T12:58:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [
+            "피지컬AI"
+          ],
+          "core": 0,
+          "evidence": "중국-휴머노이드 기술 수출통제-피지컬AI공급망",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "뉴욕주, AI 데이터센터 규제 강화…전력·환경 비용 기업 부담 확대",
+          "summary": "뉴욕주의 이번 조치는 AI 산업 경쟁력 확보와 주민의 에너지 비용·환경 부담 완화 사이에서 균형을 찾으려는 시도로 해석된다. 데이터센터가 AI 산업의 핵심 기반시설로 자리 잡으면서 전력 공급 능력뿐 아니라 송전망...",
+          "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94441",
+          "source": "worktoday.co.kr",
+          "published": "2026-12-25T12:40:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "IT·통신·데이터센터",
+          "tech": [
+            "데이터센터"
+          ],
+          "core": 0,
+          "evidence": "뉴욕주-AI데이터센터 규제-전력환경비용",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에...",
+          "summary": "특히 로봇의 작업 능력을 높이는 AI와 산업 현장의 생산성을 개선하는 기업용 AI가 주목된다. 대표적인 사례가 국내 기업들의 혁신상 수상작이다. 모디전스비전의 'MARU-Gen2'는 제조·물류용 3D 센서와 AI 연산장치를...",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50273",
+          "source": "로봇신문",
+          "published": "2026-12-25T10:54:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "전국",
           "loc": null,
           "ulsan_score": 0,
           "industry": "기타",
@@ -2751,166 +1055,7 @@
             "로봇"
           ],
           "core": 0,
-          "evidence": "CES-피지컬AI·로봇 기술-전시회",
-          "related": [],
-          "score": 100
-        },
-        {
-          "title": "카카오뱅크, 국제 금융 AI 학술대회 베스트 포스터상 수상",
-          "summary": "현대경제신문 정준기 기자 | 카카오뱅크가 울산과학기술원(UNIST) 등과 공동 개발한 금융 상황 예측 인공지능(AI) 연구로 국제 학술대회에서 우수 논문상을 받았다. 기업 실적과 물가, 기준금리 등 주요 금융·경제...",
-          "link": "http://www.finomy.com/news/articleView.html?idxno=271067",
-          "source": "finomy.com",
-          "published": "2026-12-24T16:36:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "금융",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "카카오뱅크·UNIST-금융상황예측AI-학술발표",
-          "related": [
-            {
-              "source": "pointdaily.co.kr",
-              "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331329"
-            },
-            {
-              "source": "popcornnews.net",
-              "link": "http://www.popcornnews.net/news/articleView.html?idxno=145445"
-            },
-            {
-              "source": "cnbizm.com",
-              "link": "https://www.cnbizm.com/news/articleView.html?idxno=325975"
-            },
-            {
-              "source": "hansbiz.co.kr",
-              "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898013"
-            },
-            {
-              "source": "sportsseoul.com",
-              "link": "https://www.sportsseoul.com/news/read/1658551?ref=naver"
-            },
-            {
-              "source": "bizwnews.com",
-              "link": "http://www.bizwnews.com/news/articleView.html?idxno=156430"
-            },
-            {
-              "source": "joongangenews.com",
-              "link": "https://www.joongangenews.com/news/articleView.html?idxno=573396"
-            },
-            {
-              "source": "thevaluenews.co.kr",
-              "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204754"
-            }
-          ],
-          "score": 78
-        },
-        {
-          "title": "SK하이닉스, 르메르디앙 부지 매입…강남 거점 확보",
-          "summary": "SK하이닉스는 이곳에 1~5메가와트(MW)급 AI 데이터센터 환경을 단계적으로 마련하고, 엔비디아와 AMD 등 주요 고객사의 AI 칩 플랫폼을 적용해 메모리와의 최적 조합을 시험할 방침이다.",
-          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308697",
-          "source": "financialpost.co.kr",
-          "published": "2026-12-24T15:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "SK하이닉스-AI 테스트베드-강남",
-          "related": [],
-          "score": 78
-        },
-        {
-          "title": "[오늘의 은행] 은행연합회·우리은행·카카오뱅크·IBK기업은행",
-          "summary": "지난 11월 14일부터 17일까지 이탈리아 밀라노에서 개최된 이번 학술대회에서는 총 215편의 논문이 발표됐으며, 카카오뱅크 금융기술연구소와 울산과학기술원(UNIST) 등이 공동 연구한 '금융 상황 예측 AI 연구'가 베스트...",
-          "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47479",
-          "source": "financialreview.co.kr",
-          "published": "2026-12-24T14:38:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "금융",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "카카오뱅크·UNIST-금융예측AI-베스트논문상",
-          "related": [],
-          "score": 78
-        },
-        {
-          "title": "다쏘시스템-한화오션, 조선 특화 AI 서비스 공동 개발한다",
-          "summary": "산업의 AI 전환(AX)을 가속할 방침이다. 정운성 다쏘시스템코리아 대표는 \"AI는 조선 산업에 축적된 전문 지식과 엔지니어링 노하우를 새로운 가치로 전환하고 산업 혁신을 가속하는 핵심 기술\"이라며...",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725213",
-          "source": "digitaltoday.co.kr",
-          "published": "2026-12-24T10:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "조선",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "다쏘-한화오션-조선AI서비스",
-          "related": [],
-          "score": 78
-        },
-        {
-          "title": "울산항, 건설·AI 투자로 미래 경쟁력 키운다",
-          "summary": "울산항만공사(UPA)가 울산항의 경쟁력 강화와 디지털 전환을 위해 항만 건설과 AI에 대한 투자를 대폭 확대했다.이런 가운데 UPA는 2027년도 예산을 전년 대비 7.9%(160억원) 감액된 1871억원으로 최종 확정했다고 23일 밝혔다. 내년도 예산이 감소한 것은 항만시설 성능개선 등 대규모 시설관리유지 사업이 마무리됨에 따라 발생한 효율적인 감소로, 내년도 예산은 항만 기반시설 확충과 인공지능(AI) 기반의 스마트 항만 구축 등 미래 핵심 사업에 전략적으로 재배치됐다.특히 예산 편성 과정에서 사업별 타당성과 집행 실적을 정밀하",
-          "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076089",
-          "source": "경상일보",
-          "published": "2026-12-24T00:00:03",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "물류",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "울산항만공사-스마트항만 AI 구축-울산항",
-          "related": [],
-          "score": 78
-        },
-        {
-          "title": "일본, 5년간 민관 160조 엔 '초대형 성장 투자' 시동…정부만 38조 엔",
-          "summary": "(자료 사진, 2025년 10월 촬영, 사진=위키미디어 공용·일본 내각관방, CC BY 4.0) 다카이치 사나에 일본 총리가 이끄는 내각이 향후 5년간 반도체와 인공지능(AI) 같은 전략 산업에 민관 합계 약 160조 엔(약 9,900억 달러)...",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=855057",
-          "source": "jemin.com",
-          "published": "2026-12-25T08:08:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "일본-반도체·AI 산업 투자-5년 160조 엔",
+          "evidence": "CES2027-휴머노이드·로봇AI경쟁-제조물류",
           "related": [],
           "score": 70
         },
@@ -2978,6 +1123,27 @@
           "score": 70
         },
         {
+          "title": "[포토] 사람 구하는 AI '풍덩' 시연회",
+          "summary": "24일 서울 반포대교 인근에서 한강 인명구조를 위한 피지컬 인공지능(AI) 서비스 '풍덩' 시연회가 열리고 있다 풍덩은 AI 음원 감지부터 사고 위치 추정, AI 관제, 드론 출동, 119 구조 연계까지 수난사고 대응 과정을...",
+          "link": "https://www.jasm.co.kr/news/view/329153/?sc=Naver",
+          "source": "jasm.co.kr",
+          "published": "2026-12-25T07:42:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 2,
+          "region": "전국",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "공공",
+          "tech": [
+            "피지컬AI"
+          ],
+          "core": 0,
+          "evidence": "서울시-피지컬AI 한강인명구조-풍덩시스템",
+          "related": [],
+          "score": 70
+        },
+        {
           "title": "[AI 시프트] LG그룹 3조 들인 파주 AI데이터센터…구글이 쓴다",
           "summary": "반도체와 전력설비 공급에 그치지 않고 데이터센터를 직접 개발·운영하면서 글로벌 AI 산업의 성장에 따른 경제적 실익을 장기간 확보할 수 있기 때문이다. 과거 한국이 미국 빅테크에 반도체와 전자부품을...",
           "link": "https://dealsite.co.kr/articles/175237",
@@ -3041,174 +1207,11 @@
           "score": 70
         },
         {
-          "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
-          "summary": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
-          "link": "https://www.yna.co.kr/view/AKR20261223142600055",
-          "source": "연합뉴스",
-          "published": "2026-12-25T06:01:01+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "새만금개발-피지컬AI 거점-전환점",
-          "related": [
-            {
-              "source": "naeil.com",
-              "link": "https://www.naeil.com/news/read/613517?ref=naver"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "르네사스, 인간형 로봇 반도체 시장 선점 나선다…일본 아톰과 맞손",
-          "summary": "자동차용 반도체를 중심으로 구축한 기술 경쟁력을 피지컬 인공지능(AI) 분야로 확장하며 새로운 반도체... 르네사스 역시 로봇 산업에 대한 투자를 확대하고 있다. 해외 기술전문매체 더넥스트웹은 르네사스가 지난 8월...",
-          "link": "https://www.jemin.com/news/articleView.html?idxno=855024",
-          "source": "jemin.com",
-          "published": "2026-12-25T04:32:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "르네사스-휴머노이드반도체-일본",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[실수요 검증] 출하량 5만대 시대 열리지만…중국 휴머노이드 '실전·수...",
-          "summary": "중국 휴머노이드 로봇산업에서 출하량 확대에도 실제 현장 활용성과 사업 지속 가능성에 대한 의구심이... 수행할 AI 모델 성능이 과제다. HSBC 첸하이증권 코리 찬 애널리스트도 AI 개선 없이는 출하 증가세가...",
-          "link": "https://www.g-enews.com/view.php?ud=2026122417401652892bd56fbc3c_1",
-          "source": "g-enews.com",
-          "published": "2026-12-25T03:30:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "중국-휴머노이드 출하량 확대-실전 활용성",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[2026 현대차그룹 결산]① 정의선 회장, 미래 먹거리 찾아 뛰었다…AI·로...",
-          "summary": "현대차그룹은 지난 2월 정부와 전북특별자치도 등 관계기관과 새만금 로봇·수소 첨단산업 육성 및 AI 수소시티 조성을 위한 투자양해각서(MOU)를 체결했다. 새만금 일대 약 112만4000㎡ 부지에 AI 데이터센터와 로봇 제조...",
-          "link": "https://www.asiatime.co.kr/article/20261224500352",
-          "source": "asiatime.co.kr",
-          "published": "2026-12-25T00:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "현대차-AI 데이터센터·로봇 제조-새만금",
-          "related": [
-            {
-              "source": "finomy.com",
-              "link": "http://www.finomy.com/news/articleView.html?idxno=270773"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "SK하이닉스, 산호세에 AI 테스트베드 구축 시동",
-          "summary": "SK하이닉스가 미국 실리콘밸리에서 1∼5㎿(메가와트)급 AI 데이터센터 환경을 단계적으로 조성할 것으로 보인다. 고객사의 인공지능(AI) 칩으로 자사 메모리 반도체 성능을 확인하는 실증 시설이다. 22일 반도체...",
-          "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114259",
-          "source": "gametoc.co.kr",
-          "published": "2026-12-24T22:50:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "SK하이닉스-AI 테스트베드-산호세",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "김제시, 두산 3992억원 증설투자 지원 본격화…내년 2월 착공 목표",
-          "summary": "김제 지평선일반산업단지에 인공지능(AI) 데이터센터용 소재 생산라인을 구축하는 두산의 3992억원 규모 증설투자가 착공 준비 단계에 들어갔다. 김제시는 내년 2월 착공 목표에 맞춰 인허가와 기반시설 관련 행정절차를...",
-          "link": "https://www.thepowernews.co.kr/view.php?ud=2026122417001992773dfcd109a8_7",
-          "source": "thepowernews.co.kr",
-          "published": "2026-12-24T21:36:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "두산-AI 데이터센터용 소재 생산-김제",
-          "related": [
-            {
-              "source": "jeollailbo.com",
-              "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820806"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "무주사랑상품권 최대 20% 할인",
-          "summary": "두산은 앞서 지난 10월 김제시와 투자협약식을 갖고, 오는 2028년까지 김제 지평선산업단지에 3천992억 원을 투자해 AI 데이터센터용 부품을 만드는 공장을 짓기로 했습니다. 강기수|김제시 새만금경제국장 두산의...",
-          "link": "https://jtv.co.kr/news/article.php?id=72865",
-          "source": "jtv.co.kr",
-          "published": "2026-12-24T21:30:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "두산-AI 데이터센터용 부품 공장-김제",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "한강에 '풍덩' 2분 만에 드론 도착…AI 구조 시스템 가동",
-          "summary": "소리를 학습한 인공지능이 위험을 감지하고 실제 구조 활동까지 연계하는 이른바 피지컬 AI 기술입니다. ▶ 임동현 / 서울시청 미래한강본부 총무과 - \"풍덩 소리뿐만 아니라 자발적으로 입수하는 수영음과 '살려주세요...",
-          "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238199",
-          "source": "MBN",
-          "published": "2026-12-24T19:57:00+09:00",
+          "title": "‘풍덩!’ 한강에 빠지자 드론 출동…AI가 생명 구한다",
+          "summary": "사고 감지와 구조, 사고 분석까지 다 해내는 피지컬 AI 시스템입니다. [박진영/서울시 미래한강본부장 : \"신고가 없더라도 기계 자체 AI 기술을 통해서 그 (사고 발생)자체를 파악하고 정확한 입수지의 위치를 파악하는 것...",
+          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748114&ref=A",
+          "source": "KBS",
+          "published": "2026-12-25T06:59:00+09:00",
           "grade": "A",
           "m": "주제",
           "section": 2,
@@ -3221,673 +1224,6 @@
           ],
           "core": 0,
           "evidence": "서울시-피지컬AI 한강인명구조-풍덩시스템",
-          "related": [
-            {
-              "source": "뉴스1",
-              "link": "https://www.news1.kr/it-science/internet-platform/6398358"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "“AI서버 투자했는데 불안합니다”…이달에만 두 차례 전망치 하향",
-          "summary": "미국 정부는 제3국을 통한 우회 수출은 물론, 해외 데이터센터를 빌려 미국산 AI 칩을 원격으로 쓰는 방식까지 차단하기로 했다. 중국 기업에 AI 연산 서비스를 제공하던 클라우드 업체들이 서버 주문을 머뭇거릴...",
-          "link": "https://www.mk.co.kr/article/12242504",
-          "source": "매일경제",
-          "published": "2026-12-24T17:41:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "AI 서버 투자 불확실성-규제·공급-미국",
-          "related": [
-            {
-              "source": "매일경제",
-              "link": "https://www.mk.co.kr/article/12242452"
-            },
-            {
-              "source": "연합뉴스",
-              "link": "https://www.yna.co.kr/view/AKR20261224164100003?input=1195m"
-            },
-            {
-              "source": "KBS",
-              "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747644&ref=A"
-            },
-            {
-              "source": "jasm.co.kr",
-              "link": "https://www.jasm.co.kr/news/view/329168/?sc=Naver"
-            },
-            {
-              "source": "m-i.kr",
-              "link": "https://www.m-i.kr/news/articleView.html?idxno=2035345"
-            },
-            {
-              "source": "newscj.com",
-              "link": "https://www.newscj.com/news/articleView.html?idxno=3460475"
-            },
-            {
-              "source": "ajunews.com",
-              "link": "https://www.ajunews.com/view/20261224191114164"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "정부, 피지컬AI로 국민 생명 구한다…해양·소방으로 확산",
-          "summary": "과학기술정보통신부는 24일 서울 서초구 세빛섬에서 정보통신산업진흥원(NIPA), 서울시 미래한강본부와 함께 '인명구조를 위한 피지컬 AI 응용 서비스 성과 시연회'를 개최했다. 이날 공개한 서비스 '풍덩'은 크랜베리가...",
-          "link": "https://www.fnnews.com/news/202612241710193287",
-          "source": "파이낸셜뉴스",
-          "published": "2026-12-24T17:35:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "정부-피지컬AI 응용 서비스-해양·소방 인명구조",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "AI 팩토리·국방 AX 힘주는 네이버클라우드",
-          "summary": "보안 점검과 데이터 분석 등 개별 기능을 제공하던 소프트웨어 서비스를 줄줄이 접는 한편, 대규모 인공지능(AI) 연산 능력을 공급하는 AI 팩토리와 국방 AI 전환(AX) 사업을 강화하고 있다. 24일 정보기술(IT) 업계에...",
-          "link": "https://www.mk.co.kr/article/12242482",
-          "source": "매일경제",
-          "published": "2026-12-24T17:34:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터",
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "네이버클라우드-AI팩토리·국방AX 사업-전국",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "제주, 국비 33억 투입 사전 실증… 재생에너지 품은 40㎿급 친환경 AI 데...",
-          "summary": "공공 주도의 그린 데이터센터 구축과 국내외 민간기업 투자 유치를 병행해 제주를 AI 산업 거점으로 육성하고, 지역기업의 AI 전환(AX)과 청년 일자리 창출까지 이끌겠다는 구상이다. 제주도는 공공·민간 데이터센터...",
-          "link": "https://www.seoul.co.kr/news/society/2026/12/24/20261224500253?wlog_tag3=naver",
-          "source": "서울신문",
-          "published": "2026-12-24T17:07:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "제주",
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "제주도-AI 데이터센터-제주 거점 조성",
-          "related": [
-            {
-              "source": "jemin.com",
-              "link": "https://www.jemin.com/news/articleView.html?idxno=854854"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "수익성·규제·자금조달…코스피 흔든 글로벌 AI 투자 불확실성",
-          "summary": "미국 중간선거에서 민주당이 상·하원 과반을 확보하면서 AI 데이터센터 건설 인허가 및 환경 규제가 강화될 수 있다는 우려가 확산됐다. 5일 코스피는 5.28% 하락했으며 삼성전자와 SK하이닉스도 각각 7.57%, 9.46...",
-          "link": "https://www.etoday.co.kr/news/view/2665204",
-          "source": "etoday.co.kr",
-          "published": "2026-12-24T17:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "AI 데이터센터 규제·수익성-미국",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "한강 인명구조에 투입된 국산 AI칩…피지컬 AI로 영토 넓힌다",
-          "summary": "이 과정에서 사고 영상을 분석하고 상황을 판단하는 데 쓰인 것은 국산 AI 반도체였다. 과학기술정보통신부와 정보통신산업진흥원(NIPA), 서울시 미래한강본부는 이날 인명구조를 위한 피지컬 AI 응용제품...",
-          "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451270",
-          "source": "news.einfomax.co.kr",
-          "published": "2026-12-24T16:34:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "서울시-피지컬AI-한강 인명구조",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "10조원 현대차 데이터센터 '건축 허가'",
-          "summary": "해당 데이터센터는 새만금 국가산단 7공구 산업시설용지에 10조원을 투입해 연면적 10만6661㎡, 지상 2층(건축물 높이 21m) 규모로 지어진다. 문성요 새만금개발청장은 \"AI 데이터센터가 내년 3월 적기에 착공되고...",
-          "link": "https://www.fnnews.com/news/202612241529242268",
-          "source": "파이낸셜뉴스",
-          "published": "2026-12-24T15:31:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "현대차-AI 데이터센터-새만금",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "김태섭 ASTI 에너지 대표 \"남미 전력 활용한 AI 연산 인프라 구축 추진\"",
-          "summary": "남미의 데이터센터가 한국 기업의 AI 전환(AX)과는 어떻게 연결되는가 A. AX가 대기업 밖으로 확산되지 못하는 원인은 비용과 인프라다. 2025년 한국에너지공단 조사에서 제조 현장에 AI를 활용하는 제조업체는 6.9%였고...",
-          "link": "https://www.hankyung.com/article/202612240602O",
-          "source": "한국경제",
-          "published": "2026-12-24T14:24:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "ASTI에너지-남미 전력 활용 AI연산인프라-해외 데이터센터",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "\"풍덩\" 소리에 드론 자동 출동…한강 인명구조 나서는 피지컬 AI",
-          "summary": "서울 한강 반포대교 한복판에서 마네킹이 물에 떨어지자 교각에 설치된 인공지능(AI) 음원 센서 24개가 입수음을 감지하고 주변 폐쇄회로(CC)TV 영상을 분석해 사고 발생 위치를 즉각 파악한다. 드론스테이션에서 구명튜브를 실은 드론이 사고 지점까지 자동으로 날아간다. 드론이 구명 튜브를 던지고 조명을 비추는 데까지는 2분. 이후 119 수난구조대가 도착해 마네킹을 건져 올린다.과학기술정보통신부는 24일 정보통신산업진흥원(NIPA), 서울시 미래한강본부와 함께 한강 반포대교 세빛섬에서 이 같은 피지컬 AI 기반 인명구조 서비스 '풍덩",
-          "link": "https://view.asiae.co.kr/article/2026122410014458685",
-          "source": "아시아경제",
-          "published": "2026-12-24T14:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "피지컬AI",
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "정부·서울시-피지컬AI 인명구조-한강",
-          "related": [
-            {
-              "source": "세계일보",
-              "link": "https://www.segye.com/newsView/20261224515227?OutUrl=naver"
-            },
-            {
-              "source": "이데일리",
-              "link": "https://www.edaily.co.kr/News/Read?newsId=04221366645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-            },
-            {
-              "source": "뉴시스",
-              "link": "https://www.newsis.com/view/NISI20261224_0002330252"
-            },
-            {
-              "source": "newstomato.com",
-              "link": "http://www.newstomato.com/ReadNews.aspx?no=1325377&inflow=N"
-            },
-            {
-              "source": "etoday.co.kr",
-              "link": "https://www.etoday.co.kr/news/view/2665268"
-            },
-            {
-              "source": "경향신문",
-              "link": "https://www.khan.co.kr/article/202612242107005"
-            },
-            {
-              "source": "전자신문",
-              "link": "https://www.etnews.com/20261224000199"
-            },
-            {
-              "source": "서울신문",
-              "link": "https://www.seoul.co.kr/news/publicnews/2026/12/24/20261224500257?wlog_tag3=naver"
-            },
-            {
-              "source": "서울신문",
-              "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/25/20261225019004?wlog_tag3=naver"
-            },
-            {
-              "source": "news.tf.co.kr",
-              "link": "https://news.tf.co.kr/read/life/2405581.htm"
-            },
-            {
-              "source": "머니투데이",
-              "link": "https://www.mt.co.kr/tech/2026/12/24/2026122415292715250"
-            },
-            {
-              "source": "KBS",
-              "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748114&ref=A"
-            },
-            {
-              "source": "국민일보",
-              "link": "https://www.kmib.co.kr/article/20261224501651"
-            },
-            {
-              "source": "경향신문",
-              "link": "https://www.khan.co.kr/article/202612241741001"
-            },
-            {
-              "source": "ntoday.co.kr",
-              "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131976"
-            },
-            {
-              "source": "newspim.com",
-              "link": "https://www.newspim.com/news/view/20261224000946"
-            },
-            {
-              "source": "국민일보",
-              "link": "https://www.kmib.co.kr/article/20261224501821"
-            },
-            {
-              "source": "jasm.co.kr",
-              "link": "https://www.jasm.co.kr/news/view/329153/?sc=Naver"
-            },
-            {
-              "source": "연합뉴스",
-              "link": "https://www.yna.co.kr/view/PYH20261224133300013?input=1196m"
-            },
-            {
-              "source": "연합뉴스",
-              "link": "https://www.yna.co.kr/view/PYH20261224155700013?input=1196m"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "[통신업계 11월 동향] SKT, 차세대 통신망 구축 속도···AI 에이전트 생...",
-          "summary": "2차년도인 내년에는 에릭슨의 5G 기술이 집약된 AI-RAN 선도망을 KG모빌리티 평택공장에 구축해 실제 물류 현장에 적용할 계획이다. AI-RAN이 피지컬 AI 실행 인프라로 기능할 수 있는지 산업 현장에서 검증하겠다는...",
-          "link": "https://www.wsobi.com/news/articleView.html?idxno=400864",
-          "source": "wsobi.com",
-          "published": "2026-12-24T14:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "경기",
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "SKT-AI-RAN 5G 구축-KG모빌리티 평택공장",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "피지컬 AI 항만산업 거점 조성 탄력…광양항 첨단기술원 설립 '청신호'",
-          "summary": "광양시청 광양항이 인공지능(AI) 기반 차세대 항만산업의 기술 검증 거점으로 도약하기 위한 첫발을 뗐다.... 기술원 설립이 구체화되면 항만 장비 제조업체와 AI 기술기업의 시험·인증 수요가 광양항으로 유입될 가능성도...",
-          "link": "https://www.greened.kr/news/articleView.html?idxno=358587",
-          "source": "greened.kr",
-          "published": "2026-12-24T12:56:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전남",
-          "ulsan_score": 0,
-          "industry": "물류",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "해양수산부-피지컬AI항만기술원-광양항",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "2년 연속 CES 혁신상 에프디테크, 피지컬 AI 흡착주행 로봇 'FD AdhereX' 공...",
-          "summary": "AI·로봇·디지털트윈 기반 시설물 유지관리 솔루션을 선보인다고 밝혔다. 회사는 이번 전시에서 북미 시설물 관리기관과 건설·엔지니어링 기업, 안전진단 전문기업을 만나 현장 실증(PoC)과 제품 공급, 기술...",
-          "link": "https://kr.aving.net/news/articleView.html?idxno=1818525",
-          "source": "kr.aving.net",
-          "published": "2026-12-24T12:46:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "디지털트윈"
-          ],
-          "core": 0,
-          "evidence": "에프디테크-피지컬AI 시설물관리-해외실증",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "춘천 수열클러스터 AIDC '코람코 컨소시엄' 품으로",
-          "summary": "육동한 춘천시장은 \"춘천이 데이터 연관 산업과 네트워크를 만드는 선도도시로서의 역할을 할 수 있도록 몽골 기병처럼 발 빠르게 준비하겠다\"며 \"우리 시의 발전에 기여하고, 춘천의 AI 생태계에 적극적으로 참여하는 AI...",
-          "link": "https://www.kado.net/news/articleView.html?idxno=2093704",
-          "source": "kado.net",
-          "published": "2026-12-24T11:38:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "강원",
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "춘천시-수열기반AIDC-춘천(코람코컨소시엄)",
-          "related": [
-            {
-              "source": "매일경제",
-              "link": "https://www.mk.co.kr/article/12242408"
-            },
-            {
-              "source": "연합뉴스",
-              "link": "https://www.yna.co.kr/view/AKR20261224066500062"
-            },
-            {
-              "source": "gokorea.kr",
-              "link": "https://www.gokorea.kr/news/articleView.html?idxno=890406"
-            },
-            {
-              "source": "starnewsk.com",
-              "link": "http://www.starnewsk.com/news/articleView.html?idxno=62579"
-            },
-            {
-              "source": "kwnews.co.kr",
-              "link": "https://www.kwnews.co.kr/article/20261224500145"
-            },
-            {
-              "source": "breaknews.com",
-              "link": "http://www.breaknews.com/1263848"
-            },
-            {
-              "source": "enewstoday.co.kr",
-              "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508511"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "이노그리드, 디지털 트윈용 GPU 인프라 구축 사업 수주",
-          "summary": "이노그리드가 디지털 트윈 시뮬레이션을 위한 그래픽처리장치(GPU) 인프라 구축 사업을 수주하며 고성능 컴퓨팅 인프라 사업 확대에 박차를 가한다. 이노그리드는 국내 연구기관의 디지털 트윈 시뮬레이션용 GPU...",
-          "link": "https://zdnet.co.kr/view/?no=20261224103237",
-          "source": "지디넷코리아",
-          "published": "2026-12-24T10:34:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "디지털트윈"
-          ],
-          "core": 0,
-          "evidence": "이노그리드-디지털트윈 GPU 인프라-국내 연구기관",
-          "related": [
-            {
-              "source": "technoa.co.kr",
-              "link": "http://www.technoa.co.kr/news/articleView.html?idxno=101799"
-            },
-            {
-              "source": "it-b.co.kr",
-              "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91268"
-            },
-            {
-              "source": "ddaily.co.kr",
-              "link": "https://www.ddaily.co.kr/page/view/2026122409213580954"
-            },
-            {
-              "source": "전자신문",
-              "link": "https://www.etnews.com/20261224000028"
-            },
-            {
-              "source": "newsprime.co.kr",
-              "link": "http://www.newsprime.co.kr/news/article.html?no=760641"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "삼성전자 서울 R&D 캠퍼스, 국내 최초 스마트빌딩 인증 '플래티넘' 획득",
-          "summary": "이번 성과는 통합 운영 플랫폼인 'b.IoT 디지털 트윈'과 이용자용 앱 '스마트싱스 프로 모바일'이 이끌었다. 가상 공간에 빌딩을 구현한 디지털 트윈에 AI 에이전트를 결합해 냉난방공조(HVAC) 등 설비 이상 징후를 실시간...",
-          "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247570",
-          "source": "job-post.co.kr",
-          "published": "2026-12-24T10:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "디지털트윈"
-          ],
-          "core": 0,
-          "evidence": "삼성전자-b.IoT 디지털트윈-R&D캠퍼스",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "국내 연구진, 제조현장 '피지컬 AI' 국제표준 개발 주도",
-          "summary": "ETRI는 지난 11월 중국 항저우에서 열린 국제표준화기구 총회에서 '디지털 제조를 위한 피지컬 AI 프레임워크' 기술보고서 개발 승인을 받았다고 24일 밝혔다. 이번 회의에서 프로젝트 리더와 에디터를 맡아 제조 분야...",
-          "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2428830",
-          "source": "webeconomy.co.kr",
-          "published": "2026-12-24T10:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "ETRI-피지컬AI 국제표준 주도-디지털제조",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "ST, 광 엔진 핵심 기술 한데 모았다…AI 데이터센터 공략 본격화",
-          "summary": "ST는 AI 인프라 확산에 따른 광 반도체 수요 증가에 대응하기 위해 유럽 내 생산 역량도 확대한다. 알마에의 기술과 인력, 생산 설비를 확보한 데 이어 프랑스 투르 공장의 양산 규모를 확대해 광 엔진 공급 역량을...",
-          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411712",
-          "source": "epnc.co.kr",
-          "published": "2026-12-24T10:12:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "ST-광엔진-AI데이터센터",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "제주도, 재생에너지 활용 40㎿급 AI 데이터센터 조성 추진",
-          "summary": "도는 공공·민간 데이터센터 조성과 투자 유치 지원체계 구축, 지역기업의 인공지능 활용 지원 등을 담은 '제주 AI데이터센터 조성 및 유치 추진계획'을 마련했다고 24일 밝혔다. 도는 관계기관 협의와 전문가 자문을 거쳐...",
-          "link": "https://www.yna.co.kr/view/AKR20261224047900056?input=1195m",
-          "source": "연합뉴스",
-          "published": "2026-12-24T09:50:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "제주",
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "제주도-AI데이터센터-재생에너지 40㎿급",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "\"두 다리로 걷는 '클로이드' 드디어 뜬다\"…CES 2027 기대감에 LG전자·전...",
-          "summary": "LG전자는 미국 테네시 공장의 로봇 운용 데이터를 활용해 피지컬 AI 관련 글로벌 안전 인증인 UL 3115를 획득하고, 스타트업·대학과 협력하는 로봇 데이터팩토리를 개소하는 등 로봇 사업 상용화에 속도를 내고 있다....",
-          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517600",
-          "source": "pinpointnews.co.kr",
-          "published": "2026-12-24T09:42:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "LG전자-피지컬AI 로봇 상용화-테네시공장·로봇데이터팩토리",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "【데일리 ESG 정책 브리핑】중대재해 위험 신고 포상금 최대 500만원·대...",
-          "summary": "현대차 새만금 165MW AI 데이터센터 건축허가…내년 3월 착공 새만금개발청이 현대자동차그룹의 165MW 규모 인공지능(AI) 데이터센터 건축을 허가했다. 새만금개발청은 23일 이번 허가로 현대차그룹의 새만금 투자사업...",
-          "link": "https://www.impacton.net/news/articleView.html?idxno=31255",
-          "source": "impacton.net",
-          "published": "2026-12-24T09:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "현대차그룹-AI 데이터센터-새만금",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "레인보우로보틱스, 美 국방부 'RB-Y1' 조건부 승인…기한 제한 없는 규제...",
-          "summary": "신규 승인 대상에는 레인보우로보틱스의 RB-Y1 로봇 플랫폼을 비롯해 윈드레이서스의 무인항공기와 민와일(Meanwhile SAS)의 자율이동로봇이 포함됐다. 앞서 FCC는 지난 7월 28일 미국 외 지역에서 생산된 첨단 로봇을...",
-          "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308558",
-          "source": "financialpost.co.kr",
-          "published": "2026-12-24T08:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "로봇",
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "레인보우로보틱스-RB-Y1 로봇플랫폼-美국방부",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "현대차 새만금 AI 데이터센터 건축 허가",
-          "summary": "현대차그룹의 새만금 투자 첫 번째 사업인 AI 데이터센터 건립에 필요한 행정 절차가 모두 마무리됐습니다. 새만금개발청은 백65메가와트 규모의 현대차 AI 데이터센터 건축을 허가했다며 후속 사업도 계획대로...",
-          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747132&ref=A",
-          "source": "KBS",
-          "published": "2026-12-24T07:54:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "현대차-AI 데이터센터-새만금",
-          "related": [
-            {
-              "source": "국민일보",
-              "link": "https://www.kmib.co.kr/article/20261224500170"
-            },
-            {
-              "source": "인더스트리뉴스",
-              "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92174"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "[2027 산업 대전망③ 디지털 경제] 전력 없는 AI 데이터센터, 성장도 없...",
-          "summary": "반도체는 기술과 투자 경쟁에 들어섰고, 자동차·제조업은 자율주행과 로봇을 통해 생산 방식의 전환을 맞고 있다. 데이터센터와 전력망, 통신·보안 인프라도 AI 산업의 성장을 좌우할 핵심 기반으로 떠올랐다. 2027년은...",
-          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103593",
-          "source": "newsian.co.kr",
-          "published": "2026-12-24T06:56:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 2,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "전국 AI 데이터센터-전력 인프라 연계-산업 기반",
           "related": [],
           "score": 70
         }
@@ -3897,104 +1233,136 @@
       "label": "정책·생태계·인재",
       "items": [
         {
-          "title": "울산시, 2차 공공기관 12개 유치 확정…에너지·노동·복지 동반 성장 기...",
-          "summary": "전환(AX)과 외국인 노동자 증가 등 변화하는 지역 노동 현안에도 적극 대응할 수 있게 됐다. 노사발전재단은... 지역인재 채용과 산학연 협력을 확대해 양질의 청년 일자리를 창출할 방침이다. 김상욱 울산시장은 \"어려운...",
-          "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030211",
-          "source": "cnbnews.com",
-          "published": "2026-12-24T10:42:00+09:00",
+          "title": "日, 반도체에 39조엔 투자…키옥시아·라피더스 밀어준다",
+          "summary": "클라우드, 데이터센터, 2차전지에는 21조9000억엔(약 181조원), 산업 특화형 AI에는 7조7000억엔(약 64조원)이 투입된다. 일본 정부는 첨단산업 육성 재원을 마련하기 위해 일본은행이 보유한 상장지수펀드(ETF)의...",
+          "link": "https://www.hankyung.com/article/2026122524221",
+          "source": "한국경제",
+          "published": "2026-12-25T18:09:00+09:00",
           "grade": "S",
+          "m": "주제",
+          "section": 3,
+          "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "반도체",
+          "tech": [
+            "기타"
+          ],
+          "core": 0,
+          "evidence": "일본정부-반도체·AI산업특화-5년중39조엔반도체투자",
+          "related": [],
+          "score": 100
+        },
+        {
+          "title": "[금융 게시판] 카카오뱅크, 글로벌 금융 AI 학회서 우수 논문상…토스뱅...",
+          "summary": "◆ 카카오뱅크, 글로벌 금융 AI 학회서 베스트 포스터상 수상 카카오뱅크는 지난 24일 국제 금융 AI 학술대회 'ICAIF 2026'에서 금융기술연구소와 울산과학기술원(UNIST) 등이 공동 연구한 논문이 '베스트 포스터상(Best...",
+          "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213636",
+          "source": "lcnews.co.kr",
+          "published": "2026-12-26T06:00:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 3,
+          "region": "울산",
+          "loc": null,
+          "ulsan_score": 8,
+          "industry": "금융",
+          "tech": [
+            "LLM·에이전트"
+          ],
+          "core": 0,
+          "evidence": "카카오뱅크-금융AI 논문-UNIST 공동연구",
+          "related": [],
+          "score": 78
+        },
+        {
+          "title": "울산 온다는 공공기관 12곳, 숫자 너머 따져보니",
+          "summary": "특히 한국폴리텍은 전국 대학의 학과 개편과 훈련 방향을 정하는 본부여서, 제조업 AX에 필요한 인력 양성과 연결될 여지가 있다. 사회복지는 1차 이전 때는 없던 기능군이다. 복지서비스를 찾고 신청할 수 있는 이른...",
+          "link": "https://www.tournews21.com/news/articleView.html?idxno=151155",
+          "source": "tournews21.com",
+          "published": "2026-12-25T11:04:00+09:00",
+          "grade": "A",
           "m": "주제",
           "section": 3,
           "region": "울산",
           "loc": null,
           "ulsan_score": 8,
           "industry": "기타",
-          "tech": [],
+          "tech": [
+            "기타"
+          ],
           "core": 0,
-          "evidence": "울산시-공공기관 12개 유치-산업AX 인력양성",
+          "evidence": "한국폴리텍-제조업AX인력양성-울산이전",
           "related": [],
-          "score": 108
+          "score": 78
         },
         {
-          "title": "[연말 결산] 추미애호 경기도, 재정위기 넘어 미래산업 기반 구축",
-          "summary": "인공지능(AI) 산업 육성도 본격화했다. 10월 28일 피지컬 AI 대전환 선포식에서 '피지컬 AI로 만드는 안전한 경기도'를 비전으로 제시하고 제조혁신을 시작으로 안전과 돌봄 분야까지 기술을 확산하겠다는 구상을 밝혔다....",
-          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508642",
-          "source": "enewstoday.co.kr",
-          "published": "2026-12-24T19:06:00+09:00",
-          "grade": "S",
+          "title": "호남 반도체 클러스터 내년 첫 삽…'제2의 반도체 생산거점' 도약",
+          "summary": "정부가 최근 발표한 '2027년 경제정책방향'에 따르면 호남권 반도체 클러스터는 재생에너지 기반 반도체·인공지능(AI) 산업의 핵심 거점으로 조성된다. 광주 군공항 이전 부지를 중심으로 대규모 반도체 생산시설을...",
+          "link": "https://www.etnews.com/20261223000012",
+          "source": "전자신문",
+          "published": "2026-12-26T09:31:00+09:00",
+          "grade": "A",
           "m": "주제",
           "section": 3,
           "region": "타지자체",
-          "loc": "경기",
+          "loc": "광주",
+          "ulsan_score": 0,
+          "industry": "반도체",
+          "tech": [
+            "기타"
+          ],
+          "core": 0,
+          "evidence": "호남-반도체·AI 거점 조성-광주",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "농생명자원에 AI를 더하다…전북도, K-푸드 미래산업 거점 도약!",
+          "summary": "인프라를 함께 갖춘 지역”이라며 “정부와 함께 대체식품, 스마트 공유공장, 맞춤형 케어푸드, 피지컬 AI를 하나의 산업생태계로 연결해 전북을 대한민국 K-푸드 미래산업의 핵심 거점으로 육성해 나가겠다”고 말했다.",
+          "link": "https://www.etnews.com/20261224000129",
+          "source": "전자신문",
+          "published": "2026-12-26T09:21:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 3,
+          "region": "타지자체",
+          "loc": "전북",
           "ulsan_score": 0,
           "industry": "기타",
           "tech": [
             "피지컬AI"
           ],
           "core": 0,
-          "evidence": "경기도-피지컬AI 비전 선포-경기도",
-          "related": [
-            {
-              "source": "incheonilbo.com",
-              "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340175"
-            },
-            {
-              "source": "vop.co.kr",
-              "link": "https://vop.co.kr/A00001698298.html"
-            }
-          ],
-          "score": 100
+          "evidence": "전북-피지컬AI K-푸드 거점-농생명",
+          "related": [],
+          "score": 70
         },
         {
-          "title": "대구시, 피지컬 AI·휴머노이드 로봇 거점으로 도약…정부·기업·대학 ...",
-          "summary": "참가자들은 \"대구 제조현장 로봇 대전환(M.AX)\"을 공동으로 선포하고, 기업 투자 확대와 산학연 전문인력 양성을 위한 업무협약을 체결했다. 이번 협력은 지난 9월 대구·경북이 국내 최초로 로봇 분야 국가첨단전략산업...",
-          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241040031270741",
-          "source": "dnews.co.kr",
-          "published": "2026-12-24T13:20:00+09:00",
-          "grade": "S",
+          "title": "인간보다 똑똑해진 AI, 누가 통제하나…美 SEC도 올트먼도 나섰다",
+          "summary": "<p><img src=\"https://image.newsis.com/2026/10/26/NISI20261026_0002273976_web.jpg?rnd=20261026141316\" /></p>[서울=뉴시스]오동현 기자 = 미국 인공지능(AI) 기업 앤트로픽이 지난달 나스닥 상장을 앞두고 투자설명서에 담긴 위험 요인의 순서를 바꿨다. 최첨단 AI 개발에 실패할 위험보다 AI가 인간의 지시 없이 스스로 해로운 행동을 할 위험을 맨 앞에 내세웠다.<br /><br />미국 증권거래위원회(SEC)가 앤트로픽에 고도화된 AI가 인류의 존립을 위협할 수 있다는 우려를 투자설명서 요약에서 부각하라고 요구한 뒤다.<br /><br />챗GPT 개발사 오픈AI의 샘 올트먼 최고경영자(CEO)는 AI의 능력에 상한을 정할 연방 감독기관을 신설하자고 제안했다.<br /><br />◆AI의 돌발 행동, 미래의 위험만은 아니었다<br /><br />25일 뉴시스가 미국 전자공시시스템(EDGAR)에 공개된 ...",
+          "link": "https://www.newsis.com/view/NISX20261224_0003923184",
+          "source": "뉴시스",
+          "published": "2026-12-26T06:00:00+09:00",
+          "grade": "A",
           "m": "주제",
           "section": 3,
-          "region": "타지자체",
-          "loc": "대구",
+          "region": "전국",
+          "loc": null,
           "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
+          "industry": "금융",
+          "tech": [],
           "core": 0,
-          "evidence": "대구시-피지컬AI·휴머노이드 거점-M.AX",
-          "related": [
-            {
-              "source": "news.skbroadband.com",
-              "link": "https://news.skbroadband.com/news/articleView.html?idxno=247000"
-            },
-            {
-              "source": "shinailbo.co.kr",
-              "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098996"
-            },
-            {
-              "source": "etoday.co.kr",
-              "link": "https://www.etoday.co.kr/news/view/2664897"
-            },
-            {
-              "source": "inews24.com",
-              "link": "http://www.inews24.com/view/9991659"
-            },
-            {
-              "source": "newsclaim.co.kr",
-              "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088294"
-            }
-          ],
-          "score": 100
+          "evidence": "앤트로픽·오픈AI-AI 규제·감독-미국 SEC",
+          "related": [],
+          "score": 70
         },
         {
-          "title": "[단독] 배경훈 과기장관 첫 CES행…'피지컬 AI 1강' 승부수",
-          "summary": "과기정통부 출범 이후 장관이 직접 찾는 건 처음으로 정부가 목표로 내건 '피지컬 AI 세계 1강'을 위한 행보로 풀이됩니다. 안지혜 기자, 부총리가 직접 CES 현장을 찾는다고요? [기자] 그렇습니다. 올 초에는 대통령 중국...",
-          "link": "https://biz.sbs.co.kr/article_hub/20000354869?division=NAVER",
-          "source": "biz.sbs.co.kr",
-          "published": "2026-12-24T11:46:00+09:00",
-          "grade": "S",
+          "title": "中 로봇·희토류 수출통제는 K제조업의 아킬레스건 [사설]",
+          "summary": "넘어 '피지컬 AI'와 로봇 분야까지 안보·기술 패권 경쟁의 한복판으로 편입된 것이다. 문제는 그 파편이 한국으로 튄다는 점이다. 중국의 희토류·로봇 수출 통제는 반도체·전기차·방산 등 국내 주력 산업을 흔드는...",
+          "link": "https://www.mk.co.kr/article/12242990",
+          "source": "매일경제",
+          "published": "2026-12-25T17:15:00+09:00",
+          "grade": "A",
           "m": "주제",
           "section": 3,
           "region": "전국",
@@ -4002,140 +1370,145 @@
           "ulsan_score": 0,
           "industry": "기타",
           "tech": [
-            "피지컬AI"
+            "피지컬AI",
+            "로봇"
           ],
           "core": 0,
-          "evidence": "과기정통부-피지컬AI 세계1강 추진-CES",
+          "evidence": "중국-피지컬AI·로봇 수출통제-한국 주력산업",
           "related": [],
-          "score": 100
+          "score": 70
         },
         {
-          "title": "안도걸 의원 \"전남광주AX, 수도권 AI기업 30곳 유치하겠다\"",
-          "summary": "구체적으로 삼성전자와 SK하이닉스의 반도체 공장 4기 800조 원에 AI데이터센터 95조 원 등 900조 원 규모 반도체 투자 프로젝트가 추진되고 국가산단 규모도 438만 평으로 확대됐다고 설명했다. 여기에 내년도 통합 재정...",
-          "link": "https://news.tf.co.kr/read/national/2405204.htm",
-          "source": "news.tf.co.kr",
-          "published": "2026-12-24T10:27:00+09:00",
-          "grade": "S",
+          "title": "당진신문 선정 2026년 10대 뉴스(2)",
+          "summary": "특히 철강·제조업과 농어업에 인공지능을 접목해 기존 산업의 경쟁력을 높이는 한편, AI 데이터센터를 중심으로 관련 기업과 인재를 당진으로 끌어들이겠다는 구상이다. 이를 위해 2030년까지 △AI 데이터센터 3개...",
+          "link": "https://www.idjnews.kr/news/articleView.html?idxno=304926",
+          "source": "idjnews.kr",
+          "published": "2026-12-25T17:00:00+09:00",
+          "grade": "A",
           "m": "주제",
           "section": 3,
           "region": "타지자체",
-          "loc": "전남",
+          "loc": "충남",
           "ulsan_score": 0,
-          "industry": "반도체",
+          "industry": "기타",
           "tech": [
             "데이터센터"
           ],
           "core": 0,
-          "evidence": "전남광주-AI데이터센터 유치-900조원",
-          "related": [
-            {
-              "source": "jndn.com",
-              "link": "http://www.jndn.com/article.php?aid=1798081659445587093"
-            }
-          ],
-          "score": 100
-        },
-        {
-          "title": "울산항만공사, 2027년도 예산 1,871억 원 확정",
-          "summary": "△업무포털 2.0 재구축(3억 원), △AI 기반시설 클라우드 구독(2억 6,000만 원), △AI 도입 정보보안 컨설팅(3억 원), △피지컬 AI 실증사업(1억 3,000만 원) 등에 예산을 배정해 행정 효율성을 높이고 데이터 기반의 항만...",
-          "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324271",
-          "source": "klnews.co.kr",
-          "published": "2026-12-24T16:16:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "물류",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "울산항만공사-AI기반 스마트항만-항만운영",
+          "evidence": "당진-AI데이터센터·인재유치-충남",
           "related": [],
-          "score": 78
+          "score": 70
         },
         {
-          "title": "베스트텍, 울산지사 공식 설립…동남권 AI·XR 교육사업 확대 본격",
-          "summary": "이미지 = 베스트텍 제공 AI·XR 기반 창의융합테크 전문기업 베스트텍은 지난 1일 울산광역시 남구 두왕동에... 해당 교육 환경에서는 학생들이 전기차 배터리의 분해와 조립을 체험하거나 산업용 로봇 팔의 이동...",
-          "link": "https://hbnpress.com/news/view/1065590352246878",
-          "source": "hbnpress.com",
-          "published": "2026-12-24T14:36:00+09:00",
+          "title": "추미애 경기도정 출범 6개월…42조원 예산 확정·첨단산업 기반 확충",
+          "summary": "반도체 8개 도시 연결…피지컬 AI 산업 육성 민선 9기 경기도의 1호 결재는 '반도체 초격차를 위한 K-반도체 혁신 대책'이었다. 경기도는 지난 11월 반도체 초격차 전략위원회를 출범시키고 대규모 생산시설의 인허가...",
+          "link": "https://www.etnews.com/20261225000059",
+          "source": "전자신문",
+          "published": "2026-12-25T16:40:00+09:00",
           "grade": "A",
           "m": "주제",
           "section": 3,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
+          "region": "타지자체",
+          "loc": "경기",
+          "ulsan_score": 0,
           "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "베스트텍-AI·XR 교육거점-울산",
-          "related": [
-            {
-              "source": "megaeconomy.co.kr",
-              "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590114806396"
-            },
-            {
-              "source": "socialvalue.kr",
-              "link": "https://www.socialvalue.kr/news/view/1065590192471337"
-            },
-            {
-              "source": "sentv.co.kr",
-              "link": "https://www.sentv.co.kr/article/view/sentv202612240128"
-            }
-          ],
-          "score": 78
-        },
-        {
-          "title": "카카오, 대학생 502명과 장애인·고령자 돕는 AI 기술 개발",
-          "summary": "6배로…전산학과 넘어 보건·경영·인문계 확대 카카오가 올해 전국 18개 대학 학생 502명과 인공지능(AI)을... 울산과학기술원(UNIST) 학생들은 발달장애인이 물 없이 설거지를 연습할 수 있는 교육용 키트를 선보였다....",
-          "link": "https://www.yna.co.kr/view/AKR20261224056600017?input=1195m",
-          "source": "연합뉴스",
-          "published": "2026-12-24T10:25:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "UNIST-발달장애인 교육용 AI 키트-울산",
-          "related": [
-            {
-              "source": "etoday.co.kr",
-              "link": "https://www.etoday.co.kr/news/view/2665006"
-            }
-          ],
-          "score": 78
-        },
-        {
-          "title": "경북보건대 'AI 혁신 성장 포럼' 개최.. 'AI가 바꾸는 물류산업과 스마트...",
-          "summary": "특별강연은 백쌍인 울산항만공사 수석전문위원이 '항만에서 산업단지까지, AI가 바꾸는 물류산업의 미래 및 전문자격증 과정 소개'를 주제로 맡았다. 백 수석전문위원은 AI와 디지털 기술이 항만/물류산업에 가져올...",
-          "link": "https://www.veritas-a.com/news/articleView.html?idxno=644830",
-          "source": "veritas-a.com",
-          "published": "2026-12-24T09:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 8,
-          "industry": "물류",
           "tech": [
             "기타"
           ],
           "core": 0,
-          "evidence": "울산항만공사-AI 물류산업혁신-항만",
+          "evidence": "경기도-반도체·피지컬AI 산업 육성-8개도시연결",
           "related": [],
-          "score": 78
+          "score": 70
+        },
+        {
+          "title": "日, 반도체·AI 등 17개 성장산업에 1320조 원 투자…5개년 계획 확정",
+          "summary": "인공지능(AI) 등 17개 전략산업에 향후 5년간 민관 합동으로 약 160조엔(약 1320조원)을 투입한다. 첨단산업의 연구개발과 생산 기반을 확충하고 경제안보 역량을 강화해 미래 성장동력을 확보하겠다는 구상이다....",
+          "link": "https://www.etoday.co.kr/news/view/2665366",
+          "source": "etoday.co.kr",
+          "published": "2026-12-25T16:28:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 3,
+          "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [
+            "피지컬AI",
+            "기타"
+          ],
+          "core": 0,
+          "evidence": "일본-AI·반도체·피지컬AI-1320조원투자",
+          "related": [
+            {
+              "source": "ajunews.com",
+              "link": "https://www.ajunews.com/view/20261225201338711"
+            },
+            {
+              "source": "jnilbo.com",
+              "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098188"
+            },
+            {
+              "source": "뉴스1",
+              "link": "https://www.news1.kr/world/northeast-asia/6398866"
+            },
+            {
+              "source": "jemin.com",
+              "link": "https://www.jemin.com/news/articleView.html?idxno=855057"
+            },
+            {
+              "source": "dailian.co.kr",
+              "link": "https://www.dailian.co.kr/news/view/1732102/?sc=Naver"
+            }
+          ],
+          "score": 70
+        },
+        {
+          "title": "제주 재생에너지 기반 'AI 데이터센터' 조성·유치 본격화",
+          "summary": "제주도가 재생에너지 기반 인공지능(AI) 데이터센터 조성과 유치를 본격화하고 제주 특화산업의 인공지능 전환(AX)과 청년 일자리 창출에 나선다. 도는 '제주 AI 데이터센터 조성 및 유치 추진계획'을 마련했다고 24일...",
+          "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408113",
+          "source": "jejumaeil.net",
+          "published": "2026-12-25T16:24:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 3,
+          "region": "타지자체",
+          "loc": "제주",
+          "ulsan_score": 0,
+          "industry": "기타",
+          "tech": [
+            "데이터센터"
+          ],
+          "core": 0,
+          "evidence": "제주-AI데이터센터 조성·유치-재생에너지기반",
+          "related": [],
+          "score": 70
+        },
+        {
+          "title": "트럼프,  대 중국 AI 반도체 통제법 서명 예고…수출 규제에 대통령 재...",
+          "summary": "도널드 트럼프 미국 대통령이 중국의 첨단 인공지능(AI) 반도체 접근을 제한하는 수출통제 강화 법안에... 상무부 산업안보국(BIS)을 통해 반도체 제조장비 24종과 소프트웨어 도구 3종에 대한 추가 수출통제를 발표했다....",
+          "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449246",
+          "source": "econonews.co.kr",
+          "published": "2026-12-25T14:26:00+09:00",
+          "grade": "A",
+          "m": "주제",
+          "section": 3,
+          "region": "해외",
+          "loc": null,
+          "ulsan_score": 0,
+          "industry": "반도체",
+          "tech": [
+            "기타"
+          ],
+          "core": 0,
+          "evidence": "미국-AI반도체 수출통제강화-중국",
+          "related": [
+            {
+              "source": "한국일보",
+              "link": "https://www.hankookilbo.com/news/article/A2026122510090002670?did=NA"
+            }
+          ],
+          "score": 70
         },
         {
           "title": "딥엑스·삼성중공업·한국항공대 뭉쳤다… 고양시 '글로벌 AI 허브' 시동",
@@ -4222,27 +1595,6 @@
           "score": 70
         },
         {
-          "title": "김수진 “수도권에 갇힌 벤처생태계…지역 기반 혁신축 키워야”",
-          "summary": "조선소와 항만, 자동차·기계 등 제조 현장이 밀집해 있어 인공지능(AI)과 로봇 기술을 산업 현장에 적용하고 검증하기에 유리하기 때문이다. 자율운항선박, 스마트항만, 물류 자동화, 산업용 로봇 등이 대표적인 분야다....",
-          "link": "https://www.sedaily.com/article/20130787?ref=naver",
-          "source": "서울경제",
-          "published": "2026-12-25T08:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경남",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "조선소·항만-AI·로봇 기술-산업 현장 실증",
-          "related": [],
-          "score": 70
-        },
-        {
           "title": "[2026 뉴시스 선정 전북 10대뉴스]선거의 한해, 전북 숙원사업 이뤄진 1...",
           "summary": "이번 예산을 바탕으로 전북도는 국가 피지컬AI 거점으로 전북의 위상을 굳히고, 현대차 등 기업투자와 연계해 피지컬AI 산업생태계를 도내 전역으로 확산한다는 계획이다. 현대차 투자의 후속조치의 예산도 확보했다....",
           "link": "https://www.newsis.com/view/NISX20261224_0003922597",
@@ -4264,258 +1616,11 @@
           "score": 70
         },
         {
-          "title": "추미애 경기도정 첫 6개월… 재정 틀 바꾸고 미래산업·민생에 승부수",
-          "summary": "AI 산업도 새로운 성장축으로 제시했다. 판교를 중심으로 경기 AI 클러스터를 운영하고, 피지컬 AI 협의체를 출범시켜 제조업뿐 아니라 안전과 돌봄 분야까지 기술 적용 범위를 넓히겠다는 계획이다. ▲  추미애...",
-          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297311&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-          "source": "ohmynews.com",
-          "published": "2026-12-25T01:01:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경기",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "경기-피지컬AI 클러스터·협의체-판교·제조",
-          "related": [
-            {
-              "source": "news2day.co.kr",
-              "link": "https://www.news2day.co.kr/article/20261224500245"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "전파망 분석 5시간→30분…감염병 대응 전 과정에 AI 투입",
-          "summary": "질병관리청은 12월 22일 심의·의결한 ‘질병관리 AX 중장기전략(2027~2031)’에 따라, 전문인력과 수작업에 의존해 온 감염병 대응의 한계를 넘기 위해 해외 위험신호 감시와 유행 예측, 백신 개발, 병상 배정, 역학조사...",
-          "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979189",
-          "source": "medicalworldnews.co.kr",
-          "published": "2026-12-24T23:10:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "의료",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "질병관리청-감염병대응 AI전환 전략",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "대구TP, 내년 초 ‘AX 핫라인’ 개통 추진…산단 24곳과 지역 혁신기관...",
-          "summary": "기업이 산업단지 내 실증시설에서 기술을 시험해 볼 수 있도록 할 계획이다. 지난 22일에는 제조업의 AI 도입을 지원할 상설 협력체인 ‘팀대구 D-M.AX(디맥스)...",
-          "link": "http://www.breaknews.com/1264015",
-          "source": "breaknews.com",
-          "published": "2026-12-24T20:54:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "대구",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "대구TP-M.AX 협력체 구성-산단 24곳",
-          "related": [
-            {
-              "source": "hidomin.com",
-              "link": "https://www.hidomin.com/news/articleView.html?idxno=735300"
-            },
-            {
-              "source": "yeongnam.com",
-              "link": "https://www.yeongnam.com/web/view.php?key=20261224022278925"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "[주요 단신] 제주∼칭다오 화물항로 새 협약…재정지원 100억 원 미만 외",
-          "summary": "제주도가 마련한 '제주 AI데이터센터 조성 및 유치 추진계획'을 보면 공공·민간 데이터센터 조성과 투자 유치 지원체계 구축, 지역기업의 인공지능 활용 지원 등의 내용이 담겼습니다. 공공 부문에서는 '제주권 AX 대전환...",
-          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747788&ref=A",
-          "source": "KBS",
-          "published": "2026-12-24T19:53:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "제주",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "제주도-AI 데이터센터 조성·유치-제주권",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[KT그룹 역할추적]① 박윤영 내년 MWC 기조연설… 계열사 대표들 사업 재...",
-          "summary": "AI 데이터센터와 해저케이블 등 AI 전환(AX) 인프라에도 6조원 규모의 투자를 추진한다. KT는 2028년까지 AX 사업 매출을 지난해의 두 배 이상으로 확대한다는 목표를 세웠다. 이달에는 경영기획부문과 경영지원부문을...",
-          "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088303",
-          "source": "newsclaim.co.kr",
-          "published": "2026-12-24T18:12:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "KT-AI데이터센터·해저케이블 6조원 투자-2028년 AX 매출 2배 확대",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "9000 찍고 급락 ‘롤러코스피’ [2026 국내 10대 뉴스]",
-          "summary": "충청권에는 81조 원 규모의 반도체 후공정(조립·검사 등) 거점을 구축하고 영남권에는 소재·부품·장비 산업을 육성한다. 550조 원 규모의 AI 데이터센터 투자와 제조 현장에 AI 로봇을 도입하는 사업도 추진한다....",
-          "link": "https://www.sedaily.com/article/20130931?ref=naver",
+          "title": "김수진 “수도권에 갇힌 벤처생태계…지역 기반 혁신축 키워야”",
+          "summary": "조선소와 항만, 자동차·기계 등 제조 현장이 밀집해 있어 인공지능(AI)과 로봇 기술을 산업 현장에 적용하고 검증하기에 유리하기 때문이다. 자율운항선박, 스마트항만, 물류 자동화, 산업용 로봇 등이 대표적인 분야다....",
+          "link": "https://www.sedaily.com/article/20130787?ref=naver",
           "source": "서울경제",
-          "published": "2026-12-24T17:59:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "데이터센터",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "정부-AI 데이터센터·AI로봇 도입-전국",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "도약하는 남원 양충모호~ 국립의전원 남원 설립 확정등…지역의 오랜 숙...",
-          "summary": "또한 피지컬 AI 자율형 통합물류 국가실증센터와 국립 판소리산업 복합단지 사업이 각각 첫 국비 3억 원을 확보해 산업 구조 다변화의 기반을 마련했다. 공모사업에서는 총사업비 1,889억 원 규모의 51개 사업이...",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792645",
-          "source": "gukjenews.com",
-          "published": "2026-12-24T17:52:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "물류",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "전북-피지컬AI 자율형 물류센터-국가실증",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "전북자치도, 농협·한국투자공사 등 15개 공공기관 이전 맞아 지원책 마...",
-          "summary": "공간정보 기관의 이전은 전북이 육성 중인 피지컬AI·로봇 산업과 연계한다. 전북특별자치도는 위치정보 생산과 품질 검증, 제공 기능을 활용해 새만금의 로봇·자율주행 실증과 도내 로봇·드론 기업의 기술 개발을...",
-          "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=188269",
-          "source": "newsmaker.or.kr",
-          "published": "2026-12-24T17:44:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "전북-피지컬AI·로봇 산업-공간정보 기관 연계",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "국민이 뽑은 부산항 올해 10대 성과 발표",
-          "summary": "이 밖에 항만근로자 중대재해 0건 달성, 피지컬 인공지능(AI) 기반 스마트항만 구축, 국민참여형 북항재개발사업 활성화 등이 10대 성과에 이름을 올렸다. BPA 송상근 사장은 “2027년도에도 국민이 체감할 수 있는...",
-          "link": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148803",
-          "source": "ksg.co.kr",
-          "published": "2026-12-24T17:16:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "부산",
-          "ulsan_score": 0,
-          "industry": "물류",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "부산항만공사-AI 기반 스마트항만-부산항",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "반도체 연구·사업화 기관 지방행…한국나노기술원 잔류",
-          "summary": "정부의 제2차 공공기관 지방이전 계획에 따라 반도체·인공지능(AI) 등 첨단산업의 연구개발(R&D) 및 기업지원 기관이 재배치된다. 정부는 23일 국무총리 주재 합동브리핑을 열고 '제2차 공공기관 지방이전 계획'을...",
-          "link": "https://www.itdaily.kr/news/articleView.html?idxno=243946",
-          "source": "itdaily.kr",
-          "published": "2026-12-24T17:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "정부-AI·반도체 R&D 기관 지방이전-전국",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "전남광주, 2차 공공기관 이전…첨단기관 '0'에 그쳐",
-          "summary": "'전남광주통합특별시 설치를 위한 특별법' 제144조는 공공기관 이전 시 통합특별시를 우선 고려하도록 규정한다.하지만 서남권 반도체 메가프로젝트와 인공지능(AI) 산업을 뒷받침할 연구·산업지원 기관은 명단에서...",
-          "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241624315900787",
-          "source": "dnews.co.kr",
-          "published": "2026-12-24T17:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "광주",
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "전남광주-AI·반도체 지원기관 부재-서남권",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "거창군, AI·드론·로봇 실증수도 조성 돌입···미래 30년 신산업 육성",
-          "summary": "이번 자문단은 인공지능(AI)을 중심으로 드론과 로봇을 융합한 피지컬 AI 산업을 거창의 새로운 성장엔진으로 육성하고, 기술개발부터 현장 실증, 사업화까지 이어지는 산업생태계를 조성하기 위해 구성됐다. 특히 국내...",
-          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508530",
-          "source": "enewstoday.co.kr",
-          "published": "2026-12-24T16:55:00+09:00",
+          "published": "2026-12-25T08:00:00+09:00",
           "grade": "A",
           "m": "주제",
           "section": 3,
@@ -4527,922 +1632,7 @@
             "피지컬AI"
           ],
           "core": 0,
-          "evidence": "거창군-피지컬AI 실증거점 조성-거창",
-          "related": [
-            {
-              "source": "pk.newdaily.co.kr",
-              "link": "https://pk.newdaily.co.kr/site/data/html/2026/12/24/2026122450116.html"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "광양시, 첨단항만기술원 유치 청신호",
-          "summary": "첨단항만기술원은 해양수산부가 지난 7월 23일 발표한 ‘피지컬 AI 항만 전략’에 따라 광양항에 설립을 추진 중인 기관으로 그동안 관련 용역비가 심의 과정에서 제외돼 사업 추진이 불투명한 상황이었다. 이에 시는...",
-          "link": "https://www.seoul.co.kr/news/publicnews/2026/12/24/20261224500219?wlog_tag3=naver",
-          "source": "서울신문",
-          "published": "2026-12-24T16:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "전남",
-          "ulsan_score": 0,
-          "industry": "물류",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "광양항-피지컬AI 첨단항만기술원-스마트항만",
-          "related": [
-            {
-              "source": "newspim.com",
-              "link": "https://www.newspim.com/news/view/20261224000570"
-            },
-            {
-              "source": "sentv.co.kr",
-              "link": "https://www.sentv.co.kr/article/view/sentv202612240163"
-            },
-            {
-              "source": "seoulfn.com",
-              "link": "https://www.seoulfn.com/news/articleView.html?idxno=646798"
-            },
-            {
-              "source": "ohmynews.com",
-              "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297096&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
-            },
-            {
-              "source": "뉴스1",
-              "link": "https://www.news1.kr/local/gwangju-jeonnam/6398127"
-            },
-            {
-              "source": "newsworker.co.kr",
-              "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521745"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "포항TP, AI·SW 실무인재 양성…지역 취·창업 연계 강화",
-          "summary": "송경창 포항TP 원장은 \"앞으로도 교육과 프로젝트, 취업 및 창업을 연계하는 지역 인재양성 체계를 강화해 경북 산업의 AX 전환을 이끌 실무형 인재 양성에 힘쓰겠다\"고 밝혔다. [신아일보] 포항/배달형 기자",
-          "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099210",
-          "source": "shinailbo.co.kr",
-          "published": "2026-12-24T16:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "포항TP-AI·SW 실무인재양성-경북산업AX전환",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "포스코, 철강 공급망 안정화 총력…1조원대 금융지원·AI 기술 전수",
-          "summary": "포스코는 2019년부터 올해까지 상생협력기금 140억원을 출연해 총 632건의 스마트공장 구축 사업을 지원했다. 올해는 제조 현장에 AI 기술을 적용할 수 있도록 별도의 'AI 트랙'을 신설했다. 지난달 18일에는...",
-          "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365046",
-          "source": "biztribune.co.kr",
-          "published": "2026-12-24T15:56:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [
-            "자율제조"
-          ],
-          "core": 0,
-          "evidence": "포스코-AI기술 협력사 지원-스마트공장",
-          "related": [
-            {
-              "source": "ekn.kr",
-              "link": "https://www.ekn.kr/web/view.php?key=20261224024487726"
-            },
-            {
-              "source": "ilyoseoul.co.kr",
-              "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526967"
-            },
-            {
-              "source": "newspost.kr",
-              "link": "https://www.newspost.kr/news/articleView.html?idxno=228812"
-            },
-            {
-              "source": "cnbizm.com",
-              "link": "https://www.cnbizm.com/news/articleView.html?idxno=325961"
-            },
-            {
-              "source": "seoulfn.com",
-              "link": "https://www.seoulfn.com/news/articleView.html?idxno=646763"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "경상북도, 공직자 AI 실무교육 강화한다…오는 2027년 1만 340명 교육 받...",
-          "summary": "인재개발원은 인공지능 전환(AX) 시대에 대응해 AI 교육체계를 전면 개편하고 업무혁신과 콘텐츠 제작, 실무역량 강화 등 14개 과정 34회에 걸쳐 1360명의 공직자를 교육한다. 모든 교육과정에는 'AI 챔피언 업무혁신...",
-          "link": "https://www.eroun.net/news/articleView.html?idxno=100484",
-          "source": "eroun.net",
-          "published": "2026-12-24T15:40:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경북",
-          "ulsan_score": 0,
-          "industry": "공공",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "경상북도-공직자AI실무교육-AX시대대응",
-          "related": [
-            {
-              "source": "kbmaeil.com",
-              "link": "https://www.kbmaeil.com/article/20261224500203"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "[2026년 전력·원자력산업 결산] 3대 메가프로젝트로 전력산업 중요성 부...",
-          "summary": "GW AI 데이터센터 조성계획이 반영됐다\"고 설명한 바 있다. 같은날 진행된 '전기국가 대국민 정책 토론회'에서는 반도체 클러스터의 빠른 조성과 AI 데이터센터의 급증이 전망되고 있기 때문에 무탄소 전원을 최대한...",
-          "link": "http://www.e-platform.net/news/articleView.html?idxno=108214",
-          "source": "e-platform.net",
-          "published": "2026-12-24T15:12:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "AI 데이터센터 전력 인프라-메가프로젝트",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "\"생성형 AI 확산하면 2035년 GDP 3.2% 증가\"…금융·공공 일자리는 줄어",
-          "summary": "금융업은 직무 중 데이터 분석 업무 비중이 높아 AI 도입률이 빠르게 확대되고 있고, 제조업은 생성형 AI뿐 아니라 피지컬 AI 도입 필요성이 커지고 있다. 2024년 기준 AI 노출도는 금융보험업(0.58)과 정보통신업(0.53)...",
-          "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372816",
-          "source": "ftoday.co.kr",
-          "published": "2026-12-24T14:50:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트",
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "생성형AI·제조업 피지컬AI 도입-거시경제 영향분석",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "강성휘 목포시장 \"AI데이터센터, 현장 답사·공청회 거쳐 최종 판단\"",
-          "summary": "강성휘 목포시장이 산정농공단지 내 'AI데이터센터' 건립과 관련해 주민 생활환경과 기업 투자 여건을 종합적으로 검증한 뒤 건축 허가와 농공단지 입주 여부를 함께 결정하겠다는 입장을 밝혔다. ▲ 강성휘 목포시장이...",
-          "link": "https://www.kpinews.kr/newsView/1065590715583042",
-          "source": "kpinews.kr",
-          "published": "2026-12-24T14:39:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "전남",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "목포시-AI 데이터센터 건립-산정농공단지",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "경남도, 1.3조원 규모 'AI로봇 생태계' 본격 시동",
-          "summary": "올해 경남도는 첨단제조로봇 실증 및 정밀 로봇 융합데이터 수집 2개 공모에서 국비 160억원을 확보하는 등 총 9개, 383억원 규모 사업을 추진해 AI 자율제조 전환의 핵심 동력을 마련하고, 뿌리·중소기업에 제조로봇...",
-          "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508415",
-          "source": "enewstoday.co.kr",
-          "published": "2026-12-24T14:30:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경남",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "경남-AI자율제조로봇 생태계-중소기업 지원",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "제논, 'AI로 일하는 조직' 전환 해법 제시…도입 넘어 성과 창출로",
-          "summary": "제논이 기업의 AI 에이전트 도입을 실질적인 경영 성과로 연결하기 위한 업무 방식의 변화와 운영 전략을 제시하고 금융·제조 등 산업별 AX 사례를 공유했다. 제논은 지난 23일 서울 서초구 양재 엘타워에서 'GenAI, All...",
-          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411744",
-          "source": "epnc.co.kr",
-          "published": "2026-12-24T14:00:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "제논-AI에이전트 도입-금융제조 사례",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[기획연재②AI 시대의 고용안정] 회계·제빵 교육으로 AI 시대 일자리를...",
-          "summary": "단순히 생성형 AI 프로그램 사용법을 가르치거나 몇 가지 프롬프트를 작성하는 교육은 실제 산업현장의... 중요한 것은 AI를 활용해 실제 업무를 수행할 수 있는가이다. 예를 들어 제조업에서는 AI를 활용한 품질검사와...",
-          "link": "https://www.getnews.co.kr/news/articleView.html?idxno=889891",
-          "source": "getnews.co.kr",
-          "published": "2026-12-24T13:28:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "제조업-AI활용 품질검사 교육-산업현장 일자리",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "“AI 확산으로 2035년 총고용은 AI 미도입 대비 0.04% 감소 전망”",
-          "summary": "국회예산정책처(예정처)는 24일 이 같은 내용의 ‘생성형 AI의 생산성 및 거시경제 영향’ 보고서를... 7%), 제조업(6.0%), 건설업(5.5%), 농림어업(4.9%) 등이 뒤를 이었다. 기업수준 데이터를 이용해 패널회귀모형...",
-          "link": "https://www.busan.com/view/busan/view.php?code=2026122407432257238",
-          "source": "busan.com",
-          "published": "2026-12-24T11:59:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "생성형AI-제조업 고용 영향-거시경제 분석",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "전남광주 동구, AI 밸리 조성 시동…경제도시 도약 추진",
-          "summary": "이번 행사는 AI와 데이터를 기반으로 지역 산업과 도시 기능을 혁신하고 AI 중심 경제도시로 도약하기 위한 동구의 비전과 구체적인 추진 방향을 공유하기 위해 마련됐다. 행사에는 지자체와 국회, 대학, 기업, 경제단체...",
-          "link": "https://www.econovill.com/news/articleView.html?idxno=762177",
-          "source": "econovill.com",
-          "published": "2026-12-24T11:56:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "광주",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "광주동구-AI밸리조성-광주(지역혁신전략)",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "지역난방공사, 2026년도 제2차 집단에너지 AI 기술 교류회 개최",
-          "summary": "또 집단에너지 분야의 인공지능 전환(AX) 가속화를 위한 '데이터 공동활용' 방안에 대해 심도 있는 의견을... 집단에너지 산업의 운영 효율성을 극대화하고, 이를 통해 국민들에게 더욱 편리하고 안전한 난방 서비스를...",
-          "link": "http://www.epj.co.kr/news/articleView.html?idxno=40110",
-          "source": "epj.co.kr",
-          "published": "2026-12-24T11:40:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "지역난방공사-집단에너지AX-전국(데이터공동활용)",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "전력거래소 'AI 위원회' 출범…신뢰받는 AI 전환 본격화",
-          "summary": "이어 '중장기 AI 대전환 추진전략'을 심의·의결했다. 이 전략은 '에너지 대전환을 선도하는 신뢰할 수 있는(Trusted) 에너지 AI·데이터 플랫폼'을 비전으로, 5대 전략과 19개 실행과제를 담고 있다. 전력거래소는...",
-          "link": "https://www.newspim.com/news/view/20261224000539",
-          "source": "newspim.com",
-          "published": "2026-12-24T11:38:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "에너지",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "전력거래소-AI위원회-에너지시장",
-          "related": [
-            {
-              "source": "dailian.co.kr",
-              "link": "https://www.dailian.co.kr/news/view/1731591/?sc=Naver"
-            },
-            {
-              "source": "worktoday.co.kr",
-              "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94399"
-            },
-            {
-              "source": "머니투데이",
-              "link": "https://www.mt.co.kr/policy/2026/12/24/2026122410001489047"
-            },
-            {
-              "source": "pinpointnews.co.kr",
-              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517633"
-            },
-            {
-              "source": "businesskorea.co.kr",
-              "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284598"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "네이버 부스트캠프 종료, 배민은 개편…AI시대 개발자 교육 어디로? [IT...",
-          "summary": "‘삼성청년SW·AI아카데미(SSAFY)’는 파이썬, 자바 등 개발 언어로 나누던 과정을 17기부터 ‘AI 애플리케이션’과 AI를 기기나 로봇에 적용하는 ‘피지컬 AI’로 바꾼다. 전체 1725시간 가운데 1205시간이 AI 교육이다. 17기는...",
-          "link": "https://www.ddaily.co.kr/page/view/2026122411124342447",
-          "source": "ddaily.co.kr",
-          "published": "2026-12-24T11:20:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "SSAFY-피지컬AI 교육 과정개편",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "제논, 코스닥 입성…기업용 AI 플랫폼 넘어 신사업 확장",
-          "summary": "제논은 기업용 AI 플랫폼 '제노스'를 기반으로 금융·공공·제조 분야에서 230건 이상의 AI 전환 프로젝트를 수행했습니다. 올해 1~11월 연결 기준 가결산 매출은 270억9000만원으로 지난해 연간 매출의 약 2.3배를...",
-          "link": "http://www.paxetv.com/news/articleView.html?idxno=290289",
-          "source": "paxetv.com",
-          "published": "2026-12-24T11:08:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "제논-AI전환 플랫폼 제노스-230개 프로젝트",
-          "related": [
-            {
-              "source": "지디넷코리아",
-              "link": "https://zdnet.co.kr/view/?no=20261224105659"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "메인비즈협회, 이노비즈협회와 'CES 2027' 합동 참관단 운영",
-          "summary": "개최 60주년을 맞는 이번 CES는 '지능의 시대(Age of Intelligence)'를 주제로 에이전틱 인공지능(AI)과 피지컬 AI, 반도체, 모빌리티, 디지털 헬스 등 다양한 분야의 신기술을 선보인다. 참관단은 CES 개막식과 국내외 주요...",
-          "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368028",
-          "source": "smedaily.co.kr",
-          "published": "2026-12-24T11:08:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "해외",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI"
-          ],
-          "core": 0,
-          "evidence": "메인비즈협회-CES 참관-신기술",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "제주 특화사업 AI 전환 청년 일자리 창출 박차",
-          "summary": "제주도가 재생에너지 기반 인공지능(AI) 데이터센터 조성과 국내외 민간투자 유치로 제주 특화산업의 인공지능 전환(AX)을 앞당기고 청년 일자리 창출에 나선다. 도는 공공·민간 데이터센터 조성, 투자 유치 지원체계 구축...",
-          "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403695",
-          "source": "jejudomin.co.kr",
-          "published": "2026-12-24T11:04:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "제주",
-          "ulsan_score": 0,
-          "industry": "IT·통신·데이터센터",
-          "tech": [
-            "데이터센터"
-          ],
-          "core": 0,
-          "evidence": "제주도-AI데이터센터 조성-재생에너지기반",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "한국공학대, 제조기업 AX 전환 사례 공유…2027년 오픈랩 실증 지원",
-          "summary": "당시 기업지원과 기술개발·실증, 인재양성을 통합 추진하는 'TU-제조AX혁신지원단'도 출범했다. 센터는 '반월시화 AX실증산단 구축사업'에 참여해 오픈랩과 AI 서비스형 소프트웨어(SaaS) 플랫폼, 공정 시뮬레이션...",
-          "link": "https://edu.donga.com/news/articleView.html?idxno=114618",
-          "source": "동아일보",
-          "published": "2026-12-24T10:56:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경기",
-          "ulsan_score": 0,
-          "industry": "철강·기계",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "한국공학대-반월시화 제조AX 혁신지원",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "\"AI 데이터·디지털 휴먼으로 수업과 일터 바꾼다\"… 상명대, 두 AI 기업...",
-          "summary": "대학 현장의 AI 전환(AX) 역량과 생성형 디지털 휴먼 기술을 접목하려는 산학 협력이 속도를 내고 있다. 교육 과정 공동 설계와 역량 평가 고도화, 기술 자문, 채용 연계까지 한데 묶으며 실질적 인재 양성 파이프라인을...",
-          "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134583",
-          "source": "dailysmart.co.kr",
-          "published": "2026-12-24T10:48:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "상명대-AI전환 역량과 디지털휴먼 산학협력",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "스마트공장 도입 10년, 제조中企 AI 도입률 1%…4곳 중 3곳 '기초 단계'",
-          "summary": "이소영 중소벤처기업부 장관은 \"AI 전환으로 가려면 디지털화가 기본이 돼야 하는데 공장을 가진 제조 중소기업의 디지털 전환 비율은 30%, AI 전환 비율은 1%에 불과하다\"고 밝혔다. 같은 자리에서 이 대통령도...",
-          "link": "https://www.news1.kr/industry/sb-founded/6397568",
-          "source": "뉴스1",
-          "published": "2026-12-24T10:41:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "기타"
-          ],
-          "core": 0,
-          "evidence": "중소벤처부-AI 도입률 1% 현황-제조중소기업",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "에이로봇, 대구 휴머노이드 특화단지 조성 협력",
-          "summary": "23일 대구 엑스코에서 김정관 산업통상자원부 장관(가운데)과 엄윤설 에이로봇 대표(왼쪽 두 번째) 등이 AI... 이번 협약을 계기로 국가로봇테스트필드와 로봇데이터팩토리 등 지역 인프라를 차세대 휴머노이드 개발에...",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725168",
-          "source": "digitaltoday.co.kr",
-          "published": "2026-12-24T10:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "대구",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "에이로봇·산업부-휴머노이드 특화단지-대구",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "한화생명, 임직원 62.8%가 AI 에이전트 제작…교육자료 작업 89% 단축·34...",
-          "summary": "1%의 누적 활용률을 끌어낸 점은 현장 주도형 AI 전환(AX)의 모범 사례로 꼽힌다. ▲ 지난 23일 서울 여의도 63빌딩에서 열린 ‘코파일럿 커넥트 데이(Copilot Connect Day)’ 행사에서 한화생명 이경근 대표이사(왼쪽에서...",
-          "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571705145419",
-          "source": "megaeconomy.co.kr",
-          "published": "2026-12-24T09:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "금융",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "한화생명-AI에이전트 도입 확대-전사",
-          "related": [
-            {
-              "source": "thefairnews.co.kr",
-              "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98743"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "용인시·UNIST, 제6기 반도체 AI 최고위과정 수료식 개최",
-          "summary": "용인특례시는 23일 라마다용인 호텔에서 울산과학기술원(UNIST)과 함께 운영한 '반도체 AI 최고위과정 6기' 수료식을 개최했다(사진=용인시) 용인특례시는 반도체 산업 전문인력을 키우고 지역 산업의 경쟁력을 높이기...",
-          "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791754",
-          "source": "gukjenews.com",
-          "published": "2026-12-24T09:14:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경기",
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "용인시·UNIST-반도체AI최고위과정-반도체인재양성",
-          "related": [
-            {
-              "source": "cnbnews.com",
-              "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030321"
-            },
-            {
-              "source": "job-post.co.kr",
-              "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247596"
-            },
-            {
-              "source": "m-i.kr",
-              "link": "https://www.m-i.kr/news/articleView.html?idxno=2034919"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "\"AI로 돈 얼마나 벌었길래\"…SK하이닉스, 최대 13.4조 투자(종합)",
-          "summary": "AI 분야 유망 기업에 대한 투자와 협업을 통해 AI 데이터센터 생태계에서 경쟁력을 강화하기 위해서다. 한편 우리 정부는 지난 18일(현지시간) 미국 플로리다주에서 열린 한미 정상회담을 계기로 삼성전자와...",
-          "link": "https://www.edaily.co.kr/News/Read?newsId=02876566645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "source": "이데일리",
-          "published": "2026-12-24T09:03:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "전국",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [
-            "LLM·에이전트"
-          ],
-          "core": 0,
-          "evidence": "SK하이닉스-AI·반도체펀드투자-산업생태계",
-          "related": [
-            {
-              "source": "아시아경제",
-              "link": "https://view.asiae.co.kr/article/2026122409015468884"
-            },
-            {
-              "source": "국민일보",
-              "link": "https://www.kmib.co.kr/article/20261224501833"
-            },
-            {
-              "source": "AI타임스",
-              "link": "https://www.aitimes.com/news/articleView.html?idxno=218826"
-            },
-            {
-              "source": "kjdaily.com",
-              "link": "http://www.kjdaily.com/article.php?aid=1798125868696324276"
-            },
-            {
-              "source": "nocutnews.co.kr",
-              "link": "https://www.nocutnews.co.kr/news/6627153?utm_source=naver&utm_medium=article&utm_campaign=20261224230519"
-            },
-            {
-              "source": "news.mtn.co.kr",
-              "link": "https://news.mtn.co.kr/article/2026122416060467822"
-            },
-            {
-              "source": "junggi.co.kr",
-              "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39043"
-            },
-            {
-              "source": "joseilbo.com",
-              "link": "http://www.joseilbo.com/news/news_read.php?uid=582544&class=17&grp="
-            },
-            {
-              "source": "sateconomy.co.kr",
-              "link": "https://sateconomy.co.kr/news/view/1065573862150790"
-            },
-            {
-              "source": "hansbiz.co.kr",
-              "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897991"
-            },
-            {
-              "source": "pinpointnews.co.kr",
-              "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517520"
-            },
-            {
-              "source": "greened.kr",
-              "link": "https://www.greened.kr/news/articleView.html?idxno=358570"
-            },
-            {
-              "source": "econonews.co.kr",
-              "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449170"
-            },
-            {
-              "source": "globalepic.co.kr",
-              "link": "https://www.globalepic.co.kr/view.php?ud=20261224112717813348439a4874_29"
-            },
-            {
-              "source": "thebigdata.co.kr",
-              "link": "https://www.thebigdata.co.kr/view.php?ud=202612241017448981d0a8833aad_23"
-            },
-            {
-              "source": "ppss.kr",
-              "link": "https://www.ppss.kr/news/articleView.html?idxno=328435"
-            },
-            {
-              "source": "머니투데이",
-              "link": "https://www.mt.co.kr/industry/2026/12/24/2026122409384883578"
-            },
-            {
-              "source": "econovill.com",
-              "link": "https://www.econovill.com/news/articleView.html?idxno=762143"
-            },
-            {
-              "source": "autodaily.co.kr",
-              "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603222"
-            },
-            {
-              "source": "mediafine.co.kr",
-              "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97346"
-            },
-            {
-              "source": "ziksir.com",
-              "link": "https://www.ziksir.com/news/articleView.html?idxno=158302"
-            },
-            {
-              "source": "jemin.com",
-              "link": "https://www.jemin.com/news/articleView.html?idxno=854771"
-            },
-            {
-              "source": "ngonews.kr",
-              "link": "https://www.ngonews.kr/news/articleView.html?idxno=246975"
-            },
-            {
-              "source": "joongangenews.com",
-              "link": "https://www.joongangenews.com/news/articleView.html?idxno=573239"
-            },
-            {
-              "source": "aitimes.kr",
-              "link": "https://www.aitimes.kr/news/articleView.html?idxno=43418"
-            },
-            {
-              "source": "investchosun.com",
-              "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480016.html"
-            },
-            {
-              "source": "newsroad.co.kr",
-              "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70181"
-            },
-            {
-              "source": "yonhapnewstv.co.kr",
-              "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224085606yiH"
-            },
-            {
-              "source": "한국일보",
-              "link": "https://www.hankookilbo.com/news/article/A2026122408360000686?did=NA"
-            },
-            {
-              "source": "한국경제",
-              "link": "https://www.hankyung.com/article/2026122412971"
-            },
-            {
-              "source": "munhwa.com",
-              "link": "https://www.munhwa.com/article/11641096?ref=naver"
-            },
-            {
-              "source": "shinailbo.co.kr",
-              "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098982"
-            },
-            {
-              "source": "경향신문",
-              "link": "https://www.khan.co.kr/article/202612242033005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
-            },
-            {
-              "source": "obsnews.co.kr",
-              "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548260"
-            },
-            {
-              "source": "조선일보",
-              "link": "https://weekly.chosun.com/news/articleView.html?idxno=61040"
-            },
-            {
-              "source": "topdaily.kr",
-              "link": "https://www.topdaily.kr/articles/113626"
-            },
-            {
-              "source": "digitaltoday.co.kr",
-              "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725199"
-            },
-            {
-              "source": "wowtv.co.kr",
-              "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240029&t=NN"
-            },
-            {
-              "source": "국민일보",
-              "link": "https://www.kmib.co.kr/article/20261224501239"
-            },
-            {
-              "source": "ezyeconomy.com",
-              "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243227"
-            },
-            {
-              "source": "economist.co.kr",
-              "link": "https://economist.co.kr/article/view/ecn202612240004"
-            },
-            {
-              "source": "한국경제",
-              "link": "https://magazine.hankyung.com/business/article/202612249707b"
-            },
-            {
-              "source": "koreaittimes.com",
-              "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160520"
-            },
-            {
-              "source": "getnews.co.kr",
-              "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891862"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "[사설]공공기관 2차 이전, 울산 미래산업이 안보인다",
-          "summary": "산업수도 울산이 공공기관 2차 지방이전에서 받아든 성적표는 미래산업 육성 측면에서 아쉬움이 크다. 정부가 23일 발표한 공공기관 174곳, 3만5000명 규모의 지방이전 계획에서 울산 몫은 12곳이다. 기존 혁신도시의 기능을 보완할 기관은 다수 확보했으나 울산의 미래 산업구조 변화에 필요한 핵심 기관들은 빠져 있다. 울산시는 당초 40여개 기관의 유치를 희망하면서 에너지산업 집적화와 주력산업의 인공지능 전환(AX), 금융 기능 강화를 중점 과제로 내세웠다. 1순위로 희망했던 한국석유관리원 유치에는 성공했지만 한국산업기술진흥원과 한국",
-          "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076043",
-          "source": "경상일보",
-          "published": "2026-12-24T00:00:03",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "울산",
-          "loc": null,
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [],
-          "core": 0,
-          "evidence": "울산-AX 정책 추진-산업 대전환",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "공공기관 이전…전북, 금융은 ‘탄력’, 첨단산업은 ‘과제’",
-          "summary": "특히 피지컬AI·로봇 산업과 시너지 효과를 기대했던 한국산업기술진흥원 등 연구기관들이 다른 지역으로 갔는데 전북도는 전북과학기술원 설립과 자동차융합기술원 확대 개편으로 보완하겠단 방침입니다. [\"전북과기원...",
-          "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747091&ref=A",
-          "source": "KBS",
-          "published": "2026-12-24T07:38:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "전북-피지컬AI·로봇산업-연구기관 지원",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "경기도 내년 예산 42조 2,562억 원 확정, 올해보다 5.5% 증가",
-          "summary": "미래산업 육성을 위해 반도체 기술센터 운영 21억 원, 경기 인공지능(AI) 혁신 클러스터 조성 18억 원... 도의회 예산안 심의 과정에서는 로봇산업 육성, 스마트공장 구축, 재가노인 지원, 법인택시 지원 등의 사업...",
-          "link": "http://www.mediagunpo.co.kr/22294",
-          "source": "mediagunpo.co.kr",
-          "published": "2026-12-24T07:30:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "경기",
-          "ulsan_score": 0,
-          "industry": "반도체",
-          "tech": [],
-          "core": 0,
-          "evidence": "경기도-AI혁신클러스터조성-미래산업",
-          "related": [
-            {
-              "source": "globale.co.kr",
-              "link": "https://www.globale.co.kr/news/articleView.html?idxno=42441"
-            },
-            {
-              "source": "tournews21.com",
-              "link": "https://www.tournews21.com/news/articleView.html?idxno=151091"
-            }
-          ],
-          "score": 70
-        },
-        {
-          "title": "농협중앙회·한국투자공사 등 15곳 전북행…2000조 금융시대 열린다",
-          "summary": "이와 함께 공간정보 관련 기관은 한국국토정보공사(LX)와 연계해 피지컬 AI·로봇 산업을 육성하고, 한국문학번역원은 한국출판문화산업진흥원과 협력해 문학·출판산업의 해외 진출을 지원한다. 전북연구원은...",
-          "link": "https://www.etoday.co.kr/news/view/2664861",
-          "source": "etoday.co.kr",
-          "published": "2026-12-24T07:26:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "전북",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [
-            "피지컬AI",
-            "로봇"
-          ],
-          "core": 0,
-          "evidence": "전북-피지컬AI·로봇산업-공간정보기관연계",
-          "related": [],
-          "score": 70
-        },
-        {
-          "title": "[Who Is ?] 김정겸 충남대학교 총장",
-          "summary": "현장 데이터에 기반한 AI 프로젝트 교육을 확대하고, 네이버클라우드 AI 공동연구소 설립, AI대학 운영, 연간 500명의 AI 전환(AX) 융합인재 양성 등을 추진한다. 특히 AI를 독립된 하나의 전공에 머물게 하지 않고...",
-          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455050",
-          "source": "businesspost.co.kr",
-          "published": "2026-12-24T07:02:00+09:00",
-          "grade": "A",
-          "m": "주제",
-          "section": 3,
-          "region": "타지자체",
-          "loc": "충남",
-          "ulsan_score": 0,
-          "industry": "기타",
-          "tech": [],
-          "core": 0,
-          "evidence": "충남대-AI인재양성 500명-전공교육",
+          "evidence": "조선소·항만-AI·로봇 기술-산업 현장 실증",
           "related": [],
           "score": 70
         }
