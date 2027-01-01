@@ -74,3 +74,65 @@ def test_today_excluded_before_cutoff_when_not_yet_exported():
 def test_today_included_before_cutoff_once_it_already_succeeded():
     _, judged, _ = cve.evaluate([run("2026-10-09"), run("2026-10-08")], kst(2026, 10, 9, 11))
     assert judged[0] == "2026-10-09"
+
+
+def _gh_run(rid, created, updated=None, conclusion="success", status="completed"):
+    return {"databaseId": rid, "createdAt": created, "updatedAt": updated or created,
+            "status": status, "conclusion": conclusion}
+
+
+# 2026-12-02 incident: update 65 finished 17:05 UTC, no export until after the next update
+UPDATES = [_gh_run(64, "2026-12-01T10:04:58Z", "2026-12-01T10:13:44Z"),
+           _gh_run(65, "2026-12-02T16:56:31Z", "2026-12-02T17:05:34Z"),
+           _gh_run(66, "2026-12-03T21:05:11Z", "2026-12-03T21:16:06Z")]
+EXPORTS = [_gh_run(1, "2026-12-01T10:13:48Z"), _gh_run(2, "2026-12-03T21:16:10Z")]
+
+
+def _missing(updates, exports, now):
+    missing, covered = cve.find_missing_exports(updates, exports, cve.parse_time(now))
+    return [u["databaseId"] for u in missing], covered
+
+
+def test_single_missing_export_is_found_even_after_next_update():
+    assert _missing(UPDATES, EXPORTS, "2026-12-04T00:00:00Z") == ([65], {64, 66})
+
+
+def test_missing_export_waits_for_grace_period():
+    assert _missing(UPDATES[:2], EXPORTS[:1], "2026-12-02T20:05:00Z") == ([], {64})
+    assert _missing(UPDATES[:2], EXPORTS[:1], "2026-12-02T20:06:00Z") == ([65], {64})
+
+
+def test_late_manual_export_before_next_update_counts():
+    exports = EXPORTS + [_gh_run(3, "2026-12-03T01:00:00Z")]
+    assert _missing(UPDATES, exports, "2026-12-04T00:00:00Z") == ([], {64, 65, 66})
+
+
+def test_skipped_export_and_failed_update():
+    skipped = EXPORTS + [_gh_run(3, "2026-12-02T17:05:40Z", conclusion="skipped")]
+    assert _missing(UPDATES, skipped, "2026-12-04T00:00:00Z")[0] == [65]
+    failed = [dict(u, conclusion="failure") if u["databaseId"] == 65 else u for u in UPDATES]
+    assert _missing(failed, EXPORTS, "2026-12-04T00:00:00Z")[0] == []
+
+
+def test_missing_issue_opens_once_and_closes_when_covered(monkeypatch):
+    calls, issues, exports = [], [], EXPORTS[:1]
+
+    def fake_gh(*args, repo=None):
+        if args[:2] == ("run", "list"):
+            return cve.json.dumps(UPDATES[:2] if cve.UPDATE_WORKFLOW in args else exports)
+        if args[:2] == ("issue", "list"):
+            return cve.json.dumps(issues)
+        calls.append(args[1])
+        if args[1] == "create":
+            issues.append({"number": 7, "title": args[args.index("--title") + 1], "state": "OPEN"})
+        return "https://example.com/7"
+
+    monkeypatch.setattr(cve, "gh", fake_gh)
+    monkeypatch.setattr(cve.subprocess, "run", lambda *a, **k: None)
+    now = cve.parse_time("2026-12-02T21:00:00Z")
+    cve.check_missing("o/r", now, "https://github.com", False)
+    cve.check_missing("o/r", now, "https://github.com", False)
+    assert calls == ["create"]
+    exports = EXPORTS[:1] + [_gh_run(3, "2026-12-02T22:00:00Z")]
+    cve.check_missing("o/r", now, "https://github.com", False)
+    assert calls == ["create", "close"]

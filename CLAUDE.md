@@ -169,6 +169,10 @@ Claude Code가 새 세션을 시작할 때 자동으로 읽는 맥락 파일. �
   성공도 인정). 트리거는 export 완료 직후(workflow_run) + 매일 15:00 KST(schedule, 앞단이 아예
   안 돌 때 대비). 오늘은 14시 KST 이후이거나 이미 정상 실행이 있을 때만 판정에 포함.
   로컬 점검: `python scripts/check_vault_export.py --dry-run`.
+  **누락 즉시 알림(2027-01-01)**: 수집 성공 후 3시간 안에 export 실행이 없으면 하루만이라도
+  `vault-export-missing` Issue를 수집 건마다 1개 생성(매시간 `--missing-only`). 다음 수집 전에 export가 돌면 자동으로 닫힘.
+  계기: 2026-12-02 GitHub 장애(16:26~20:51 UTC)로 17:05 UTC 수집의 workflow_run 이벤트가 유실돼 export가
+  생성되지 않음 → 기존 감시는 12-03에 Issue #1을 열었지만 다음 날 정상 export로 자동으로 닫혀 누락분이 남음.
 
 ## 로컬 실행·검증
 
